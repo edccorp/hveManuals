@@ -312,6 +312,11 @@ it, starting from the last import's choices:
 `.h3d` the field is **Extra Scale**, since an `.h3d` states its own units
 (inches) and frame, which are applied automatically.
 
+A file that a sync service keeps online-only (OneDrive, Dropbox) is made local
+first, on its own thread: the window shows *Downloading ...* with how much has
+come, and **Cancel** stops it; the import follows once the file is local. A
+local file imports at once.
+
 **File units** — one click sets the Scale Factor for the unit the file was drawn
 in: **m** (1), **cm** (0.01), **mm** (0.001), **ft** (0.3048, international
 feet), **US ft** (0.3048006, US survey feet, the unit of most US state-plane

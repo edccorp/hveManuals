@@ -20,7 +20,9 @@
    Environment Designer's **Import** stage).
 2. Open the **Point cloud** tab. On the *Point cloud* row at its top, press
    **Import...** and choose the file. While it is read the window is busy, and
-   the row says so.
+   the row says so. A file a sync service keeps online-only (OneDrive, Dropbox)
+   is made local first, with the row showing *Downloading ...* and a **Cancel**
+   that stops it; the read follows.
 3. In **Survey Point Cloud (scan)**, under the row, check its summary line: how many
    points were read and kept, and the offset applied (below). Its scale and
    frame settings are there too, and apply as you change them.
