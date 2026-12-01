@@ -51,13 +51,18 @@ What a stage covers is a tooltip on its title band (the colored bar naming it): 
    **Impact sideslip** and **Velocity at rest**, and for the event
    **Time shown before impact (s)**, how much of the approach the drawn playback
    shows (*automatic* by default: from the first surveyed position, or 2 s).
-   The damage is the Damage Profiles stage. See
+   EDCRASH integrates no motion, so its playback is **drawn**: straight through
+   the surveyed positions, each vehicle sliding from its solved separation speed
+   to a stop at an even deceleration. It ends at the rest positions because it is
+   drawn to, so that match is no check on the reconstruction. Nothing keeps the
+   two vehicles apart; when one is drawn well inside the other, the run status
+   says when. The damage is the Damage Profiles stage. See
    [Event Information](../../09-events-driver-controls/EventInfo.md#vehicle-initial-conditions).
 4. **Driver Controls**: **Driver Controls** (throttle, brake, steer and gear
    against time) for the chosen vehicle, and **From the EDR** (EDR Import): the
    vehicle's event data recorder record, and for SIMON a driver solved so the run
    follows the recorded speed. The solve keeps running while another stage or tab
-   is shown. EDCRASH shows only its **Driver Controls** (the wheel data): it reads no throttle, brake or steer table, so it has no **From the EDR** tab.
+   is shown. EDCRASH shows only its **Driver Controls** (the wheel data), with a tab per vehicle as its Positions and Damage Profiles stages have: it reads no throttle, brake or steer table, so it has no **From the EDR** tab.
 5. **Collision Pulse**: a tab for each dialog the calculation method reads, as
    the Event menu grays the rest: **Collision Pulse** and **Contacts** (EDSMAC4's
    vehicle contacts, or EDHIS and GATB's occupant contacts). A method with
@@ -136,7 +141,7 @@ those speeds.
 
 | Grade | Stage | Rule |
 |---|---|---|
-| Fix | Event | The case has no event. |
+| Note | Event | The case has no event. |
 | Fix | Event | The active event has no vehicle and no human. |
 | Fix | Positions | Two of the event's vehicles start with their CGs closer than 1.5 m, so their bodies overlap at t = 0 (not EDCRASH, which states impact positions). |
 | Consider | Event | SIMON, EDSMAC or EDSMAC4: at their start speeds the first two vehicles touch (CG gap less 5 m for the two bodies) after the run has ended. |

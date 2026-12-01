@@ -85,7 +85,7 @@ from nothing to one bumper stroke. **Crush Stiffness from a Barrier Test** does 
 
 ## The graph
 
-Above the table is a graph of the **selected** column. Click a column header, or edit a cell, to select that column; the column is highlighted, and the editor opens on **Front** each time. **2-D (per unit width)** / **3-D (per unit area)** picks the graph:
+Above the table is a graph of the **selected** column. Click a column header, or edit a cell, to select that column; the column is highlighted, and the editor opens on **Front** each time. While typing in a cell, **Tab** moves down to the next value of the same face (from its last row to the top of the next column) and **Shift+Tab** back up, so one end or side can be entered top to bottom. **2-D (per unit width)** / **3-D (per unit area)** picks the graph:
 
 - **2-D (per unit width)** — force per unit width against crush: *A + B C* (blue) and *Kv C* (red).
 - **3-D (per unit area)** — the pressure *Const + Linear C + Quad C² + Cubic C³* against crush, flat beyond **Saturation Crush** (marked on the graph).

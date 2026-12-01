@@ -147,7 +147,8 @@ One row per vehicle **slot** (V1, V2, ...). The slot order is the object
 numbering the engine uses; for EDVTS and EDVDS slot V1 is the tow vehicle.
 
 - Click **V***n* to select that vehicle (the viewport selection and the gizmo
-  follow).
+  follow). The 3-D view moves to it only if it is not already on screen, so a
+  view you have set up is kept.
 - The drop-down in each row chooses which case vehicle occupies the slot.
   Changing it **keeps** every input on the slot (position, speed, crush, tire
   blowout, wheel damage, tire-terrain settings) — use it for a what-if swap.
@@ -235,7 +236,15 @@ Event Information does not show it. One block per vehicle slot, headed *V*n* --
 name*:
 
 - **X Position**, **Y Position** (units set in Preferences) and **Heading (deg)**.
-  Moving a tow vehicle carries its trailer; a trailer is kept on its hitch.
+  Moving a tow vehicle carries its trailer, and a note says which vehicle it
+  tows.
+- A **towed** unit (a trailer or dolly whose front connector mates the rear
+  connector of the unit ahead of it) has no position of its own: every method
+  places it from its tow's hitch. Its block shows **Articulation (deg)**, its
+  angle relative to the unit towing it (0 = in line), with its world heading
+  beneath, in place of X, Y and Heading. Changing the articulation turns it
+  about the hitch and carries anything it tows. A case opened from HVE, which
+  stores no trailer position, is drawn with each trailer on its hitch.
 - **Auto Position (settle onto terrain)** — 3-D methods only. On, the engine
   settles the vehicle onto the terrain, and a line reports the resulting
   height, roll and pitch (or why it fell back to flat ground). Off, **Z Height**
@@ -254,9 +263,10 @@ name*:
 - **Named Positions** — the vehicle's named positions (see
   [Named Positions](#named-positions) below).
 
-For an EDVTS trailer the X and Y positions are shown grayed (EDVTS derives them
-from the hitch) and **Articulation (deg)** relative to the tow vehicle replaces
-the heading.
+With **Auto Position** on, a towed unit hangs from its hitch: the hitch stays
+where the tow vehicle settles it and the unit's own wheels settle onto the
+terrain under them. A wheel that is off the edge of the terrain stands on the
+tow vehicle's ground there, so turning a trailer never lifts it off its hitch.
 
 **Only the selected vehicle** collapses the other vehicles' blocks and limits
 the 3-D view's named-position outlines to the selected vehicle (a view setting,
@@ -355,8 +365,10 @@ A list in each vehicle's block, one collapsible node per HVE named position in
 HVE's order: Initial, Begin Perception, Begin Braking, Impact, Separation, Point
 On Curve, End of Rotation, Final/Rest. A line above the list counts how many are
 set. The nodes start collapsed; each header reads *name*: *X*, *Y* *unit*,
-*heading* deg when the position is set, or *name*: not set. Open a node to edit
-it:
+*heading* deg when the position is set, or *name*: not set. A click on a
+node's header, or an edit in it, selects that position's outline in the 3-D
+view, and the selected outline is drawn even with Scene Ghosts off. Open a node
+to edit it:
 
 - **Set** — ticked, the position is set.
 - **X**, **Y** (units set in Preferences) and **Heading (deg)**.

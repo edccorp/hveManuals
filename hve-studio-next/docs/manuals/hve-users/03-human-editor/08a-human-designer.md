@@ -78,7 +78,7 @@ in US units. In parentheses, what each was when the stage was opened, or at
 
 | Grade | Stage | Rule |
 |-------|-------|------|
-| Fix | Human | The case has no human. |
+| Note | Human | The case has no human. |
 | Fix | Human | The human has no body (no segment data). |
 | Consider | Body Segments | The stated mass differs from the 15 segment masses' sum by more than 1%. The engines take the segments' masses. |
 | Fix | Body Segments | A segment carries mass and a rotational inertia of zero or less about some axis. |

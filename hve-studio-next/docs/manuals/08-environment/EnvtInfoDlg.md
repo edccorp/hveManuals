@@ -123,7 +123,11 @@ the result) sets the case's Latitude and Longitude to it and looks up its time
 zone. Beside it, **Set UTC offset from location** looks up the time zone of the
 coordinate the case holds now (typed, pasted or picked) and sets the UTC offset
 and daylight saving for the case's date; the line under the buttons says what it
-found. **Clear results** empties the list. On the map, drag (or middle-drag) to pan, use the
+found. If the lookup fails (a server error such as HTTP 502 is usually brief), the
+line says so: set the UTC offset by hand or click **Set UTC offset from location**
+again. Until the offset is right, a sun placed from the location and time can be
+below the horizon and the 3-D views drawn dark; **View › Shader Editor › Reset sun
+to default** puts the sun back. **Clear results** empties the list. On the map, drag (or middle-drag) to pan, use the
 wheel to zoom, and double-click anywhere to put the case's location there.
 
 On the Import stage's download tabs, under the map, choose the tile source and the area every download takes (below).

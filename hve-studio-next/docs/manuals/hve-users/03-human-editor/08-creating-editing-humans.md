@@ -128,7 +128,10 @@ inertias, ellipsoids and joints always correspond to the size shown. With
 when you press Enter or leave the field; a height left at 0 takes the Height
 Percentile. **Regenerate GEBOD Body** regenerates it on demand, which discards
 any edits made to the segment and joint data; the segment colors are kept. The
-text beside the button gives the body's weight (the sum of its 15 segments).
+text beside the button gives the body's weight (the sum of its 15 segments)
+and GEBOD's standing height for the size chosen. Weight and height percentiles
+are independent: a 95th-percentile weight with a 5th-percentile height builds a
+short, heavy body, and both lists keep what was chosen.
 Body Segments has the same **Regenerate GEBOD Body** and says what the body was
 built from; the size itself is set only here. Only if GEBOD cannot run does it
 fall back to a simplified body from standard segment mass fractions, and it

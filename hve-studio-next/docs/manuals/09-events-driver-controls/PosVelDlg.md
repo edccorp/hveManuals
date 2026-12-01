@@ -20,7 +20,7 @@ dialog instead. Turn the panel off with **Show these when a vehicle is clicked i
 Event editor** at the bottom of either. An edit made while the event's results are on
 screen marks them out of date. With **Lock inputs while results are shown** on in
 **Options › Preferences**, the panel does not open while results are on screen;
-**Event › Position / Velocity...** still shows the fields, read-only. It is enabled for every method except EDCRASH and
+**Event › Position / Velocity...** still shows the fields, read-only. It is enabled for every method except
 READDATAFILE.
 
 ![Position / Velocity dialog](images/hvn-pos-velocity.png)
@@ -29,11 +29,24 @@ The vehicle header at the top picks which of the event's vehicles to edit. The
 dialog edits the same values as the event's **Vehicle Initial Conditions**
 section, so a change in either place shows in both:
 
+For **EDCRASH**, which has no initial conditions, the dialog edits one of the
+vehicle's **named positions** instead: **Position** picks which (Initial, Begin
+Perception, Begin Braking, Impact, Separation, Point On Curve, End of Rotation
+or Final/Rest; one not yet set says so), with **X**, **Y** and **Heading (deg)**,
+**Impact sideslip (deg)** at Impact and **Velocity at rest** at Final/Rest. A
+click on a vehicle opens it on that vehicle's Impact; a click on a position's
+outline in the 3-D view opens it on that position. Entering a value sets the
+position (Impact and Final/Rest are set together); **Clear** unsets it. The
+position being edited is drawn in the 3-D view even with Scene Ghosts off. The
+other methods' fields are:
+
 - **Initial Position** — **X**, **Y** (units set in Preferences) and
-  **Heading (deg)**; for a 3-D program **Auto Position (on the ground)** and,
+  **Heading (deg)**, or for a towed unit (a trailer or dolly on a hitch) its
+  **Articulation (deg)** relative to the unit towing it, since its position is
+  the hitch's; for a 3-D program **Auto Position (on the ground)** and,
   with it off, **Z Height**; **Roll** and **Pitch** (grayed while Auto Position
   takes them from the ground).
-- **Initial Velocity** — **Speed** (units set in Preferences), **Sideslip**,
+- **Initial Velocity** (**Velocity** for EDCRASH) — **Speed** (units set in Preferences), **Sideslip**,
   **Vertical w** and the **Roll**, **Pitch** and **Yaw rate**. HVE's own speed
   ranges apply by default: above 200 mph (322 km/h) a note under the field asks
   you to check it, and above 400 mph (644 km/h) the entry is not accepted — the
@@ -41,6 +54,9 @@ section, so a change in either place shows in both:
   limit however the speed got into the case (an imported file, for example) is
   not run, and the run status names the vehicle. Both limits can be changed:
   right-click the field and choose **Edit limits...**.
+  For EDCRASH the speed is **Drawn approach speed**: EDCRASH solves the impact speed from the scene and does not read
+  it, so it is shown only for a study with no rest position, where it sets how fast the playback approaches the impact.
+  A case opened from HVE starts it at 0.
 
 The named positions (Impact, Rest, the targets) are in the
 [Event Information](EventInfo.md#vehicle-initial-conditions) panel. Vehicles can
