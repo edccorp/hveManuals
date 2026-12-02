@@ -112,7 +112,7 @@ the unit of each quantity separately, is not reproduced.
 
 | HVE Rendering Options | HVE Studio |
 |---|---|
-| Show As, Render Method (shading) | **Phong**, **Flat** or **Wireframe** (Wireframe is HVE's Hidden Line) |
+| Show As, Render Method (shading) | **Phong**, **Flat**, **Wireframe** or **Hidden Line** |
 | Light sources | **Light Sources On** |
 | Complexity, Show Only + Faces, Render Quality, Anti-aliasing Level | Not in HVE Studio |
 

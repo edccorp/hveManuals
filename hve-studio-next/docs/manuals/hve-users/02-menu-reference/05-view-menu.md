@@ -327,10 +327,12 @@ for ("home of Event 2"). Several events can share one. Deleting a home camera le
 **Point cloud** shows or hides the case's point cloud (the same switch as the
 eye on its row in the Outliner, saved with the case; grayed when the case has
 none). The bar wraps when the viewport is narrow. **Phong** (smooth shading, the default), **Flat** (one normal
-per face, showing the real tessellation) and **Wireframe** (edges only, depth
-tested — what HVE calls Hidden Line). **Light Sources On** turns the sun's
+per face, showing the real tessellation), **Wireframe** (every edge, the far side
+included) and **Hidden Line** (the edges behind a surface hidden, as HVE's Hidden
+Line; an edge is hidden only by a surface drawn before it, so the ground's edges
+can show through a vehicle). **Light Sources On** turns the sun's
 contribution off and on; with it off, the ambient light is raised so the scene
-stays readable. Wireframe is not available in the browser build.
+stays readable. Wireframe and Hidden Line are not available in the browser build.
 
 See [Chapter 6](06-options-menu.md#render) for the mapping from HVE's Rendering
 Options dialog.

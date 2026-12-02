@@ -128,7 +128,9 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then
-  thrown.
+  thrown. While the event runs, the viewport shows SIMON's run first with the
+  rider seated, then the rider's own run from the moment it left the machine,
+  the vehicles where SIMON put them (two way, the rider moves within SIMON's run).
 
 The rider is solved as a GATB body **with the box below on or off**; the box
 decides only whether its push moves the vehicles. **Rider's push moves the

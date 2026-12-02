@@ -367,6 +367,15 @@ starts as `render.png` in the open case's folder (in `Documents\HVE Studio` when
 open), and the status line names the file. Closing the
 window stops a render in progress.
 
+Each vehicle is traced with the **crush** the 3-D view draws on it at that
+instant: the same crushed body, vertex for vertex, so a damaged front in the
+view is the same damaged front in the picture, and a recorded movie traced
+frame by frame shows the damage forming as the view does. If part of a body in
+the traced scene does not line up with the body the view draws (it should
+always line up), the window's notes say how many of its points carry the crush
+and that the rest are drawn undamaged; a vehicle the view draws crushed but
+the picture has no body for is named there too.
+
 A site's own **sky dome**, a shell drawn high over the whole site, is left out
 of a traced picture, because the tracer draws its own sky and would otherwise
 meet the dome as a roof over every vehicle. The window's notes name the
@@ -377,7 +386,9 @@ the surface's properties) changes that choice.
     HVE has no built-in ray tracer. This one reads its scene from the same
     description the glTF export writes and lights it the way the viewport
     does. A traced picture and the viewport's picture of the same instant
-    therefore show the same scene and materials, lit two ways. Glass is a thin
+    therefore show the same scene and materials, lit two ways. The crush is
+    the one exception to "the same description": the export writes each body
+    undamaged, and the picture takes the crushed shape from the view. Glass is a thin
     pane (no refraction), and procedural node textures travel as the constant
     the glTF bake gives them.
 

@@ -471,8 +471,8 @@ What the body does in an impact, one editor per tab:
   crush; **3-D (per unit area)** plots the node pressure, flat past the
   saturation crush. The same editor as **Vehicle › Editors › Crush
   Stiffness...**.
-- **Crush from Crash Tests** — the Automatic Tools' Crush Stiffness from Crash
-  Tests: CRASH3 A, B and G from staged barrier tests, shown beside the
+- **Stiffness from Crash Tests** — the Automatic Tools' Crush Stiffness from
+  Crash Tests: CRASH3 A, B and G from staged barrier tests, shown beside the
   stiffness now before you apply it. Not offered on a sealed case.
 
 ![Figure 12-19: the Stiffness stage with the Crush Stiffness editor and its graph](../images/hvn-04-vehicle-designer-stiffness.png)

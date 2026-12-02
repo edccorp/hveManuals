@@ -13,7 +13,7 @@ HVE does.
 | Playback Editor with report and playback windows | The **Playback (F6)** editor plays several solved events on one timeline: its **Playback** menu has Playback Sequence, Playback Options and **Run All Events**, which solves every event the sequence uses. One event also plays back where it is set up: **Run** on the playback bar under the Event editor's viewport. Reports, graphs and tables are on the Event editor's **Output** menu (Key Results, Output Graph, HVE Reports — which holds the Accident History — and Export Variables); Key Results, the Results HUD and Output Graph are also on the **View** menu in every editor |
 | Video Creator (several events on one timeline, written to video) | The **Playback (F6)** editor's timeline (above) takes the Video Creator's place; **File › Record Animation** writes the 3-D playback to a Motion-JPEG AVI — through any saved camera, between the start and end times you choose, in real time or slow motion, with the [Results HUD](../new-features/11-results-hud.md) burned in if you wish — and **File › Play Video** plays one; Record Animation can also **ray-trace** every frame (and add motion blur), and **File › Render Image (Ray Traced)** makes a still; for full control of a render, use Blender with the glTF export or the Blender Live Link (see [Video and Playback Sequences](../new-features/07-video-and-playback-sequences.md)) |
 | Options menu: show/hide velocity vectors, skidmarks, targets, paths… | **View › Scene Display** panel: Vectors (Velocity, Acceleration, Collision force and moments, Tire Fx', Fy' and Fz'), Skidmarks, CG Path, Accelerometer Path, Tire Contact Patch Paths, **Scene Ghosts** (HVE's targets, drawn as outlines, translucent vehicles or both), Axes (the origin's, and each vehicle's at its CG), North Arrow, Vehicle Extents |
-| Render dialog (Phong, Flat, Wireframe, Hidden Line; light sources) | **View › Scene Display › Rendering**: Phong, Flat, Wireframe, Light Sources On. Hidden Line is not offered: in this renderer it would draw the same picture as Wireframe |
+| Render dialog (Phong, Flat, Wireframe, Hidden Line; light sources) | **View › Scene Display › Rendering**: Phong, Flat, Wireframe, Hidden Line, Light Sources On. Hidden Line hides an edge only behind a surface drawn before it, so the ground's edges can show through a vehicle |
 | Camera Setup | **Tools › Cameras** — saved cameras and a Viewport View tab in one dialog; the **Camera** button under the viewport's view cube (click to look through the scene camera, right-click for Camera Properties) and the viewport's right-click menu; **C** / **Shift+C** cycle cameras |
 | Units dialog (US, SI, Custom) | **Options › Preferences › Units**: Imperial or Metric. No custom mix |
 | 3-D editor manipulators | A gizmo, plus Blender-style keys: **G** move, **R** rotate, **X/Y/Z** axis lock, typed values, **Ctrl** snap. See [Interface Tour](03-interface-tour.md#moving-objects-the-gizmo) |
@@ -203,7 +203,7 @@ running something else:
     - **The Impact Plane / Barrier dialog** (EDCRASH). Use a Fixed Barrier
       vehicle.
     - **HVE's Distance Tool.**
-    - **Hidden Line rendering** and **custom units**.
+    - **Custom units.**
     - **Traffic signals** (the environment's signals and their timing in an
       event).
     - **Saving an edited vehicle into a database.** Vehicle › Save Vehicle As

@@ -71,7 +71,9 @@ t = 0).
 ### What glTF does not carry
 
 - **No crush.** The deformed body is not written; the exported vehicle is
-  undamaged.
+  undamaged. (File › Render Image (Ray Traced) and a ray-traced recording do
+  show the crush: they take it from the 3-D view. In Blender, the live link's
+  **Damage** sends it.)
 - **No sky, sun or world**, and no ground plane.
 - **Lens shift** on a camera (exported unshifted, and said), and a keyed lens
   after t = 0.
