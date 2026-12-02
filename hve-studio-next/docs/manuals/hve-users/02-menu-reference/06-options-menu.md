@@ -326,7 +326,7 @@ The defaults:
 | 3-D view | Move the selection | 3-D view | **G** or **M** |
 | 3-D view | Rotate the selection | 3-D view | **R** |
 | 3-D view | Scale the selection | 3-D view | **S** |
-| 3-D view | Edit Mode on / off (Vehicle and Environment editors) | 3-D view | **Tab** |
+| 3-D view | Edit Mode on / off (Vehicle and Environment editors); the next body part of the selected human (Event editor; Shift: the previous) | 3-D view | **Tab** |
 | 3-D view | Hide the selected | 3-D view | **H** |
 | 3-D view | Hide everything else | 3-D view | **Shift+H** |
 | 3-D view | Show everything hidden | 3-D view | **Alt+H** |

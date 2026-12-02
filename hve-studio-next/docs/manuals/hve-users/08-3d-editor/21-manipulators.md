@@ -28,6 +28,21 @@ A **scene ghost** (a measured position such as Impact or Rest, drawn when **View
 
 The fields of **Event › Position / Velocity** and the **Vehicle Initial Conditions** section of Event Information show the same values and change with the gizmo.
 
+## The Human Gizmo
+
+Click a human in the 3-D view of the Event editor. The whole body is selected, and its gizmo is drawn at the pelvis:
+
+- **Red arrow** — drag to slide the body along the scene's X axis (forward).
+- **Green arrow** — drag to slide it along the scene's Y axis (right).
+- **Square** between the arrows — drag to slide it in both at once.
+- **Yellow ring** — drag around it to turn the body about the vertical.
+
+**Tab** steps through the body's parts (Abdomen, Chest, Neck, Head, the legs and the arms; **Shift+Tab** goes back), and back to the pelvis, which stands for the whole body, as in HVE: with the pelvis the body is positioned, with any other part that part is posed. A part's gizmo is **three rings** on it, red, green and blue, about the part's own axes: drag around one to turn the part about its joint, and every part below it follows (turning the upper arm swings the lower arm with it). **Ctrl+click** picks a part directly. The line at the top of the view names the selected part.
+
+A drag on a handle is the same move or turn as **G** and **R** below, with its axis locked: hold **Ctrl** to snap a turn to 5°, press **Esc** or right-click during the drag to put the body back, and the release keeps it, as one undo step. The gizmo is not offered while results are on screen (**Reset** the run to edit the start).
+
+The key is the **Edit Mode** key (Options › Preferences › Keymap): Tab unless it has been rebound, which the Event editor has no other use for.
+
 ## Keyboard Operators (G and R)
 
 With the mouse pointer over the 3-D view of the Event editor, press:
