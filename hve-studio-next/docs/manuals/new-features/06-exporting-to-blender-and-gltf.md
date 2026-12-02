@@ -12,6 +12,7 @@
 | Re-running the case | Re-export and re-import: **new** objects, so materials, cameras and modifiers you set up in Blender on the old import are orphaned | Fetch again: the **same** objects are updated, so your Blender work survives |
 | Node materials | Baked to glTF's fixed material model | Sent as real node graphs |
 | Keyframes on materials | Values at t = 0 only | Real Blender keyframes |
+| Crush | Shape keys, keyed over the run | Shape keys, keyed over the run (**Damage**) |
 | Cameras | Yes; no lens shift, lens at t = 0 | Yes; lens, shift and motion keyed |
 | Sky and sun | No | Yes (the World and its Sky Texture) |
 | Readers | Any glTF reader | Blender only |
@@ -40,6 +41,7 @@ item glTF could not carry — is added to **Tools › Audit Log**.
 | --- | --- |
 | Vehicle bodies | One object per vehicle: its real mesh (`.h3d`/`.iv`/`.wrl`) when it has one, otherwise the same generated body the physics uses |
 | Motion | Position and rotation keys on each body, sampled at 30 frames per second |
+| Crush | Each crushed vehicle's damage as it forms, as morph targets (Blender **shape keys**) on its body and its lit lenses, with their values keyed over the run (below) |
 | Wheels | One child object per wheel at its axle position, animated with steer, spin and camber; a motorcycle gets one wheel per axle, on the centerline |
 | The site | The imported terrain, as a static mesh |
 | Humans | The solved event's occupants and pedestrians, one ellipsoid per body segment, animated in position, rotation and size, each wearing its segment's material or color |
@@ -47,6 +49,19 @@ item glTF could not carry — is added to **Tools › Audit Log**.
 | Texture coordinates | On a body or a surface whose source has them, so an image material travels |
 | Cameras | Every saved camera, keyed per frame when it rides a vehicle or is keyframed |
 | Lights | Each vehicle's lamps, riding with it, and every site light (Environment panel › Lights), as `KHR_lights_punctual` point and spot lights |
+
+**Crush.** A vehicle the run crushed carries the crushed body the 3-D view
+draws, frame by frame. The crush forms during contact and then holds, so the
+file holds one morph target (in Blender, one **shape key**, named for its
+instant, such as *Crush 0.133 s*) for each frame at which the crush changes, and the targets' values
+are keyed at every frame so that playing the animation shows the damage form as
+the 3-D view shows it. At most 48 such shapes are kept per vehicle; a longer
+contact keeps its first, its last (the settled crush) and shapes evenly between,
+and the frames between them blend from one to the next. The export summary in
+**Tools › Audit Log** names each crushed vehicle and how many shapes it
+carries; if any of a body's points do not line up with the body the 3-D view
+draws, it says how many, and those points are exported undamaged. The wheels
+are not crushed. A scanned vehicle drawn as points carries no crush.
 
 In Playback mode (F6), with a [playback sequence](07-video-and-playback-sequences.md)
 active, the export carries the whole sequence: each vehicle the sequence places moves, and
@@ -70,10 +85,6 @@ t = 0).
 
 ### What glTF does not carry
 
-- **No crush.** The deformed body is not written; the exported vehicle is
-  undamaged. (File › Render Image (Ray Traced) and a ray-traced recording do
-  show the crush: they take it from the 3-D view. In Blender, the live link's
-  **Damage** sends it.)
 - **No sky, sun or world**, and no ground plane.
 - **Lens shift** on a camera (exported unshifted, and said), and a keyed lens
   after t = 0.
@@ -125,7 +136,7 @@ The **HVE** tab's buttons, once connected:
 | **Fetch Everything** | All of the below |
 | **Geometry** | Vehicle bodies (with one material slot per mesh part), wheels and the terrain (one material slot per road surface). **Wheels** and **Terrain** toggles above choose whether to include them |
 | **Motion** | The solved motion as keyframes, frame 1 = t 0, at **Sample FPS** (default 30) |
-| **Damage** | The crushed shape of each body, at the end of the run |
+| **Damage** | Each body's crush as it forms over the run, as shape keys keyed on the Motion timeline (below) |
 | **Humans** | Occupants and pedestrians, one object per body-segment ellipsoid, animated |
 | **Materials** | Every node material as a Blender node tree, assigned to bodies, parts, surfaces, humans and the World |
 | **Cameras** | Every saved camera, as Blender cameras in an *HVE Cameras* collection |
@@ -146,8 +157,9 @@ the generic body standing in for it looks entirely plausible.
 ### Live Preview
 
 **Live Preview** shows the pose in Blender **while HVE Studio solves**, and the
-damage as it forms. The motion fetched after the run is the authoritative one;
-the preview is for watching. Press it again (it reads *Live Preview (running)*)
+damage as it forms (as one shape key, *HVE Crush*, which replaces an earlier
+fetch's timed damage keys). The motion and damage fetched after the run are the
+authoritative ones; the preview is for watching. Press it again (it reads *Live Preview (running)*)
 to stop.
 
 ### HVE Studio's look
@@ -164,8 +176,17 @@ through the compositor (your own compositor nodes are kept) and needs Blender
   generic body; one material slot per named part.
 - **Motion** — body position and rotation, and each wheel's rotation and
   suspension travel, per frame.
-- **Damage** — the deformed vertices of each crushed body. In Playback mode, each
-  vehicle's damage from the event that holds it at that moment.
+- **Damage** — each crushed body's crush **over the run**, the shape HVE
+  Studio's 3-D view draws at each instant. As in a glTF export, every instant at
+  which the crush changes becomes a shape key named for it (*HVE Crush 0.133 s*),
+  and its value is keyed at **Sample FPS** on the same timeline as the Motion
+  fetch, so playing the scene shows the damage form (at most 48 shapes per
+  vehicle; a longer contact blends between its first, its last and shapes
+  evenly between). Fetching Damage again replaces those keys. In Playback mode,
+  each vehicle's damage comes from the event that holds it at that moment. A
+  vehicle HVE Studio draws as points has no such track; it gets its crush at
+  the end of the run as one key, *HVE Crush*, as does every vehicle when the
+  add-on talks to an HVE Studio older than this feature.
 - **Humans** — every segment ellipsoid, wearing its segment's material, else the
   figure's, else the segment's color. In Playback mode, the sequence's bodies,
   each from its own event.
@@ -196,7 +217,7 @@ HVE Studio's for negative inputs.
 - Wheel **position** (a wheel driven out of its arch by wheel damage) is not
   animated; rotation and suspension travel are.
 - Live Preview resends damage only when new vertices enter the crush; fetch
-  **Damage** after the run for the settled shape.
+  **Damage** after the run for the damage over the whole run.
 - Vehicle shading (Auto Smooth) is not carried.
 
 ## Without a window

@@ -387,8 +387,8 @@ the surface's properties) changes that choice.
     description the glTF export writes and lights it the way the viewport
     does. A traced picture and the viewport's picture of the same instant
     therefore show the same scene and materials, lit two ways. The crush is
-    the one exception to "the same description": the export writes each body
-    undamaged, and the picture takes the crushed shape from the view. Glass is a thin
+    taken from the view at the very instant traced, rather than from the
+    export's crush shapes, which are sampled once a frame. Glass is a thin
     pane (no refraction), and procedural node textures travel as the constant
     the glTF bake gives them.
 
