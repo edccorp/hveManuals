@@ -78,9 +78,18 @@ box. With **Today's** scheme a plain left drag orbits, as before: hold
 
 What acts on the whole selection: **G**, **R** and **S** (move, turn and scale
 them together, below), **H** (hides every selected surface; **Alt+H** shows all
-again) and the Outliner, which highlights each of them. The **Surface Type**
-and friction rows of **Selected Surface** edit one surface, the **active** one
-(the one picked last); with several selected, the panel says so.
+again), the Outliner, which highlights each of them, and the **Surface Type
+and Friction** rows of **Selected Surface**. Those rows show the **active**
+surface (the one picked last), and a change you make there goes to every
+selected surface, but only the row you changed: setting the friction of five
+selected surfaces leaves each one's stiffness and soil as they were. The type
+goes to each surface itself; the friction, stiffness, water and texture go to
+the surface each one is driven on (see the note below). Scenery (type Other)
+and a surface whose Drive switch is off take the type only. **Reset to File
+Value** resets the active surface alone.
+
+A box does not take generated surfaces (the Surface Generator's) or aerial
+pictures; click those one at a time.
 
 > **NOTE:** A site taken from an HVE case stores its ground twice: the objects
 > that are DRAWN (each road, curb, friction zone and building of the
@@ -88,7 +97,10 @@ and friction rows of **Selected Surface** edit one surface, the **active** one
 > drawn object of one type and material into one drivable surface, so a
 > tutorial's four friction zones are driven on as ONE surface, and a site's
 > roads can all be one surface. A click selects the drawn **object** under the
-> pointer, not that merged surface (which would select the whole site). The
+> pointer, not that merged surface (which would select the whole site). It
+> does so also where nothing drivable lies under the pointer, such as a drawn
+> object seen against the sky or a hairline gap between drivable polygons,
+> where a click used to count as a click on empty sky and clear the selection. The
 > panel then says which surface it is **driven on as**, and its friction,
 > stiffness, water and texture rows are that surface's: a change there changes
 > every object HVE merged into it, and the panel says how many share it.
