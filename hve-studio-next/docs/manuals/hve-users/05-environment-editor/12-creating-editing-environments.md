@@ -491,9 +491,8 @@ The **Site Placement** section places the site in the world, and so sets the
 world's coordinate system on the site: the origin (0, 0, 0) every vehicle and
 event is positioned from, and which way is forward. It moves the whole site —
 the ground the vehicles drive on and its picture together, and every aerial
-picture that **moves with the site** (a picture chosen by file does; a
-downloaded or georeferenced one stays where it is in the world, so the site can
-be lined up with it — see *Aerial Images*):
+picture with it — a picture chosen by file, a downloaded or georeferenced one
+and one in an older case alike (see *Aerial Images*):
 
 - **Move X (forward)**, **Move Y (right)** and **Move Z (up)** — how far the
   site is moved, in the length units of **Preferences**.
@@ -759,8 +758,9 @@ the **Aerial Pictures** section of the Environment Designer's **Import** stage
   do this themselves.
 - **World Bounds** — the X and Y coordinates of the image's upper-left
   (**UL X**, **UL Y**) and lower-right (**LR X**, **LR Y**) corners, which
-  fix its position and scale. For a picture that moves with the site they are
-  in the site's own coordinates. **Default** restores ±100 m.
+  fix its position and scale. They are in the site's own coordinates, so
+  **Site Placement** moves the picture with the site. **Default** restores
+  ±100 m.
 - **Placement** — the picture's size in pixels and on the ground (and one
   pixel's size), marked *stretched* when the ground's width:height is not the
   image's own.
@@ -769,13 +769,18 @@ the **Aerial Pictures** section of the Environment Designer's **Import** stage
     - **Turn left 90** and **Turn right 90** turn the picture a quarter turn
       about its center, counterclockwise or clockwise seen from above, keeping
       its size.
-    - **Moves with the site** — on, the picture is part of the site: **Site
-      Placement** moves, turns and scales it with the site's surfaces. Off, it
-      stays where it is in the world when the site moves, which is right for a
-      downloaded or georeferenced picture the site is being lined up with. A
-      picture chosen by file starts on; a download, a placed picture and every
-      picture in a case saved before this switch existed start off. Switching
-      it keeps the picture where it lies at that moment.
+    - **Every picture moves with the site.** **Site Placement** moves,
+      turns and scales it with the site's surfaces; there is no switch. A
+      downloaded or georeferenced picture, and a picture in a case saved
+      before this rule, is placed in the world when it arrives: once the site
+      is loaded it is taken into the site exactly where it lies, and moves
+      with the site from then on. A site turned by an angle that is not a
+      quarter turn cannot keep such a picture's angle (a picture turns in
+      quarter turns), so it is drawn turned by the difference and the panel
+      says by how much; re-fit it with **Turn left 90** / **Turn right 90**
+      and the **Scale** tool. Because the picture moves with the site, line
+      the two up by moving the PICTURE — its **World Bounds**, the **Scale**
+      tool and the quarter turns — not by moving the site.
     - **Scale from two points on the picture** — HVE's Image Tool scale:
       press **Pick two points**, then click the two ends of the picture's own
       graphic scale (or any two points a known distance apart) in the 3-D
