@@ -123,8 +123,16 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
 - It starts where it sat, in the posture you gave it, moving as the seat moved.
 - It meets the **vehicle nearest the motorcycle** at that instant -- that
   vehicle's mesh, as the run crushed it -- its **own motorcycle's** mesh, as
-  the machine moves on after it, and the **road**. With no other vehicle in the
-  event it meets its own machine only.
+  the machine moves on after it, and the **road** -- the site, when the event
+  uses one as terrain. With no other vehicle in the event it meets its own
+  machine only.
+- It also meets **every other vehicle of the event** (since December 3, 2026),
+  by its collision mesh: rigid (its crush does not move it) and without its
+  tires. Two way by lockstep, its push goes back into those vehicles too, and
+  the run status gives the push on each. Solved by passes, the push goes back
+  only to the struck vehicle and the motorcycle, and the status says so. At
+  most six vehicles are met, which is GATB's limit. Before December 3, 2026 a
+  rider thrown into a third vehicle passed through it; rerun such a case.
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then
