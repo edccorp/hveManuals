@@ -38,7 +38,7 @@ time-dependent values follow the playback position.
 Choose **Select Variables...** in the Key Results panel to choose what it lists.
 **Group columns by** arranges the columns, **Vehicle name in column titles**
 labels them, and **Sections...** hides and shows the panel's sections. **Export
-CSV...** and **Copy CSV** take the table out.
+CSV...** and **Copy table** take the table out.
 
 ### Coordinate Axes
 

@@ -46,7 +46,7 @@ force, energy, maximum speed, distance traveled and heading change. With
 **Follow playback time** ticked, time-dependent values follow the playback bar.
 **Select Variables...** chooses what is listed, **Group columns by** arranges
 the columns, **Vehicle name in column titles** labels them, and **Export CSV...**
-or **Copy CSV** take the table out. **Sections...** hides and shows sections.
+or **Copy table** take the table out. **Sections...** hides and shows sections.
 Right-click a section header for **Move up**, **Move down**,
 **Hide this section**, **Show all sections** and **Reset order** (or drag one
 header onto another to reorder).

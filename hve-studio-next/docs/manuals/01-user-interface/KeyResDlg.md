@@ -19,8 +19,21 @@ A table of the variables chosen for this event, one row per output time step. It
 ### Select Variables...
 Opens the [Variable Selection Dialog Box](../11-reports-output/VarSelDlg.md) to choose the table's columns. Each event keeps its own selection, and the Output Graph keeps a separate one.
 
-### Export CSV..., Copy CSV
-Write the table to a CSV file, or copy it to the clipboard. The export includes every selected variable even when the table shows only the first ones.
+### Export CSV...
+Writes the table to a CSV file. The file includes every selected variable even when the table shows only the first ones.
+
+### Copy table
+Copies the whole table to the clipboard as tab-separated text, so it pastes straight into Excel (or any spreadsheet) one value per cell, with no import step. The copy has three heading rows, as HVE's Variable Output copy does:
+
+| | V1 Tutorial - Ford Escort | V2 ... |
+|---|---|---|
+| Time | CG X | CG X |
+| (s) | (ft) | (ft) |
+
+The first row names the vehicle (or occupant) each column belongs to, whether or not **Vehicle name in column titles** is on; the second names the variable, with the wheel position for a wheel or tire variable; the third gives its units. The values follow, one row per time step, as plain numbers with no thousands separators. A value the run did not compute is an empty cell.
+
+### Selecting and copying cells
+Drag over the table to select a block of cells; drag down the **Time** column to select whole rows. **Shift**+click extends the selection from the last cell clicked, and **Ctrl+A** selects every row. **Ctrl+C** copies the selection, with the same three heading rows and the Time column, ready to paste into Excel; with nothing selected it copies the whole table. **Escape** clears the selection. A plain click on a row still moves playback to that instant; a drag selects without moving it. Columns copy in the order and with the visibility shown, so a column you dragged elsewhere or hid from the header's right-click menu copies the same way.
 
 ### Follow playback time
 Highlights the row at the current playback time and brings it into view whenever the
@@ -46,7 +59,7 @@ With a playback sequence selected, the panel follows the **sequence** rather tha
 
 With no sequence selected, the Playback editor shows the active event as the Event editor does.
 
-Click a row to move playback to that instant. A value the run did not compute (for example a channel that is not finite) is shown as `--` rather than a number. Variable names that no engine computes carry *(not computed)* in their name, and they read zero for every run — in HVE as well.
+Click a row to move playback to that instant (drag to select cells instead). A value the run did not compute (for example a channel that is not finite) is shown as `--` rather than a number. Variable names that no engine computes carry *(not computed)* in their name, and they read zero for every run — in HVE as well.
 
 Position (X, Y), heading and speed are chosen with **Select Variables...** like any other channel. **Output › Export Variables...** writes the selected variables to a file, with a choice of format, interval and coordinate system.
 
@@ -54,7 +67,7 @@ Position (X, Y), heading and speed are chosen with **Select Variables...** like 
     One panel for the event instead of one window per object, and a full time history instead of the value at the current time step. The **Select Variables...** button is available for every event.
 
 !!! tip "New in HVE Studio"
-    The **Summary** and **vs. original HVE** sections, and CSV export.
+    The **Summary** and **vs. original HVE** sections, and CSV export. **Copy table** and **Ctrl+C** copy as HVE's Variable Output did (Ctrl+C), tab-separated under vehicle, variable and units rows.
 
 See also the *Key Results* preference in HVE's User Preferences dialog, which HVE Studio does not have ([User Preferences Dialog Box](PrefDlg.md)).
 

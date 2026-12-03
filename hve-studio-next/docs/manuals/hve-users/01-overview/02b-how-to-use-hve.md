@@ -73,7 +73,7 @@ appearance.
 The **Key Results** panel's *Variable Output* section (Output › Key Results...) lists
 the selected variables at each output time. **Select Variables...** (or **Output ›
 Variable Selection...**) chooses the variables (HVE's Variable Selection
-dialogs); **Copy CSV** and **Export CSV...** take the table out.
+dialogs); **Copy table** (or a selection and **Ctrl+C**) and **Export CSV...** take the table out.
 
 ![Figure 2-37](../images/hvn-01-variable-selection.png)
 *Figure 2-37: The Select Output Variables dialog.*
@@ -265,7 +265,7 @@ that folder is added to the list (see
     HVE Studio does not print, either from its windows or from dialogs, and has no
     Print To File. Save the output instead and print it from another program:
 
-    - **Key Results**: **Export CSV...** (or **Copy CSV**)
+    - **Key Results**: **Export CSV...** (or **Copy table**, which pastes straight into Excel)
     - **Selected variables**: **Output › Export Variables...**
     - **HVE Reports** (including the Accident History): **Save This Page**,
       **Save All Pages** (text), **Save Page as HTML**, **Save All Pages as

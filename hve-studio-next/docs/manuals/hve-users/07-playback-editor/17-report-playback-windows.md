@@ -54,7 +54,7 @@ HVE displays the results of each event in Report Windows of several kinds. In HV
 - **Variable output** — the output tracks (see [Chapter 16](../06-event-editor/16-event-model-definition.md)):
     - **Output › Variable Selection...** chooses the channels to show.
     - **Output › Output Graph...** plots the selected channels against time (**Select Variables...**, **Format...**).
-    - **Output › Key Results...** lists them at each output step in its *Variable Output* section (**Export CSV...**, **Copy CSV**).
+    - **Output › Key Results...** lists them at each output step in its *Variable Output* section (**Export CSV...**, **Copy table**).
     - **Output › Export Variables...** writes the selected channels of the event on screen to a file (CSV, tab-separated text or MATLAB), at a chosen interval and in SAE or Conventional signs.
 - **Trajectory simulation** — the Viewport itself.
 
