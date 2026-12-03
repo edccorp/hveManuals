@@ -15,7 +15,7 @@ directly.
 !!! note "HVE Studio"
     After a run the crushed mesh is drawn in the 3-D viewport and follows the
     playback time: undamaged before contact, then deforming as the run
-    proceeds. **Smooth crush deformation** (Event › Vehicle Mesh, *Damage
+    proceeds. **Smooth crush deformation** (Vehicle › Editors › Vehicle Mesh, *Damage
     Display*) spreads the crush over the surrounding shell for display; it does
     not change any reported number. See [DamageStudio](../DamageStudio/README.md)
     for the other crush displays.

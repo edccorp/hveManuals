@@ -133,6 +133,15 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
   only to the struck vehicle and the motorcycle, and the status says so. At
   most six vehicles are met, which is GATB's limit. Before December 3, 2026 a
   rider thrown into a third vehicle passed through it; rerun such a case.
+- Its **restraints** do not act once it leaves the machine: a belt or airbag the
+  event states for the rider is not applied to the thrown body, and the status
+  says so.
+- **Only the rider is simulated as a body in an event with a rider.** A
+  pedestrian in that event is not simulated (the vehicles pass through it) and
+  the vehicles' occupants ride as rigid mass, whatever **Couple the occupants
+  two-way** would do in another event: that box is not offered there. An
+  orange note under **Humans in Event** and the run status say so. Put the
+  pedestrian or the occupants in an event of their own to simulate them.
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then

@@ -893,10 +893,11 @@ The Vehicle Mesh Event Set-up parameters are defined in Table 16-9.
 | Relaxation Length | UtVehPercent | Determines the amount of reduction in displacement vector |
 
 !!! note "HVE Studio"
-    **Tessellate** and the maximum triangle leg are on the **Vehicle Mesh**
-    dialog (Event › Vehicle Mesh...), under *DyMESH Contact Mesh
-    Preparation*, together with a **Weld distance**; they can be stated for
-    this event or left at the vehicle's own values. **Friction** and
+    **Tessellate** and the maximum triangle leg, with a **Weld distance**,
+    are the vehicle's own on the **Vehicle Mesh** window (Vehicle › Editors ›
+    Vehicle Mesh..., Collision tab, *DyMESH Contact Mesh Preparation*); this
+    event can state its own in **Event › DyMESH Options...** (*This event
+    states its own preparation*), which then wins. **Friction** and
     **Relaxation Length** are on the **DyMESH Options** dialog, under
     *Inter-Vehicle Contact (fallback)*, with a per-pair override for each
     pair of vehicles. HVE's Restitution Energy is not offered because no

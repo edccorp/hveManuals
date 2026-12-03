@@ -256,7 +256,7 @@ The current vehicle may be visualized using a simplified vehicle shape or an
 actual 3-D geometry file created by digitizing the vehicle. If a 3-D
 geometry file is available for the current vehicle, it is assigned with the
 **Mesh File** field in the **3D Geometry** section of the Vehicles panel, or
-in the **Vehicle Mesh** window (Vehicle › Editors › Vehicle Mesh, Event › Vehicle Mesh,
+in the **Vehicle Mesh** window (Vehicle › Editors › Vehicle Mesh, the Vehicle Designer's Geometry stage,
 or **Vehicle Mesh...** in the 3D Geometry section), which also holds every
 other setting of the model.
 

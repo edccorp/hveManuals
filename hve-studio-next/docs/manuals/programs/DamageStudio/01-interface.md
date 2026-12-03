@@ -121,7 +121,7 @@ The 3-D viewer displays the current impulse center and PDOF vector, as well as a
     default); or feed Crush through a Map Range and a Color Ramp yourself, to
     color a vehicle by its crush depth. It follows
     the playback time. It is a display of the deformed mesh: with **Smooth crush
-    deformation** on (Event › Vehicle Mesh), it shows the smoothed shape, not
+    deformation** on (Vehicle › Editors › Vehicle Mesh), it shows the smoothed shape, not
     only the vertices the solver crushed. It is not sent through the Blender
     live link or baked into glTF.
 

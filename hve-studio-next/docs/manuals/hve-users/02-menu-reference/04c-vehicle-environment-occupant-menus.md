@@ -69,8 +69,9 @@ designer stage, so the submenu is for a reader who wants one dialog alone.
       A brake design's lining friction is in the Brake Designer.
 
 !!! note "HVE Studio"
-    The Accelerometers, Vehicle Mesh, Airbags and Belt Restraint
-    dialogs are also on the Event menu. While Contact Surfaces, Airbags
+    The Accelerometers, Airbags and Belt Restraint
+    dialogs are also on the Event menu. Vehicle Mesh is not: HVE has it there,
+    but every field in it belongs to the vehicle in every event. While Contact Surfaces, Airbags
     or Belt Restraint is open, that equipment is drawn in the
     viewport; View › Scene Display › Occupant Equipment draws it at any time.
 

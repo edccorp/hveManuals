@@ -470,7 +470,7 @@ The pulse table itself can be edited row by row, and **Import file...** and
 
 ### Vehicle Mesh
 
-**Event › Vehicle Mesh...** assigns the vehicle's 3-D body mesh, places it, and
+**Vehicle › Editors › Vehicle Mesh...** (and the Vehicle Designer's Geometry stage) assigns the vehicle's 3-D body mesh, places it, and
 sets what DyMESH collides and the vehicle's default contact mesh preparation
 (tessellation, maximum side length, vertex weld distance), in four tabs: File &
 Placement, Collision, Display and Wheel Images. The event's own mesh

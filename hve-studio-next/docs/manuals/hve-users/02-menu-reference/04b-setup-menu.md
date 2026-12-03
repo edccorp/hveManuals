@@ -110,7 +110,7 @@ See the dialog reference: [Collision Pulse](../../11-reports-output/ColPulse.md)
 
 ## VEHICLE MESH
 
-**Menu Option:** Event › Vehicle Mesh...
+**Menu Option:** Vehicle › Editors › Vehicle Mesh... (not on the Event menu; see the note below)
 
 **Purpose:** Assign and prepare the selected vehicle's 3-D body mesh.
 
@@ -129,9 +129,16 @@ See the dialog reference: [Collision Pulse](../../11-reports-output/ColPulse.md)
   of the collided one, shading and how damage is displayed.
 - **Wheel Images** — the picture on each wheel's face.
 
-The same window is on the Vehicle menu, and **Vehicle Mesh...** in the
-Vehicles panel's **3D Geometry** section opens it; see
+The Vehicle Designer's **Geometry** stage hosts the same window, and
+**Vehicle Mesh...** in the Vehicles panel's **3D Geometry** section opens it; see
 [Geometry File](../04-vehicle-editor/11a-sprung-mass.md#geometry-file).
+
+!!! note "HVE Studio"
+    HVE offers Vehicle Mesh on the Event menu. HVE Studio does not: every
+    field in it belongs to the vehicle and is the same in every event it is
+    in, so it is edited with the vehicle (Vehicle editor, F3). What an event
+    states for itself -- its own contact mesh preparation for each vehicle,
+    and the inter-vehicle contact -- is **Event › DyMESH Options...**.
 
 ![The Vehicle Mesh window](../images/hvn-01-vehicle-mesh.png)
 *The Vehicle Mesh window.*

@@ -29,8 +29,8 @@ Auto Smooth fixes both while keeping the edges that should be sharp.
 
 Where:
 
-- **Vehicle › Editors › Vehicle Mesh...** (Vehicle editor) or **Event › Vehicle Mesh...**
-  (Event editor), section **Shading**; or
+- **Vehicle › Editors › Vehicle Mesh...** (Vehicle editor), or the Vehicle Designer's
+  Geometry stage, section **Shading**; or
 - the **Shader Editor**, with the vehicle selected — the **Shading** controls
   under its material slots. The two are the same control.
 

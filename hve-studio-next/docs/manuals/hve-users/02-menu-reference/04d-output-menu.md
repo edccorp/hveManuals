@@ -267,7 +267,7 @@ undamaged surface) and **Total Depth** (in to the damaged surface): HVE's defini
 the crush depth at every elevation and station, and **Copy Table** copies the profile and that grid,
 tab-separated, for a spreadsheet.
 
-The measurement is the drawn body's: with **Smooth crush deformation** on (Event › Vehicle Mesh) it is the
+The measurement is the drawn body's: with **Smooth crush deformation** on (Vehicle › Editors › Vehicle Mesh) it is the
 smoothed shape. A vehicle drawn as a box has no surface to measure, and a time before the impact says nothing is
 crushed. The engine's own end-of-run crush tables, at its fixed four zones, stay on the *DAMAGE DATA* page of
 **Output › HVE Reports**.

@@ -515,7 +515,7 @@ SIMON uses the following event set-up options. In HVE Studio each is on the **Ev
 - Position/Velocity — Humans (the occupant's vehicle under **Humans in Event**; its position and **Body Pose...** under *Vehicle Initial Conditions* › *Humans*, in Event Information)
 - Driver Controls (**Event › Driver Controls...** and **Event › Path Follower...**)
 - Collision Pulse (**Event › Collision Pulse...**)
-- Vehicle Mesh (**Event › Vehicle Mesh...** and **Event › DyMESH Options...**)
+- Vehicle Mesh (**Vehicle › Editors › Vehicle Mesh...**, the vehicle's own, and **Event › DyMESH Options...**, this event's)
 - Vehicle Payload (**Event › Payload...**)
 - Vehicle Wheels (**Event › Wheels...**)
 - Accelerometers (**Event › Accelerometers...**)
@@ -629,7 +629,7 @@ SIMON supports a user-entered collision pulse table, available from **Event › 
 
 #### Vehicle Mesh
 
-The Vehicle Mesh options used by SIMON include the ability to tessellate the vehicle mesh, assign inter-vehicle friction and relaxation length values between the selected object and target objects. These options are used in vehicle collision simulations by the DyMESH 3-D collision algorithm. In HVE Studio the *Vehicle Mesh* window (**Event › Vehicle Mesh...**, also on the Vehicle menu) assigns the vehicle's mesh file and, on its Collision tab under **DyMESH Contact Mesh Preparation**, sets the vehicle's default tessellation, maximum leg length and weld distance. For this event only, tick **This event states its own preparation** under the vehicle in **Event › DyMESH Options...**, section **Contact Mesh Preparation (per vehicle)**. The per-pair inter-vehicle friction and relaxation length are in the grid at the bottom of **Event › DyMESH Options...**.
+The Vehicle Mesh options used by SIMON include the ability to tessellate the vehicle mesh, assign inter-vehicle friction and relaxation length values between the selected object and target objects. These options are used in vehicle collision simulations by the DyMESH 3-D collision algorithm. In HVE Studio the *Vehicle Mesh* window (**Vehicle › Editors › Vehicle Mesh...**, and the Vehicle Designer's Geometry stage; HVE has it on the Event menu, but nothing in it is per event) assigns the vehicle's mesh file and, on its Collision tab under **DyMESH Contact Mesh Preparation**, sets the vehicle's default tessellation, maximum leg length and weld distance. For this event only, tick **This event states its own preparation** under the vehicle in **Event › DyMESH Options...**, section **Contact Mesh Preparation (per vehicle)**. The per-pair inter-vehicle friction and relaxation length are in the grid at the bottom of **Event › DyMESH Options...**.
 
 #### Vehicle Payload
 
