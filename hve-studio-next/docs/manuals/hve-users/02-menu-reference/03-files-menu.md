@@ -111,9 +111,13 @@ and opens the folder it points at.
 The **View** list at the top right of the file list switches between **Details** (name,
 size and date, sortable by column) and **Medium icons** or **Large icons**, which show the
 folders and files together as icons: a folder opens on a double-click, a file is selected
-with a click and opened with a double-click. Each file's icon is colored by its kind (case,
-vehicle mesh or site geometry, image, database) and labeled with its extension; hold the
-pointer over one for its full name, size and date. The view you choose is kept for the next
+with a click and opened with a double-click. On Windows, each file and folder shows the
+icon Windows itself uses for its type -- a Word document's, an Excel workbook's, a
+folder's -- in the icon views and beside its name in **Details**, so a file can be told by
+its type at a glance. Where Windows has no icon for a type (and on other platforms and in
+the browser version), the file's icon is colored by its kind (case, vehicle mesh or site
+geometry, image, database) and labeled with its extension. Hold the pointer over one for
+its full name, size and date. The view you choose is kept for the next
 time the browser opens.
 
 In every view a folder opens on a **double-click** (in the **Folders** list too, and **.. (up)**);

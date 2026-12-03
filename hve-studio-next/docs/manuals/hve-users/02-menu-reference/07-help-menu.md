@@ -141,14 +141,29 @@ installed yet** -- so on a newly set-up computer the vehicle data is offered
 without asking. **Activating a license** (or importing a license file) checks at
 once. These checks show a notice only when there is something to install.
 
-**A newer version of HVE Studio.** A notice at the top right of the window names
-the new version, the version you have, its release date and its download size.
-**Download** saves its installer for your computer's platform in your Downloads
+Anything you can act on -- a newer version, newer vehicle data, a download in
+progress, an installer ready to run -- appears in one **HVE Studio Updates**
+window in the middle of the screen. It waits until any open menu or dialog is
+closed, and it does not take the keyboard from a field you are typing in. A run
+in progress is never interrupted: the window appears after the run. Its close
+button (X) hides everything in it for this session, like **Later**. Only the
+result of a check you asked for from this menu that finds nothing new ("Checking
+for updates...", then that you have the newest version) is a small note in the
+bottom-right corner, with **OK**.
+
+**A newer version of HVE Studio.** The window names the new version, the version
+you have, its release date and its download size, and the folder the installer
+will be saved in (*Save in*, your Downloads folder unless you chose another).
+**Change...** picks another folder; the choice is remembered, and is also under
+**Options › Preferences... › Updates** (*Save downloaded updates in*). If the
+folder you chose no longer exists, the window says so and the Downloads folder is
+used. **Download** saves the installer for your computer's platform in that
 folder, with a progress bar, and keeps it only if it matches EDC's signed list.
-Nothing is installed for you: **Show in Folder** opens the folder, and you run the
-installer when you choose. The new version installs beside the one you have,
-which stays installed and opens your cases as before. **Release Notes** opens the
-release's notes in your browser; **Later** hides the notice for this session.
+Nothing is installed for you: when it is saved, **Run Installer** starts it,
+**Show in Folder** opens the folder, and **Close** closes the window. The new
+version installs beside the one you have, which stays installed and opens your
+cases as before. **Release Notes** opens the release's notes in your browser;
+**Later** hides the notice for this session.
 A test version (an alpha or beta) is offered only to a copy that is itself a test
 version, never to a release.
 
@@ -160,10 +175,9 @@ that version *requires a maintenance renewal*; the version you have keeps workin
 meshes and wheel images inside it) is a separate download from the program,
 installed once per computer in the EDC vehicle data folder (see
 [Vehicle databases](../../getting-started/04-cases-and-files.md#vehicle-databases)).
-When an update is available, a notice in the bottom-right corner of the window
-names the version, the version installed and the download size. **Install**
+When an update is available, the **HVE Studio Updates** window names the version, the version installed and the download size. **Install**
 downloads it, with a progress bar, then checks and unpacks it; **Later** hides
-the notice for this session. When it is done, the notice says where it was
+the notice for this session. When it is done, the window says where it was
 installed and how many vehicles the library now holds; **OK** closes it. If any
 step fails, the notice says why and the vehicle data already installed is left
 exactly as it was.

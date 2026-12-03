@@ -80,6 +80,12 @@ shows what it reached.
 ### Check for updates when HVE Studio opens
 **Once a day** (the default), **Every time it opens** or **Only when I ask**.
 
+### Save downloaded updates in
+The folder a new version's installer is saved in: your Downloads folder unless you
+choose another with **Change...**; **Use Downloads** goes back to it. The update
+window shows the same folder and can change it too. A chosen folder that no longer
+exists is shown as *Not used*, and the Downloads folder is used instead.
+
 !!! note "HVE Studio"
     - **Date Format** sets how dates are shown in the Audit Log, the file browser and the run report.
     - **Enable Auto-Save** (on by default) and **Interval (min)** write a recovery copy of the case, `<case>.autosave.hvex` beside it, while there are unsaved changes; the case file itself is never written. Saving the case removes the copy, and opening a case whose recovery copy is newer offers to open the copy.
