@@ -774,13 +774,16 @@ the **Aerial Pictures** section of the Environment Designer's **Import** stage
       downloaded or georeferenced picture, and a picture in a case saved
       before this rule, is placed in the world when it arrives: once the site
       is loaded it is taken into the site exactly where it lies, and moves
-      with the site from then on. A site turned by an angle that is not a
-      quarter turn cannot keep such a picture's angle (a picture turns in
-      quarter turns), so it is drawn turned by the difference and the panel
-      says by how much; re-fit it with **Turn left 90** / **Turn right 90**
-      and the **Scale** tool. Because the picture moves with the site, line
-      the two up by moving the PICTURE — its **World Bounds**, the **Scale**
-      tool and the quarter turns — not by moving the site.
+      with the site from then on, at whatever angle the site is turned (the
+      picture's own **Rotation** takes the part of the site's angle that is
+      not a quarter turn). Because the picture moves with the site, line the
+      two up by moving the PICTURE — its **World Bounds**, **Rotation**, the
+      **Scale** tool and **Apply move** — not by moving the site.
+    - **Rotation (deg)** — turns the picture by any angle about its middle,
+      after **Turn left 90** / **Turn right 90**: a positive angle turns it
+      to the right (clockwise seen from above), as Site Placement's **Yaw**
+      does. HVE's Image Tool > Rotate. The flat ground laid for the picture
+      is laid again when you finish editing it.
     - **Scale from two points on the picture** — HVE's Image Tool scale:
       press **Pick two points**, then click the two ends of the picture's own
       graphic scale (or any two points a known distance apart) in the 3-D
@@ -791,6 +794,20 @@ the **Aerial Pictures** section of the Environment Designer's **Import** stage
       kept, and the markers move with it. Pressing **Pick two points** turns
       the 3-D view to an orthographic Top view, so a click lands on the mark
       under the cursor.
+    - **Point 1 to X, Y** and **Apply move** — HVE's Image Tool > Origin:
+      moves the picture, keeping its size and angle, so the FIRST point
+      picked above lies at that X, Y. With 0, 0 the point becomes the world
+      origin — pick the spot on the picture the case's origin belongs at
+      (a survey point, a curb corner) and apply.
+- **A picture from an HVE case** — opening an HVE `.hve` brings the case's
+  own aerial image: its file, its corners, and HVE's rotation and shift,
+  laid where HVE lays it when it opens the case. Its **Record** says it came
+  from the HVE case. HVE's Image Tool treats a stored shift with the opposite
+  sign from the way HVE reopens a case, so a picture HVE's **Origin** tab
+  moved can sit elsewhere in HVE after reopening than where it was placed;
+  this follows the reopened picture, and its Record asks you to check one
+  that has a rotation or shift against HVE. The file must be found: beside
+  the case, or where the case says.
 - **Record** — whose picture it is and what it is, written by a download from
   the Location map or by a placement below and never by hand: the source and
   its dataset, the credit line, the acquisition date the source confirmed
