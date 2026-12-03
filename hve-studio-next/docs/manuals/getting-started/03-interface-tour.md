@@ -273,7 +273,8 @@ editors the playback controls after them, past a divider; when that row cannot
 hold the controls they take a third row of their own:
 
 - The run's state (**Not run**, **Completed**, ...); before a run **Play** runs
-  the event, and while it runs **Stop** ends it.
+  the event, and while it runs **Stop** ends it (keeping what it solved) and
+  **Reset** ends it and throws it away.
 - **Run Settings...** (and a click on the time readout at the end of the row, as
   in HVE) opens the run's settings over the view: the Event Designer's Run stage
   — **Run simulation**, **Reset**, and Simulation Controls (**Duration (s)**, the
