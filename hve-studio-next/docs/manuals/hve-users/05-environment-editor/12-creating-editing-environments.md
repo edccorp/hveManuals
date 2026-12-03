@@ -478,7 +478,10 @@ under the vehicles.
 The **Site Placement** section places the site in the world, and so sets the
 world's coordinate system on the site: the origin (0, 0, 0) every vehicle and
 event is positioned from, and which way is forward. It moves the whole site —
-the ground the vehicles drive on and its picture together:
+the ground the vehicles drive on and its picture together, and every aerial
+picture that **moves with the site** (a picture chosen by file does; a
+downloaded or georeferenced one stays where it is in the world, so the site can
+be lined up with it — see *Aerial Images*):
 
 - **Move X (forward)**, **Move Y (right)** and **Move Z (up)** — how far the
   site is moved, in the length units of **Preferences**.
@@ -720,17 +723,57 @@ the **Aerial Pictures** section of the Environment Designer's **Import** stage
 - **Picture** — which picture the dialog edits: the **Base image**, or one of
   the layers above it, listed in drawing order (the last draws on top).
   **New layer** adds an empty layer above the others (up to sixteen) and
-  selects it, so the file, download or placement that follows goes into it;
-  **Delete layer** removes the selected layer.
+  selects it, so the file, download or placement that follows goes into it.
+  **Remove picture** takes the chosen picture out of the case — the base
+  image as well as a layer: its photograph leaves every surface material that
+  wears it, and the flat ground that was laid for it (*Aerial ground* and the
+  picture's name) is deleted. A layer is removed and the ones above it move
+  down; the base image is emptied. **Edit › Undo** puts all of it back in one
+  step. While results are on screen, or once the site has been moved, the
+  ground stays (the panel says so) and can be deleted in the Outliner.
 - **Name** — how the Outliner and the Picture list name it; empty, the file's
   name is used.
 - **Image File** — the image (PNG, JPEG, BMP or TGA). A file chosen here is
-  laid as ground at once (see *The picture is ground*, below).
+  laid as ground at once (see *The picture is ground*, below), **upright in a
+  Top view** — the top of the image toward the top of the screen, whatever the
+  case's North — on ground of the image's own width:height (its width is the
+  width the picture had, 200 m for a new one), and it **moves with the site**.
+  Set its real size with the **Scale** tool below.
 - **In the ground** — how many surface materials the photograph is in, and
-  **Lay as ground** (or **Lay as ground again**) to do it now.
+  **Lay as ground** (or **Lay as ground again**) to do it now. Laying it again
+  replaces the flat ground laid for it before, so after editing the **World
+  Bounds** by hand, lay it again to bring the ground to the new edges. **Apply
+  scale**, **Turn left 90**, **Turn right 90** and **Fit to the image's shape**
+  do this themselves.
 - **World Bounds** — the X and Y coordinates of the image's upper-left
   (**UL X**, **UL Y**) and lower-right (**LR X**, **LR Y**) corners, which
-  fix its position and scale. **Default** restores ±100 m.
+  fix its position and scale. For a picture that moves with the site they are
+  in the site's own coordinates. **Default** restores ±100 m.
+- **Placement** — the picture's size in pixels and on the ground (and one
+  pixel's size), marked *stretched* when the ground's width:height is not the
+  image's own.
+    - **Fit to the image's shape** keeps the picture's width and sets its
+      height from the image, about its center (HVE's rule).
+    - **Turn left 90** and **Turn right 90** turn the picture a quarter turn
+      about its center, counterclockwise or clockwise seen from above, keeping
+      its size.
+    - **Moves with the site** — on, the picture is part of the site: **Site
+      Placement** moves, turns and scales it with the site's surfaces. Off, it
+      stays where it is in the world when the site moves, which is right for a
+      downloaded or georeferenced picture the site is being lined up with. A
+      picture chosen by file starts on; a download, a placed picture and every
+      picture in a case saved before this switch existed start off. Switching
+      it keeps the picture where it lies at that moment.
+    - **Scale from two points on the picture** — HVE's Image Tool scale:
+      press **Pick two points**, then click the two ends of the picture's own
+      graphic scale (or any two points a known distance apart) in the 3-D
+      view; a Top view is easiest. The two points are marked with crosses and
+      a line, and the panel says how far apart they are now. Type the scale's
+      length in **Real distance** and press **Apply scale**: the picture is
+      scaled about its center so the two points are that far apart, its shape
+      kept, and the markers move with it. Pressing **Pick two points** turns
+      the 3-D view to an orthographic Top view, so a click lands on the mark
+      under the cursor.
 - **Record** — whose picture it is and what it is, written by a download from
   the Location map or by a placement below and never by hand: the source and
   its dataset, the credit line, the acquisition date the source confirmed

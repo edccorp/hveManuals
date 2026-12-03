@@ -369,7 +369,11 @@ terrain with its eye flattens the picture with it; hide the aerial itself with
 its own eye. The pictures layered above the base image have a row each, in
 drawing order; a layer's right-click menu moves it up or down the stack
 (**Move layer up**, **Move layer down**) or deletes it (**Delete Aerial
-Layer**). Hovering a row shows the picture's record: its source, the date it was
+Layer**; the base picture's row has **Delete Aerial Image**). Deleting a picture
+there is the Aerial Pictures section's **Remove picture**: its photograph leaves
+the materials and the ground laid for it goes with it. A picture already laid as
+ground has no row of its own -- remove it with **Remove picture** in the
+Environment Designer's **Aerial Pictures** section. Hovering a row shows the picture's record: its source, the date it was
 flown, its pixel, the system it was placed from and the terms it is kept under.
 
 In the Environment and Event editors the Outliner also has a **Site lights**
