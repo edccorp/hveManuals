@@ -46,15 +46,52 @@ Environment Editor's components:
 
 Unlike HVE's Environment Viewer, which had no pickable objects, the
 HVE Studio Viewport lets you click a surface of the site in Environment mode.
-The clicked surface is selected: it is highlighted in the view and in
+The clicked surface is selected: it is outlined in the view and highlighted in
 **View › Outliner**, and the panel's **Selected Surface** section (see Road
-Surfaces and Their Materials, below) shows it, where its contact material
-can be edited. **Shift**-click adds a surface to the selection.
+Surfaces and Their Materials, below) shows it, where its type and contact
+material can be edited.
 
-> **NOTE:** If a site stores the road twice — once as the surface the
-> engines drive on and once as the surface that is drawn, as a native HVE
-> case does — clicking the road names both halves together, each with its
-> own Drive and Draw switch.
+Selecting more than one, and taking one back out, follows Rhino:
+
+| Gesture | Does |
+|---|---|
+| Click | Selects the surface under the pointer (and nothing else) |
+| **Shift**+click | Adds the surface to the selection |
+| **Ctrl**+click | Takes the surface out of the selection; the rest stay selected |
+| Click on nothing (sky) | Selects nothing. With **Shift** or **Ctrl** held it changes nothing |
+| Drag left to right | **Window** select: a solid blue box; it selects the surfaces lying **wholly** inside it |
+| Drag right to left | **Crossing** select: a dashed green box; it selects every surface it **touches** |
+| **Shift**+drag | Adds what the box selects |
+| **Ctrl**+drag | Takes what the box selects out of the selection |
+| **B**, then drag | Starts a box when a plain left drag moves the view (the **Today's** mouse scheme) |
+
+A box takes the site lights in it too (a light is in the box when its sphere's
+middle is), works through the surfaces in front (a box over a road takes the
+road under a curb as well), and leaves out a surface that is hidden.
+
+The box starts only where a left drag does not already move the view. With the
+**Rhino** or **Blender** mouse scheme (**Options › Preferences...**, **Mouse** tab) the
+left button is free, so any left drag that does not start on a handle draws the
+box. With **Today's** scheme a plain left drag orbits, as before: hold
+**Shift** or **Ctrl** to box-select instead, or press **B** and then drag.
+**Esc** cancels a box that **B** armed.
+
+What acts on the whole selection: **G**, **R** and **S** (move, turn and scale
+them together, below), **H** (hides every selected surface; **Alt+H** shows all
+again) and the Outliner, which highlights each of them. The **Surface Type**
+and friction rows of **Selected Surface** edit one surface, the **active** one
+(the one picked last); with several selected, the panel says so.
+
+> **NOTE:** A site taken from an HVE case stores its ground twice: the objects
+> that are DRAWN (each road, curb, friction zone and building of the
+> scene) and the polygons the engines DRIVE on. HVE's physics merges every
+> drawn object of one type and material into one drivable surface, so a
+> tutorial's four friction zones are driven on as ONE surface, and a site's
+> roads can all be one surface. A click selects the drawn **object** under the
+> pointer, not that merged surface (which would select the whole site). The
+> panel then says which surface it is **driven on as**, and its friction,
+> stiffness, water and texture rows are that surface's: a change there changes
+> every object HVE merged into it, and the panel says how many share it.
 
 ### Edit Mode: faces of the site
 
@@ -219,9 +256,10 @@ A site light comes on as the sky darkens, as a vehicle's lamps do, unless **On
 in daylight too** is ticked. While the Environment is selected, the Viewport
 marks each light with a yellow sphere (gray when switched off, orange when
 selected), a dotted line down to the ground and, for a spot, a short line along
-its aim. Click a sphere to select its light; **Shift**-click (in the view, the
-Lights list or the Outliner) adds a light to the selection or takes it out, and
-keeps any selected surfaces, so **G**, **R** and **S** move the lights and the
+its aim. Click a sphere to select its light; **Shift**-click in the view adds a light
+to the selection and **Ctrl**-click takes it out (in the Lights list or the
+Outliner, **Shift**-click adds it or takes it out), and either keeps any
+selected surfaces, so **G**, **R** and **S** move the lights and the
 surfaces together about their common middle. R turns each selected light's aim
 by the same angle. The 3-D view
 lights the scene with up to 32 lamps at a time, shared with the vehicles; the
@@ -475,7 +513,8 @@ puts it back. **Ctrl** steps by 0.5 m (1 ft in imperial units), 15 degrees or a 
 
 Several surfaces can be selected at once: **Ctrl**- or **Shift**-click rows
 in **View › Outliner**, click a layer's row there (it selects every surface
-in the layer), or **Shift**-click surfaces in the Viewport. **G**, **R** and
+in the layer), or in the Viewport **Shift**-click surfaces or drag a window or
+crossing box (see [Selecting surfaces in the Viewport](#selecting-surfaces-in-the-viewport)). **G**, **R** and
 **S** then move, turn and scale them together as one body about their common
 center; each keeps its own placement. If any of them moves only with the
 whole site (see the note below), the move is refused and the Viewport says

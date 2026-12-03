@@ -366,3 +366,7 @@ binding moves the view only from empty space. A right click still opens the cont
 once you drag. The choice belongs to this installation (it is kept with the other preferences, not in a case), and
 applies to the 3-D view and to the Vehicle Designer's small 3-D view (its orbit and zoom; it has no pan), not to the
 extra views.
+
+In the Environment editor, a left drag that moves no view draws a **window** or **crossing** selection box (as in Rhino
+and AutoCAD): with **Rhino** and **Blender** that is any left drag, with **Today's** a Shift or Ctrl left drag, or
+**B** and then a drag (see [Selecting surfaces in the Viewport](../05-environment-editor/12-creating-editing-environments.md#selecting-surfaces-in-the-viewport)).
