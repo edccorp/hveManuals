@@ -136,12 +136,21 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
 - Its **restraints** do not act once it leaves the machine: a belt or airbag the
   event states for the rider is not applied to the thrown body, and the status
   says so.
-- **Only the rider is simulated as a body in an event with a rider.** A
-  pedestrian in that event is not simulated (the vehicles pass through it) and
-  the vehicles' occupants ride as rigid mass, whatever **Couple the occupants
-  two-way** would do in another event: that box is not offered there. An
-  orange note under **Humans in Event** and the run status say so. Put the
-  pedestrian or the occupants in an event of their own to simulate them.
+- **Every human of the event is simulated in one run with the rider** (since
+  December 3, 2026). A pedestrian in the event is a body the motorcycle and the
+  other vehicles can strike, and a car's occupants are bodies in their seats.
+  The rider rides its motorcycle until it leaves it: when the motorcycle first
+  strikes something in SIMON, or, two way, when the rider itself first meets
+  something else, such as a pedestrian the motorcycle runs into. In that case
+  the motorcycle lets go of it then. While it rides, it is held within a few
+  millimeters of its seat and pushes nothing on the machine, whose model
+  carries it. The status gives the instant it left, what released it, and how
+  close to its seat it was held. **Rider's push moves the vehicles** decides one
+  way or two way for all of them. A note under **Humans in Event** says so.
+  Where that run cannot be made, the event is solved as before (the rider
+  alone, a pedestrian passed through, occupants as rigid mass), and the status
+  says so and why. Before December 3, 2026 only the rider was simulated in such
+  an event; rerun it.
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then
