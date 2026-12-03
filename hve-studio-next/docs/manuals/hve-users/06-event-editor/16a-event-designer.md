@@ -47,8 +47,9 @@ What a stage covers is a tooltip on its title band (the colored bar naming it): 
    **Only the selected vehicle** limits the list and the 3-D view's
    named-position outlines to the vehicle selected in the 3-D view. For EDCRASH
    the stage holds the scene only, **one vehicle at a time**: a tab per vehicle
-   (the tab and the 3-D view's selection are one choice), its named positions,
-   **Impact sideslip** and **Velocity at rest**, and for the event
+   (the tab and the 3-D view's selection are one choice), its named positions
+   (**Impact sideslip** in the Impact row, **Velocity at rest** in Final/Rest),
+   and for the event
    **Time shown before impact (s)**, how much of the approach the drawn playback
    shows (*automatic* by default: from the first surveyed position, or 2 s).
    EDCRASH integrates no motion, so its playback is **drawn**: straight through

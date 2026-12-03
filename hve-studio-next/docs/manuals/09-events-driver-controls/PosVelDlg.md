@@ -87,8 +87,9 @@ with each:
   *Total Lock-up*).
 - **Impact** and **Final/Rest** — the scene the impact speeds are solved from.
   They are set together (ticking either sets both); without them the run is a
-  damage-only reconstruction. **Impact sideslip (deg)** and **Velocity at
-  rest** are entered below the list when they are set.
+  damage-only reconstruction. **Impact sideslip (deg)** is entered in the
+  Impact row and **Velocity at rest** in the Final/Rest row, and each row's
+  heading shows its value.
 - **Separation** — the position where the vehicles separated (the separation
   velocity). Unset, EDCRASH assumes they separated where they met.
 - **Point On Curve** — makes the post-impact path an arc through this point

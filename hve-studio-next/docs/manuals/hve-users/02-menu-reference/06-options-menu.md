@@ -355,7 +355,12 @@ The mouse buttons that move the 3-D view can be changed. **Preset** offers three
 |---|---|---|---|
 | **Today's** | left drag on empty space, or middle drag | right drag, or Shift + middle drag | Ctrl + middle drag |
 | **Blender** | middle drag | Shift + middle drag | Ctrl + middle drag |
-| **Rhino** | right drag | Shift + right drag | Ctrl + right drag |
+| **Rhino** | right drag (Ctrl + Shift + right drag in an orthographic view) | Shift + right drag, and right drag in an orthographic view | Ctrl + right drag |
+
+**In an orthographic view, the Orbit drag pans** (below the table): in an orthographic view the drag bound to Orbit
+pans instead, and Ctrl + Shift with that button orbits, as in Rhino's parallel views. The Rhino preset turns it on and
+the others off. In an orthographic view a pan keeps the point under the pointer under it, however far the view is
+zoomed.
 
 Below the preset, each gesture has a **Binding** and an **Alternate**: choose a button (left, right or middle) and
 a key held with it (none, Shift, Ctrl or Alt), or **Not used**. Changing any of them makes the preset read **Custom**,

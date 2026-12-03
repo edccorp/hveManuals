@@ -334,7 +334,7 @@ EDSMAC uses the following Driver Controls:
     The tables are in **Event › Driver Controls** (Ctrl+D), on the **Throttle**, **Brake** and **Steer** tabs, stored per event per vehicle; the vehicle being edited is chosen at the top of the window.
 
     - **Steer** edits the steering-wheel angle table (*At Driver*; +right). A steer table at the tires (*At Axle*) that came from an imported HVE case is shown above it and overrides it.
-    - **Brake** offers **At Driver**, **Wheel Force** and **% of Friction** as its **Input Method**; **Throttle** offers **At Driver** and **% of Friction** (HVE Studio has no Wheel Force throttle). A % of Friction table entered in HVE Studio applies one value to every wheel; a per-wheel table imported from an HVE case is shown above it and is used instead.
+    - **Brake** offers **At Driver**, **Wheel Force** and **% of Friction** as its **Input Method**; **Throttle** offers **At Driver** and **% of Friction** (HVE Studio has no Wheel Force throttle). A % of Friction table applies one value to every wheel; with **Table** set to **Per wheel** (as it is for an HVE case that carries one) the per-wheel table above it is used instead.
 
 !!! note "HVE Studio: the Pedal input method with EDSMAC"
     EDSMAC reads only Wheel Force and Percent Available Friction tables. An **At Driver** brake or throttle table is run as **% of Friction** (the same values), and the run status says "EDSMAC has no pedal (AT_DRIVER) path: driver input forced to %-friction". EDSMAC4, EDSVS and EDVTS do the same.

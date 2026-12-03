@@ -138,8 +138,9 @@ where:
 The direction of each vehicle's impact velocity is its heading at impact plus its sideslip angle at impact. Because the momentum equation couples the two vehicles, one vehicle's impact sideslip changes both vehicles' delta-V and PDOF.
 
 !!! note "HVE Studio"
-    The impact sideslip angle is the **Impact sideslip (deg)** field under
-    the impact position in Event Information, Vehicle Impact Setup. A value
+    The impact sideslip angle is the **Impact sideslip (deg)** field in the
+    **Impact** row of the Named Positions list (the Positions stage, and
+    Event Information's Vehicle Impact Setup). A value
     stored in an HVE case is read into it. See
     [Chapter 2](02-program-input.md#positionvelocity).
 

@@ -322,8 +322,8 @@ the damage on **Damage Profiles**.
   [Named Positions](#named-positions) below). EDCRASH reads Impact and
   Final/Rest together: ticking either sets both, and with neither set the run is
   a damage-only reconstruction (delta-V from crush alone).
-- **Impact sideslip (deg)** and **Velocity at rest** — below the list, shown
-  when Impact and Final/Rest are set.
+- **Impact sideslip (deg)** and **Velocity at rest** — in the **Impact** and
+  **Final/Rest** rows of the list, whose headings show the values.
 - **Measured Crush** — **Damage Profile (zones)** (typed, or stepped with - and +),
   **C1**...**Cn**, **Damage width**, **Damage offset**, and per-zone A/B
   stiffness.

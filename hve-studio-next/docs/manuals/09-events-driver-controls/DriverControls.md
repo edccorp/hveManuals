@@ -88,8 +88,13 @@ the rows in time order; **Delete selected** removes the rows selected on their
 numbers; **Delete to end** removes the first selected row and every row after
 it; **Copy** and **Paste** are described below. **X** at the end of a row deletes that row (the last
 remaining row cannot be deleted). A per-wheel table (one column per wheel,
-headed *A1-R*, *A1-L*, ...) has the same buttons above it, and its own
-**Discard per-wheel table**. Side **R** is the right wheel.
+headed *A1-R*, *A1-L*, ...) has the same buttons above it. Side **R** is the
+right wheel. Under **% of Friction** the Throttle and Brake tabs have a **Table**
+choice: **One value for every wheel** (the table below sets every wheel alike)
+or **Per wheel**, which starts a per-wheel table from the one-value table, each
+wheel at its value, and overrides it. Choosing **One value for every wheel**
+again discards the per-wheel table; a note under the choice says that
+**Edit › Undo** (Ctrl+Z) brings it back.
 
 The tables edit like a spreadsheet:
 
@@ -97,8 +102,11 @@ The tables edit like a spreadsheet:
   value into it and it becomes a row (its time continues the table's step when
   you type the value first). **Enter** moves down to the same column of the
   next row -- the blank row after the last -- so a column of values is typed as
-  value, Enter, value, Enter. The blank row is never stored, so there is nothing
-  to remove afterward. Escape leaves a cell without changing it.
+  value, Enter, value, Enter. **Tab** moves across: a time typed into the blank
+  row and Tab makes the row and opens its value cell, which starts at the
+  table's own value at that time, ready to be typed over. The blank row is never
+  stored, so there is nothing to remove afterward. Escape leaves a cell without
+  changing it.
 
 - **Paste** — copy the rows from a spreadsheet, a report (a CDR report's
   pre-crash table, for example) or a text file, and either press Ctrl+V while
@@ -148,7 +156,8 @@ axle's steering gear ratio to get the nominal road-wheel angle. This is HVE's
 wheel), it is shown above the steering-wheel table with a note that it
 **overrides** it. These are road-wheel angles: the steering gear ratio and
 Ackermann geometry are bypassed, and a non-steerable axle's entries are ignored
-by the engines. **Discard per-wheel table** returns to the steering-wheel table.
+by the engines. **Table** › **At Steering Wheel** returns to the steering-wheel table
+(Edit › Undo brings the At Axle table back).
 
 !!! warning "Not in HVE Studio"
     - A new *At Axle* (at the tires) steer table cannot be created in the

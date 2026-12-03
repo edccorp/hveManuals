@@ -43,9 +43,10 @@ A note beside the method says what the values mean.
   data and is sent to the engine.
 - Under **Wheel Force**, the per-wheel force table, with **Add** and an **X**
   per row. With no rows entered, the run falls back to % of friction.
-- Under **% of Friction**, a single *Time (s) → Brake* table (0–1) applied to
-  every wheel, or — when the case carries one — HVE's per-wheel table, which
-  overrides it.
+- Under **% of Friction**, **Table** chooses a single *Time (s) → Brake* table
+  (0–1) applied to every wheel (**One value for every wheel**), or a per-wheel
+  table (**Per wheel**: HVE's, when the case carries one, or one started from the
+  single-value table), which overrides it.
 
 See [Driver Controls](DriverControls.md#editing-a-table) for editing tables.
 

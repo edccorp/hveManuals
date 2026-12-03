@@ -26,9 +26,10 @@ tables are edited; the other methods have no pedal path and start with **% of Fr
 
 ## Data Grid
 
-*Time (s) → Throttle* (0 = closed, 1 = full open). When an imported case carries
-HVE's per-wheel % of friction table it is shown above, with a note that it
-overrides the single-value table. See
+*Time (s) → Throttle* (0 = closed, 1 = full open). Under % of Friction, **Table**
+chooses **One value for every wheel** or **Per wheel**; a per-wheel table (one an
+imported case carries, or one started here from the single-value table) is shown
+above, with a note that it overrides the single-value table. See
 [Driver Controls](DriverControls.md#editing-a-table) for editing tables.
 
 ## Use Clutch / Torque Converter

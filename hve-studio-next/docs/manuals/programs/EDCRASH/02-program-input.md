@@ -366,9 +366,9 @@ Positions are not required. However, if an estimate of impact speed is desired, 
     Rotation is entered.
 
 !!! note "HVE Studio"
-    - **Impact sideslip (deg)** and **Velocity at rest** are fields below
-      the **Named Positions** list in the Event Information panel (shown
-      when Impact and Final/Rest are set). Both are read from an HVE case.
+    - **Impact sideslip (deg)** is a field of the **Impact** row of the
+      **Named Positions** list and **Velocity at rest** one of its
+      **Final/Rest** row (each row's heading shows its value too). Both are read from an HVE case.
       The sideslip is the angle from where the vehicle points to where it is
       traveling at impact (0 = straight ahead); it moves both vehicles'
       Delta-V and PDOF. The velocity at rest is the speed EDCRASH's spinout

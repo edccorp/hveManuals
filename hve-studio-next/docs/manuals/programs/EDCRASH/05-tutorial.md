@@ -121,7 +121,7 @@ The Escort skidded for a short distance before impact. Its positions are entered
 
    > **NOTE:** A set position can also be dragged by its outline in the viewport. Typing the coordinates is usually easier.
 
-4. Enter the Escort's sideslip angle at impact, **Impact sideslip (deg)** = −4.35 degrees. (It is below the **Named Positions** list; Key Results shows it as *Impact Side Slip*.)
+4. Enter the Escort's sideslip angle at impact, **Impact sideslip (deg)** = −4.35 degrees. (Open the **Impact** row of the **Named Positions** list; the row's heading shows it afterward, and Key Results as *Impact Side Slip*.)
 
 > **NOTE:** In HVE and in HVE Studio, +230 degrees is not the same as −130 degrees because the relative magnitude between two angles implies the rotation direction! For example, if the impact heading angle is 180 degrees and the rest heading angle is 230 degrees, the change in heading angle between impact and rest is +50 degrees clockwise; if the rest heading angle is −130 degrees, the change in heading angle is −310 degrees and the direction of rotation is counter-clockwise.
 

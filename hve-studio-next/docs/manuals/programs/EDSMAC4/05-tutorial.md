@@ -189,7 +189,7 @@ Next, the driver controls:
 *Figure 5-7: The Driver Controls window for the Ford Escort (Throttle tab shown). A per-wheel table's columns are named by axle and side: A1-R is HVE's R/F, A1-L is L/F, A2-R is R/R and A2-L is L/R.*
 
 !!! note "HVE Studio"
-    In HVE Studio the per-wheel % of Friction table above came from the HVE case. A % of Friction table entered in HVE Studio applies one value to all four wheels; a per-wheel table can be edited, but not started, in HVE Studio. HVE's default steer option, *At Steering Wheel*, is the Steer tab's table.
+    In HVE Studio the per-wheel % of Friction table above came from the HVE case. A % of Friction table applies one value to all four wheels unless **Table** is set to **Per wheel**, which starts a per-wheel table from it. HVE's default steer option, *At Steering Wheel*, is the Steer tab's table.
 
 ### The Nissan Sentra
 
