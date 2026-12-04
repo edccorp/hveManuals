@@ -59,8 +59,10 @@ integrates from 0. *(New in HVE Studio.)*
 
 **Home camera** — where **Home** (and a double-click in the 3-D view) goes in this event: **None (fit the
 event)**, which fits the event's vehicles, or any camera of the case. Several events can share one camera. Set it
-from the view with **Set Home to this view** in the Home menu on the viewport bar. Display only: changing it never
-makes the event's results out of date. *(New in HVE Studio.)*
+from the view with **Set Home to this view** in the Home menu on the viewport bar. It is also the camera the event
+is first looked through in a session; after that the event remembers the camera you last looked through in it, and
+returning to the event (from another event or another editor) looks through that one again. Display only: changing
+it never makes the event's results out of date. *(New in HVE Studio.)*
 
 ## Calculation Method
 

@@ -115,7 +115,24 @@ the camera (or, with Lock Camera to View on, makes it **Current**).
 
 Lengths are shown in the units set in Preferences. Before a run, an attached
 camera tracks the vehicles' **start** positions, so it can be aimed before
-anything is solved; after a run it follows the motion.
+anything is solved; while the event executes it rides the vehicle as the run
+moves it, frame by frame; after a run it follows the motion during playback.
+
+**Each event remembers the camera you look through in it.** Leave the event,
+for another event or another editor, and come back, and the view looks through
+the same camera again (or the free view, if that is what you chose there). An
+event you have not visited yet this session looks through its **Home camera**
+(Event Information), and a case opens looking through the camera it was saved
+looking through, else the active event's Home camera.
+
+**Perspective and orthographic** (key **5**, the grid button under the view
+cube, or Camera Properties' **Projection**) keep the picture: the extent shown
+at the point the view is aimed at stays the same both ways. Looking through a
+saved camera, the toggle follows Lock Camera to View: locked, it changes the
+camera's own **Type** (and its Orthographic Scale or field of view, so the
+picture is kept), and the camera becomes **Current**; unlocked, the view leaves
+the camera for the free view, as any other move does, and switches there. The
+grid button and the hint line always show the projection that is drawn.
 
 ## Lens, Camera and Viewport Display
 
