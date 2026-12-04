@@ -30,9 +30,15 @@ Each value is typed or dragged; there are no sliders.
 - **Collision Timestep (s)** — integration timestep for the collision phase
   (HVE's *Vehicle Collisions*). EDSMAC and EDSMAC4 use it for the collision and
   separation phases; SIMON switches to it for any step in which an impact is
-  detected. 0 means use the Trajectory Timestep, but no coarser than 0.001 s:
-  a 0.01 s trajectory step resolves its collisions at 0.001 s. Shown for SIMON,
-  EDSMAC and EDSMAC4.
+  detected. Until you enter a value it follows the Trajectory Timestep: the
+  field shows that value grayed, and changes with it. Typing or dragging a
+  number states a collision timestep of its own; **Follow Trajectory**, beside
+  the field, clears it so it follows the Trajectory Timestep again. Shown for
+  SIMON, EDSMAC and EDSMAC4. (From October 21 to December 4, 2026 an empty
+  collision timestep followed the Trajectory Timestep only up to 0.001 s: a
+  0.01 s trajectory step resolved its collisions at 0.001 s. Now it resolves
+  them at 0.01 s unless you enter a value; rerun such a case to see the
+  difference.)
 - **Separation Timestep (s)** — integration timestep for the start of the
   post-impact phase (HVE's *Vehicle Separation*). 0 means use the collision
   timestep. Shown for EDSMAC and EDSMAC4.
