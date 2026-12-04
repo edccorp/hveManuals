@@ -115,10 +115,23 @@ thrust at large lean, the rider as a separate body, or a fall.
 To model the rider, add a human to the SIMON event (**Event Information ›
 Humans in Event**) and seat it on the motorcycle: **Occupies** the
 motorcycle, **Seat X from CG**, **Seat Y from CG** and **Seat Z from CG** where
-the rider sits, and **Pose** for its riding posture. The rider
-rides the machine, drawn on its seat, until it **leaves** it -- when the
-motorcycle first contacts something (or, on the nonlinear model, leans past
-70°). From that instant the rider is solved as a **GATB body of its own**:
+the rider sits, and **Pose** for its riding posture. Then choose, under
+**How SIMON treats the humans**:
+
+- **Carried with the vehicle: mass and inertia only (as in HVE)**, the default
+  for a new event: the rider stays on its motorcycle for the whole run, as part
+  of the machine, which carries its mass. It is not thrown, and no human of the
+  event is a body (a pedestrian is not simulated, occupants ride as rigid mass).
+- **Rider thrown as a body, two-way**: the rider rides the machine, drawn on its
+  seat, until it **leaves** it -- when the motorcycle first contacts something
+  (or, on the nonlinear model, leans past 70°) -- and from that instant is
+  solved as a **GATB body of its own**, as below, whose push goes back into the
+  vehicle it strikes and into its own motorcycle.
+
+There is no one-way choice (since December 4, 2026; before, the rider had a box
+of its own, **Rider's push moves the vehicles**, and was always thrown). A case
+saved before then keeps its rider thrown, two way: rerun one that was one way.
+Thrown, the rider:
 
 - It starts where it sat, in the posture you gave it, moving as the seat moved.
 - It meets the **vehicle nearest the motorcycle** at that instant -- that
@@ -145,8 +158,7 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
   the motorcycle lets go of it then. While it rides, it is held within a few
   millimeters of its seat and pushes nothing on the machine, whose model
   carries it. The status gives the instant it left, what released it, and how
-  close to its seat it was held. **Rider's push moves the vehicles** decides one
-  way or two way for all of them. A note under **Humans in Event** says so.
+  close to its seat it was held. A note under **Humans in Event** says so.
   Where that run cannot be made, the event is solved as before (the rider
   alone, a pedestrian passed through, occupants as rigid mass), and the status
   says so and why. Before December 3, 2026 only the rider was simulated in such
@@ -164,24 +176,18 @@ motorcycle first contacts something (or, on the nonlinear model, leans past
   rider seated, then the rider's own run from the moment it left the machine,
   the vehicles where SIMON put them (two way, the rider moves within SIMON's run).
 
-The rider is solved as a GATB body **with the box below on or off**; the box
-decides only whether its push moves the vehicles. **Rider's push moves the
-vehicles (two-way)**, under **Humans in Event** and on for a new event, sends the
-rider's push back into the vehicle it strikes and into its own motorcycle. Clear
-it for **one way**, the faster run: the rider still leaves the machine and is
-solved as a body, but it moves no vehicle -- the vehicles are solved as if it had
-no body of its own. Two way is solved by lockstep: SIMON and the rider are solved
+Thrown, the rider is solved by lockstep: SIMON and the rider are solved
 together in one run, the rider's push reaching the vehicle a step or two late. It
-takes about as long as the one-way run twice over. Before trusting its own start,
-the run checks that SIMON up to the moment the rider left is exactly the
-one-way run; if it is not, the event is solved by repeated runs (passes) instead
-and the status says why. In that case SIMON and the rider are solved again
-and again, the push each time a load on that vehicle. Where a thrown rider
-lands changes a lot with small changes in the car's motion, so the vehicle
-carries the **average** of the pushes solved so far, and the passes stop when
-that average settles. The status says how many passes that took, whether it
-settled, the average impulse and the range the passes spread over. It takes
-several times as long as lockstep. There is no setting to choose between them.
+takes about twice as long as the carried run. Before trusting its own start, the
+run checks that SIMON up to the moment the rider left is exactly the run without
+it; if it is not, the event is solved by repeated runs (passes) instead and the
+status says why. In that case SIMON and the rider are solved again and again,
+the push each time a load on that vehicle. Where a thrown rider lands changes a
+lot with small changes in the car's motion, so the vehicle carries the
+**average** of the pushes solved so far, and the passes stop when that average
+settles. The status says how many passes that took, whether it settled, the
+average impulse and the range the passes spread over. It takes several times as
+long as lockstep. There is no setting to choose between them.
 
 Read the push as a range, not as one number. The rider's push reaches its own motorcycle too, after it leaves it, whichever
 **Dynamics model** the machine rides. A vehicle with no contact surfaces of its own is given a ground
