@@ -75,7 +75,7 @@ curve editor, like Blender's Graph Editor: each row is a **key** on the curve.
   rather than a vertical line. A key dragged out of the view in the graph itself
   leaves the view as it is.
 - Faint lines mark the column's usual range. Hover a key to read its time and
-  value.
+  value. The **(?)** after **Fit** lists these mouse and key actions.
 
 Each row is a number (**#**), a **Time (s)** and a value. A cell is never
 changed by dragging the mouse: click a cell to select it, then type a number to

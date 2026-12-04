@@ -289,6 +289,10 @@ hold the controls they take a third row of their own:
 - The time slider. The mouse wheel over it steps frames, as **<<** and **>>**
   do. The box to its
   right takes a time in seconds: type it and press Enter to jump there.
+  With the controls **Under the 3-D View** (**View › Playback Controls**) they
+  take two rows, the time slider across the whole second row; before the event
+  has run the slider is there greyed out, so the view keeps its size when a run
+  completes.
 - At the right, the duration, the program that solved the event and its
   headline result — or, if the run was refused or failed, the reason in red.
 
