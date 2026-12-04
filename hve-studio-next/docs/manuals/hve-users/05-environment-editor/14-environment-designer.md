@@ -42,25 +42,33 @@ What a stage covers is a tooltip on its title band (the colored bar naming it): 
      Its file is named at the top of the tab, with **Import...** and **Clear**;
      its scale, frame and drawing are in **Survey Point Cloud (scan)** below.
    - **Aerial image**, **Terrain (3DEP)** and **LiDAR**: the downloads for the
-     Site stage's location, each with the search and the map under it. All three
-     take the same area, so you choose it once: the yellow rectangle on the map, a
-     square about the case's location unless you draw one (**Select area**) or press
-     **Area here**. Moving the map does not move it. Under **Download aerial image**,
-     **Your own picture** places a picture of your own (by its georeference or by
-     control points). Either way the picture is laid as ground at once: drivable
-     flat ground where the site is not, and the photograph in the material of every
+     Site stage's location. Each tab has the search and the map first, then the
+     area, then its download button, so the button sits under the area it
+     takes. All three take the same area, so you choose it once: the yellow
+     rectangle on the map, a square about the case's location unless you draw one
+     (**Select area**) or press **Area here**. Moving the map does not move it.
+     The **(?)** after the area's size says what the rectangle is and how it is
+     placed. **Also download the 3DEP terrain** (on the Aerial image tab) and **Also
+     download the aerial image** (on the Terrain tab) are one setting, on unless you
+     turn it off: either button then downloads both. The terrain comes first, and
+     the aerial image follows as soon as the terrain is in the case, so the
+     picture is laid on the new ground. If the terrain cannot be downloaded (outside
+     the US, for instance) the aerial image is downloaded alone and the tab says
+     why. Not in the browser version. Under **Download aerial image**, **Your own
+     picture** places a picture of your own (by its georeference or by control
+     points). Either way the picture is laid as ground at once: drivable flat
+     ground where the site is not, and the photograph in the material of every
      surface under it (see *The picture is ground*). The terrain you download
-     becomes drivable ground too.
-
-   Under the tabs, **Aerial Pictures** edits the pictures laid on the ground (the
-   base image and its layers: file, corners and record), and last, closed, **This
-   Environment as a File**: **Save Environment As...** writes the whole environment
-   — site, surfaces and materials, placements, lights, sky and location — to one
-   `.hveenv.json` file, and **Load Environment...** *replaces* this case's environment
-   with such a file (the page then says what was loaded and the view frames it).
-   Load is not an import: to *add* a model, scan or picture to the site, use the
-   tabs above. The Environment menu has the same two commands, and its **Open
-   Example** opens one of HVE's example sites as a new case.
+     becomes drivable ground too. Last on the Aerial image tab, **Pictures on the
+     ground** edits the pictures laid on the ground (the base image and its layers:
+     file, corners and record).
+   - **Environment file**: **Save Environment As...** writes the whole environment
+     — site, surfaces and materials, placements, lights, sky and location — to one
+     `.hveenv.json` file, and **Load Environment...** *replaces* this case's
+     environment with such a file (the page then says what was loaded and the view
+     frames it). Load is not an import: to *add* a model, scan or picture to the
+     site, use the other tabs. The Environment menu has the same two commands, and
+     its **Open Example** opens one of HVE's example sites as a new case.
 
    The drivable triangles here are what every vehicle runs on. (This stage was
    called Geometry, then Site Files.)
@@ -155,7 +163,7 @@ Every section of the old **Environment** window and every item of the
 | In the old Environment window or menu | In the designer |
 |---|---|
 | Location | Site |
-| Aerial Image... | Import (the **Aerial Pictures** section) |
+| Aerial Image... | Import, **Aerial image** tab (**Pictures on the ground**) |
 | Terrain: scene geometry, site placement, survey point cloud | Import |
 | Geographic terrain (USGS 3DEP), the aerial download, LiDAR | Import (its download tabs) |
 | Terrain: Selected Surface | Surfaces |
@@ -163,7 +171,7 @@ Every section of the old **Environment** window and every item of the
 | Edit Mode (materials per face) | Surfaces |
 | Physical | Weather |
 | Sky, Lights | Sky & Lights |
-| Load Environment..., Save Environment As... | Import, **This Environment as a File** (Save also on Summary); Open Example is on the Environment menu |
+| Load Environment..., Save Environment As... | Import, **Environment file** tab (Save also on Summary); Open Example is on the Environment menu |
 
 The old windows are gone; there is no second way to reach these.
 

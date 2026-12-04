@@ -34,7 +34,7 @@ Environment Editor's components:
 - **Viewport** — the 3-D view of the current environment, with a view cube
   in its top-right corner for the preset views.
 - **Environment menu** — **Environment Designer...** (the Environment panel's
-  sections, as stages; the aerial pictures are its Import stage's **Aerial Pictures**
+  sections, as stages; the aerial pictures are its Import stage's **Aerial image** tab (**Pictures on the ground**)
   section, described later in this chapter), and **Edit Mode (materials per face)** (**Tab**), which switches
   the Viewport to selecting single faces of the site (see
   [Edit Mode: faces of the site](#edit-mode-faces-of-the-site)).
@@ -728,7 +728,7 @@ in the panel itself; **Deselect** under it closes it.
 
 An aerial photograph (or any scaled site image) can be laid on the ground
 under the site, and more pictures can be layered above it. Choose
-the **Aerial Pictures** section of the Environment Designer's **Import** stage
+**Pictures on the ground**, on the **Aerial image** tab of the Environment Designer's **Import** stage
 (**Environment › Environment Designer...**):
 
 - **Picture** — which picture the dialog edits: the **Base image**, or one of
@@ -879,7 +879,7 @@ the file, how it was placed and, for control points, the residuals. A picture
 you chose is yours: the record does not claim any provider's terms.
 
 ![Figure 12-6](../images/hvn-05-aerial-image.png)
-*Figure 12-6: The aerial picture's options (now the Aerial Pictures section; the figure shows its earlier window).*
+*Figure 12-6: The aerial picture's options (now the Aerial image tab's Pictures on the ground; the figure shows its earlier window).*
 
 ### The picture is ground
 

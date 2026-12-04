@@ -130,7 +130,8 @@ below the horizon and the 3-D views drawn dark; **View › Shader Editor › Res
 to default** puts the sun back. **Clear results** empties the list. On the map, drag (or middle-drag) to pan, use the
 wheel to zoom, and double-click anywhere to put the case's location there.
 
-On the Import stage's download tabs, under the map, choose the tile source and the area every download takes (below).
+On the Import stage's download tabs, under the map, choose the tile source and the area every download takes (below);
+the tab's download button comes after them.
 The downloads are three tabs: **Aerial image**, **Terrain (3DEP)**
 (*Geographic terrain*, under *Terrain*) and **LiDAR** (the lidar point cloud, below it). On **Aerial image**, with an aerial source
 chosen, press **Download aerial image**: the yellow rectangle on
@@ -145,7 +146,9 @@ site's mean height) or **Both**. The same choice is in **Place a picture on the
 ground**. Opacity is set in the surface's material, in the Shader Editor. **Your own picture**, under the
 button, places a picture of your own the same way. It is placed
 assuming the case origin is at this location and +X points along its North
-angle. The button needs the case's location to be set first.
+angle. The button needs the case's location to be set first. With **Also download the 3DEP terrain** on (the
+default; the Terrain tab's **Also download the aerial image** is the same setting), the button downloads the
+3DEP terrain for the area first and the aerial image as soon as the terrain is in the case.
 
 The picture is a PNG file of its own: the case names it and does not hold its
 pixels. It is written beside the case (in the program's own cache when the case
@@ -154,7 +157,7 @@ it if it is not there already, so a case and its picture are moved or sent
 together. When a case is opened, the picture is looked for at the path it names,
 then beside the case. A picture that is found by neither is marked **(not
 found)** in the Outliner, whose tooltip gives the path; put the file beside the
-case, or choose it again under **Environment › Environment Designer...**, Import stage, **Aerial Pictures › Image File**.
+case, or choose it again under **Environment › Environment Designer...**, Import stage, **Aerial image** tab, **Pictures on the ground › Image File**.
 A picture of your own, chosen with **Image File**, is left where it is.
 
 The area is a square about the case's location, the origin (50 to 800 m), or,
@@ -394,7 +397,7 @@ scene; here it is ignored, and the run status says how many the site has.
 
 !!! warning "Not in HVE Studio"
     - The **Type** choice (None / Terrain Map / Aerial Photo). An aerial photo is
-      set separately with **Environment › Environment Designer...**, Import stage, **Aerial Pictures** (the **Aerial Image
+      set separately with **Environment › Environment Designer...**, Import stage, **Aerial image** tab, **Pictures on the ground** (the **Aerial Image
       Options** window: **Image File**, **Visible**, **Opacity** and the
       image's upper-left and lower-right world coordinates).
     - **Save As...** of the environment geometry to `.h3d`. (A saved case keeps
@@ -498,6 +501,12 @@ reopened. With no site at all, the terrain simply becomes the site.
 site. When the site has content a confirmation asks first (**Replace the
 site?** with **Replace the site** and **Cancel**): the site's surfaces and the
 edits made to them are replaced, and the new terrain is put on its own layer. **Edit › Undo** restores them.
+
+**Also download the aerial image** — With it on (the default), either terrain
+button also downloads the aerial image for the same area once the terrain is in
+the case, from the source chosen under the map when a case may keep its imagery,
+else USGS. It is the same setting as the Aerial image tab's **Also download the
+3DEP terrain**.
 
 Unless one survey is chosen, the terrain is USGS's seamless blend of the surveys
 listed, resampled to the cell size, so it is one interpretation of several

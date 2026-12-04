@@ -168,7 +168,13 @@ Thrown, the rider:
   where its own simulation had it, not on the struck vehicle's drawn position.
   On the shipped examples that moves it by under 2 cm; before, a rider lying
   on the road could be drawn that far into it or above it. Rerun a case to
-  store its rider this way.
+  store its rider this way. Until the rider leaves the motorcycle it is drawn
+  on its seat (since December 4, 2026). In 1.0.0-alpha.11, a case run there drew
+  the rider from t = 0 where it was at the moment it left the machine, against
+  the vehicle it went on to strike, and exported it there (glTF, the Blender
+  link). The vehicles and the rider's motion from the moment it left were
+  right. A case solved in 1.0.0-alpha.11 is drawn correctly when opened in a
+  later release, without rerunning.
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then

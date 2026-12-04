@@ -19,7 +19,7 @@ HVE's View menu items map as follows:
 | Toolbar | Not in HVE Studio — see [TOOLBAR](#toolbar) |
 | Status Bar | Not in HVE Studio — see [STATUS BAR](#status-bar) |
 | Set Camera | **Tools › Cameras...**, or right-click the viewport › **Camera Properties...** — see [SET CAMERA](#set-camera) |
-| Overlays | **View › Outliner** for site layers; **Environment › Environment Designer...**, Import stage, **Aerial Pictures** for a scanned image — see [OVERLAYS](#overlays) |
+| Overlays | **View › Outliner** for site layers; **Environment › Environment Designer...**, Import stage, **Aerial image** tab, **Pictures on the ground** for a scanned image — see [OVERLAYS](#overlays) |
 
 ---
 
@@ -357,7 +357,7 @@ picture, never a surface.
 
 So does the case's aerial image, when it has one: its name (or file name), its
 opacity and an eye that is the picture's own **Visible** switch (the same one as
-in **Environment › Environment Designer...**, Import stage, **Aerial Pictures**; it stays in the case). A picture still on a
+in **Environment › Environment Designer...**, Import stage, **Aerial image** tab, **Pictures on the ground**; it stays in the case). A picture still on a
 row of its own is not drivable yet: its **Drive** wheel (or **Lay as Ground** in its
 right-click menu) lays it as ground -- drivable flat ground (Road, friction 1)
 wherever the site is not under it, with the photograph in the material of every
@@ -370,10 +370,10 @@ its own eye. The pictures layered above the base image have a row each, in
 drawing order; a layer's right-click menu moves it up or down the stack
 (**Move layer up**, **Move layer down**) or deletes it (**Delete Aerial
 Layer**; the base picture's row has **Delete Aerial Image**). Deleting a picture
-there is the Aerial Pictures section's **Remove picture**: its photograph leaves
+there is **Remove picture** under the Aerial image tab's **Pictures on the ground**: its photograph leaves
 the materials and the ground laid for it goes with it. A picture already laid as
 ground has no row of its own -- remove it with **Remove picture** in the
-Environment Designer's **Aerial Pictures** section. Hovering a row shows the picture's record: its source, the date it was
+Environment Designer's **Pictures on the ground** (Import stage, **Aerial image** tab). Hovering a row shows the picture's record: its source, the date it was
 flown, its pixel, the system it was placed from and the terms it is kept under.
 
 In the Environment and Event editors the Outliner also has a **Site lights**
@@ -488,7 +488,7 @@ could be shown or hidden. In HVE Studio:
 
 - the site's **layers** are shown and hidden in **View › Outliner** (each
   surface's draw switch);
-- a **scanned image** of the site is laid over the ground with the **Aerial Pictures**
+- a **scanned image** of the site is laid over the ground with **Pictures on the ground** (the **Aerial image** tab)
   section of the Environment Designer's **Import** stage.
 
 !!! warning "Not in HVE Studio"
