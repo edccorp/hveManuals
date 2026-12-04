@@ -142,8 +142,10 @@ vehicles directly:
   body across the ground (X or Y locks the move to that axis; Enter or a click
   keeps it, Esc or a right click puts it back) or drag it, and **R** to turn
   it about the vertical (X or Y turns it about that axis instead; a typed
-  number sets the angle). **Ctrl+click** a body part to pose just that part:
-  **R** then turns it about its joint. The vehicle drop-down on the toolbar
+  number sets the angle). **Ctrl+click** a body part (or press **Tab**) to
+  pose just that part: **R** then turns it about its joint. While a part is
+  selected, a plain click on another part of the same body selects that part.
+  The vehicle drop-down on the toolbar
   lists the event's humans after its vehicles; choosing one selects it the
   same way.
 - A move in the Viewport edits the same starting position the Position /
