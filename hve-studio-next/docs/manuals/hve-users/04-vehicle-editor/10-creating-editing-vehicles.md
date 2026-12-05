@@ -23,7 +23,9 @@ are:
   corner, a little above, so the side facing you is the right (+y) side, and the
   vehicle is lit from behind you and above wherever you turn it (in the Vehicle
   editor only; an event is lit by the case's sun). The Vehicle Designer's small
-  3-D view starts from the same corner.
+  3-D view starts from the same corner. The vehicle stands on the default
+  ground, never on the case's environment, which the Environment and Event
+  editors show; with no vehicle yet the viewport shows that ground alone.
 - **Vehicle menu** — Present on the menu bar only in the Vehicle editor. It
   opens every vehicle data dialog (see
   [Selecting and Editing Vehicles](#selecting-and-editing-vehicles)).

@@ -347,6 +347,16 @@ the case of the name, and HVE's SGI (`.rgb`) and TIFF pictures are read. A
 picture that is not found is named under the list, and the surface draws in its
 own color.
 
+An `.h3d` surface draws as HVE draws it. A picture is laid on a surface that
+gives it no texture coordinates (most of HVE's environment library) along the
+surface's longest side, without stretching, and is repeated by the file's
+texture scale and turned by its rotation. A picture is drawn in the surface's
+own color: a gray grass picture on a green surface draws green, and the same
+cement picture is darker on the lanes than on the shoulders. A picture the file
+marks as a decal draws as it is. A surface's emissive color is part of its
+color, so a surface with a black diffuse and a gray emissive (the shoulders of
+HVE's `4-LaneFreeway.h3d`) draws gray.
+
 **Use surfaces as terrain (physics)** (on the Surfaces stage, under the tree) —
 the imported surfaces with Drive on are what the vehicles drive on. Unchecked,
 the geometry is drawn only.
