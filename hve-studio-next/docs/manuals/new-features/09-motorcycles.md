@@ -134,11 +134,13 @@ saved before then keeps its rider thrown, two way: rerun one that was one way.
 Thrown, the rider:
 
 - It starts where it sat, in the posture you gave it, moving as the seat moved.
-- It meets the **vehicle nearest the motorcycle** at that instant -- that
-  vehicle's mesh, as the run crushed it -- its **own motorcycle's** mesh, as
+- It meets the **car nearest the motorcycle at the start of the run** -- that
+  vehicle's mesh, as the run crushes it -- its **own motorcycle's** mesh, as
   the machine moves on after it, and the **road** -- the site, when the event
   uses one as terrain. With no other vehicle in the event it meets its own
-  machine only.
+  machine only. (Until December 5, 2026 the struck vehicle was the one nearest
+  the motorcycle at the instant the rider left it; on an event with one car the
+  two are the same.)
 - It also meets **every other vehicle of the event** (since December 3, 2026),
   by its collision mesh: rigid (its crush does not move it) and without its
   tires. Two way by lockstep, its push goes back into those vehicles too, and
@@ -149,9 +151,11 @@ Thrown, the rider:
 - Its **restraints** do not act once it leaves the machine: a belt or airbag the
   event states for the rider is not applied to the thrown body, and the status
   says so.
-- **Every human of the event is simulated in one run with the rider** (since
-  December 3, 2026). A pedestrian in the event is a body the motorcycle and the
-  other vehicles can strike, and a car's occupants are bodies in their seats.
+- **The event is solved in one run** (since December 5, 2026; with another
+  human in the event, since December 3, 2026). The rider is a GATB body from
+  the start of the run, held on its seat until it leaves the machine. A
+  pedestrian in the event is a body the motorcycle and the other vehicles can
+  strike, and a car's occupants are bodies in their seats.
   The rider rides its motorcycle until it leaves it: when the motorcycle first
   strikes something in SIMON, or, two way, when the rider itself first meets
   something else, such as a pedestrian the motorcycle runs into. In that case
@@ -162,7 +166,9 @@ Thrown, the rider:
   Where that run cannot be made, the event is solved as before (the rider
   alone, a pedestrian passed through, occupants as rigid mass), and the status
   says so and why. Before December 3, 2026 only the rider was simulated in such
-  an event; rerun it.
+  an event; rerun it. An event whose only human is the rider meets the vehicles
+  by their collision mesh, as **Humans meet the vehicle's mesh** does, whether
+  or not that box is ticked.
 - The thrown rider's motion is stored **in the scene's frame**, as a
   pedestrian's is (since December 4, 2026): it is drawn, exported and listed
   where its own simulation had it, not on the struck vehicle's drawn position.
@@ -178,22 +184,31 @@ Thrown, the rider:
 - The run status gives the moment it left, what it met, its **head and torso
   peak accelerations** and how far its pelvis ended from where it left the seat;
   the peaks are also the run's occupant results. Playback draws it seated, then
-  thrown. While the event runs, the viewport shows SIMON's run first with the
-  rider seated, then the rider's own run from the moment it left the machine,
-  the vehicles where SIMON put them (two way, the rider moves within SIMON's run).
+  thrown. While the event runs, the rider moves within SIMON's run: seated,
+  then thrown.
 
-Thrown, the rider is solved by lockstep: SIMON and the rider are solved
-together in one run, the rider's push reaching the vehicle a step or two late. It
-takes about twice as long as the carried run. Before trusting its own start, the
-run checks that SIMON up to the moment the rider left is exactly the run without
-it; if it is not, the event is solved by repeated runs (passes) instead and the
-status says why. In that case SIMON and the rider are solved again and again,
-the push each time a load on that vehicle. Where a thrown rider lands changes a
-lot with small changes in the car's motion, so the vehicle carries the
-**average** of the pushes solved so far, and the passes stop when that average
-settles. The status says how many passes that took, whether it settled, the
-average impulse and the range the passes spread over. It takes several times as
-long as lockstep. There is no setting to choose between them.
+Thrown, the rider is solved by lockstep: SIMON and GATB in one run, GATB
+stepping inside SIMON's run from its start, the rider's push reaching the
+vehicles a step or two late. On the shipped two-way example it takes 61 s
+against 37 s for the carried run. Until December 5, 2026 an event whose only
+human was the rider was solved in two runs instead: SIMON alone to find the
+moment the rider left, then SIMON again with the rider's GATB run started at
+that moment (95 s on the same example). On that example the two give the same
+release, the struck car at rest within 2 mm, and head peaks inside one another's
+range (a change of a millionth in the motorcycle's speed moves either by more
+than they differ); the torso peak is about a fifth higher in one run (37.7 to
+46.3 g against 36.5 to 37.0 g), because the rider is now a body held on its
+seat before it leaves rather than placed at that moment. Rerun a rider case to
+solve it the new way. Where the one run
+cannot be made, the event is solved the two-run way, and the status says why;
+where that cannot run either, by repeated runs (passes). In that case SIMON and
+the rider are solved again and again, the push each time a load on that
+vehicle. Where a thrown rider lands changes a lot with small changes in the
+car's motion, so the vehicle carries the **average** of the pushes solved so
+far, and the passes stop when that average settles. The status says how many
+passes that took, whether it settled, the average impulse and the range the
+passes spread over. It takes several times as long as lockstep. There is no
+setting to choose between them.
 
 Read the push as a range, not as one number. The rider's push reaches its own motorcycle too, after it leaves it, whichever
 **Dynamics model** the machine rides. A vehicle with no contact surfaces of its own is given a ground
