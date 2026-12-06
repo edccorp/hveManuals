@@ -175,6 +175,11 @@ In DyMESH Options:
   which is run as Version 2 and said so in the window and the run status.
 - **Search Option** and its box size. A box that is too large for a detailed
   mesh makes the run refuse to start; Automatic cannot overflow.
+- Smoothing, Search Option and Box Size, **Restitution Model**, **DyMESH
+  Version** and **Force contact forces into the XY plane** are shown only when
+  the event's **Physics** is **HVE-reference**. HVE Studio's own physics
+  collides by node contact, which does not read them and does not refuse a
+  run for any of them.
 - **Friction** and **Relaxation Length** under *Inter-Vehicle Contact
   (fallback)* — the friction between two vehicles' bodies in contact (HVE's
   default 0.55) and how much of the crush springs back as they separate (HVE's

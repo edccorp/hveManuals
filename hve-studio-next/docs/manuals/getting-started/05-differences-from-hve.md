@@ -98,27 +98,34 @@ and [EDSMAC4](../programs/EDSMAC4/README.md) manuals.
 
 **A stopped vehicle (SIMON).** HVE froze a vehicle it judged stopped by zeroing
 its velocities at every step. HVE Studio does not: the tires hold a vehicle at
-rest on its wheels, and DyMESH holds one resting on its body. No vehicle is
+rest on its wheels, and node contact holds one resting on its body. No vehicle is
 judged stopped in the first 0.1 s of a run, which is what the shipped HVE
 build does (HVE's source uses two time steps).
 
-**A vehicle on its side or roof (SIMON with DyMESH).** Against the site, a
-DyMESH node reloads gradually as it is pushed back in, and holds by static
-friction until it slides. In HVE an overturned vehicle hopped on its roof and
-crept down a slope. Between two vehicles, contact is as in HVE. A tire pushed
+**Mesh contact (SIMON with DyMESH on).** Two vehicles' meshes collide, and a
+vehicle's body and wheels bear on the site, by node contact: each mesh node
+carries its own face's stiffness as an elastic-plastic law. HVE's DyMESH
+contact is not used, so the crush, the delta-V and the rest positions of a
+SIMON collision differ from HVE's. The inputs are the same (the meshes, the
+3-D stiffness, DyMESH Options). To run HVE's DyMESH contact, set the event's
+Physics to HVE-reference. See
+[Node Contact](../programs/DyMESH/06-node-contact.md).
+
+**A vehicle on its side or roof (SIMON with DyMESH on).** Against the site, a
+vehicle's body holds by static friction until it slides. In HVE an overturned
+vehicle hopped on its roof and crept down a slope. A tire pushed
 past 1.2 times its maximum deflection while the body is in contact with the
 site bottoms out and the run continues; HVE stopped the run (message -6910).
-The run status says when this happens.
+After that, a suspension force above 20 times the sprung weight, as the body
+comes down on a wheel the ground holds, does not stop the run either, up to 5
+times that limit (HVE's message -6920; added December 5, 2026). The run status
+says when each happens, and gives the highest suspension force.
 
 **Curbs and DyMESH wheels (SIMON).** A tire's sidewall springs meet any steep
 face, even a curb whose surface is typed as road; HVE tested only surfaces
-typed as curb. A DyMESH wheel's tire is a ring of radial springs that turns
-with the wheel, so it sees a curb's face. See
-[DyMESH: wheels and the environment](../programs/DyMESH/05-wheel-environment.md).
-
-**A wheel's collision moment (SIMON with DyMESH).** The yaw moment of a
-collision force on a wheel is counted once. HVE counted it twice for the
-second vehicle of each contacting pair.
+typed as curb. A DyMESH wheel's tread stays with the tire model, and its
+sidewall and rim bear on the site by node contact. See
+[Node Contact, The site](../programs/DyMESH/06-node-contact.md#the-site).
 
 **A blown tire (EDVSM).** Past the blow-out, the tire keeps its intact
 secondary stiffness and loses only the air spring. HVE's expression made the
@@ -159,7 +166,7 @@ running something else:
 | EDSMAC4 Method Options › Hydroplane Model | NASA-TTI, Gallaway *(not supported by EDSMAC4)* | EDSMAC4 implements Off and NASA |
 | Vehicle › Editors › Brakes › ABS / Brake Design › ABS algorithm | Algorithm 3, 5 and 6 *(not implemented)* | The run stops when the ABS first acts. Tire Slip, Bosch Version 1 and Algorithm 4 are implemented |
 | EDCRASH Method Options › Separation Velocity Basis | Iterate on Sideslip | EDCRASH refuses it. Normal, Trajectory Simulation and Sustained Contact work |
-| Event › DyMESH Options › Search Option | Search all vertices *(refuses the run)* | Automatic box size and Set box size work |
+| Event › DyMESH Options › Search Option (shown when the event's Physics is HVE-reference) | Search all vertices *(refuses the run)* | Automatic box size and Set box size work. Node contact does not read the option and runs |
 
 !!! warning "Not in HVE Studio"
     GATB's **Use external ATB input file** is shown grayed. HVE Studio passes the

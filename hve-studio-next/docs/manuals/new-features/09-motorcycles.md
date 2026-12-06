@@ -142,10 +142,12 @@ Thrown, the rider:
   the motorcycle at the instant the rider left it; on an event with one car the
   two are the same.)
 - It also meets **every other vehicle of the event** (since December 3, 2026),
-  by its collision mesh: rigid (its crush does not move it) and without its
-  tires. Two way by lockstep, its push goes back into those vehicles too, and
-  the run status gives the push on each. Solved by passes, the push goes back
-  only to the struck vehicle and the motorcycle, and the status says so. At
+  by its collision mesh, without its tires. Two way by lockstep, that mesh
+  follows the vehicle's crush as it forms (since December 5, 2026), the
+  rider's push goes back into those vehicles too, and the run status gives the
+  push on each. Solved by passes, the mesh is rigid (its crush does not move
+  it), the push goes back only to the struck vehicle and the motorcycle, and
+  the status says so. At
   most six vehicles are met, which is GATB's limit. Before December 3, 2026 a
   rider thrown into a third vehicle passed through it; rerun such a case.
 - Its **restraints** do not act once it leaves the machine: a belt or airbag the

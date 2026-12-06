@@ -56,7 +56,7 @@ The structure's elastic slope, in the units of **Linear**. HVE calls it **Unload
 - **Under DyMESH law 2** (the solver run with `HVE_DYMESH_LAW=2`) it is the slope a node LOADS along until its pressure reaches **Constant**, the yield pressure (at a crush of Constant / Elastic Stiffness), and the distance it springs back when it unloads: peak pressure / Elastic Stiffness. It keeps the rest as permanent crush. How much energy comes back over that spring-back is **Structure Restitution**'s. A face that states an Elastic Stiffness runs law 2; a face that states 0 runs HVE's law.
 - **Under HVE's law** it is only the slope a node unloads along from its peak: it springs back peak pressure / Elastic Stiffness and keeps the rest. 0 means derive the slope from the event's **Relaxation Length**, which keeps HVE's permanent crush.
 
-A softer slope gives a longer spring-back and less permanent crush. The DyMESH collision model's page describes the law; the run status names the faces that state a slope.
+A softer slope gives a longer spring-back and less permanent crush. The DyMESH collision model's page describes the law; the node contact listing on the run's Messages report names the faces that state a slope.
 
 !!! note "HVE Studio"
     Named **Unloading Stiffness** here until 2026-11-22. The case stores it as `unload_stiff` as before.

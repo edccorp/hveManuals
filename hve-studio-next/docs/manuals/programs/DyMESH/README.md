@@ -15,10 +15,25 @@ force-based, time-stepped collision simulation.
 
 ## DyMESH in HVE Studio
 
-HVE Studio compiles HVE's own DyMESH source, so the collision model described in
-this manual — mesh contact, the node force law, crush sharing, restitution, the
-DyMESH Wheels model and wheel-vs-environment contact — is the model HVE Studio
-runs. What differs is where the controls are and how the results are shown:
+HVE Studio has two contact models for a SIMON event with DyMESH on, chosen by
+the event's **Physics** (**Event Information**):
+
+- **HVE** (the default): [node contact](06-node-contact.md), HVE Studio's own
+  model. It uses the same meshes, the same stiffness inputs and the same
+  DyMESH Options switches (enable, environment, start times, friction, mesh
+  preparation, wheels), and gives its own answer.
+- **HVE-reference**: HVE's own DyMESH source, the collision model the rest of
+  this manual describes (mesh contact, the node force law, crush sharing,
+  restitution, the DyMESH Wheels model and wheel-vs-environment contact).
+
+Until December 5, 2026 HVE's DyMESH was the default contact of both. In the
+pages that follow, a note marked *HVE Studio* that describes a change to
+DyMESH's own contact (the tire-section wheel, the reloading of a node against
+the site, the wheel's collision moment) describes HVE Studio's DyMESH as it
+was then. Node contact replaces it, and the HVE-reference physics runs HVE's
+DyMESH without those changes.
+
+Where the controls are and how the results are shown:
 
 - **Which events use it.** DyMESH runs on **SIMON** events. On an EDSMAC4
   event the DyMESH settings are stored with the case but not used: EDSMAC4
@@ -82,6 +97,9 @@ discrepancy is called out with an italic *(updated: ...)* note.
    environment contact model: the wheel and terrain as DyMESH objects, the
    simulation loop, and the handoff between the point-contact tire model and
    DyMESH.
+6. [Node Contact](06-node-contact.md) — *HVE Studio only*: a second
+   vehicle-to-vehicle contact method, each face's 3-D stiffness read as an
+   elastic-plastic law with the bumpers in front.
 
 ## Related documentation
 
