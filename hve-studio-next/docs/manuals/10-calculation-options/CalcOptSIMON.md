@@ -178,7 +178,7 @@ In DyMESH Options:
 - Smoothing, Search Option and Box Size, **Restitution Model**, **DyMESH
   Version** and **Force contact forces into the XY plane** are shown only when
   the event's **Physics** is **HVE-reference**. HVE Studio's own physics
-  collides by node contact, which does not read them and does not refuse a
+  collides by DyMESH 2, which does not read them and does not refuse a
   run for any of them.
 - **Friction** and **Relaxation Length** under *Inter-Vehicle Contact
   (fallback)* — the friction between two vehicles' bodies in contact (HVE's

@@ -3308,7 +3308,7 @@ slope of the table. The vehicle follows the tabulated path exactly.
 velocity and position table types were added since.)*
 
 !!! warning "Not in HVE Studio"
-    HVE Studio passes only the **force and moment** table (the *Impulse* type in its Collision Pulse dialog) to SIMON. Velocity and position tables are kept in the case but are not handed to SIMON. With the node contact method an **Acceleration** table is also handed to SIMON and applied as a load, the vehicle's mass times the table's acceleration, added to the collision force. See [Chapter 2, Collision Pulse](02-program-input.md#collision-pulse).
+    HVE Studio passes only the **force and moment** table (the *Impulse* type in its Collision Pulse dialog) to SIMON. Velocity and position tables are kept in the case but are not handed to SIMON. With DyMESH 2 an **Acceleration** table is also handed to SIMON and applied as a load, the vehicle's mass times the table's acceleration, added to the collision force. See [Chapter 2, Collision Pulse](02-program-input.md#collision-pulse).
 
 
 ## Sprung Mass Impact Model

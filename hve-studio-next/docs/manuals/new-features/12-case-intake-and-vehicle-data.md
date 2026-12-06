@@ -49,7 +49,13 @@ MPV and van picked from the database (never to an imported case): the damper
 is set to a body-mode damping ratio of 0.30 from the spring rate and the
 corner's sprung mass, and the rear proportioning valve's knee is set from the
 vehicle's own brake chart so the front locks first with a 10% pedal margin,
-each recorded as *Estimated* with the value it replaced. **Copy** puts the shown
+and the DyMESH front (Node Stiffness, Front: the pressure law, Unloading
+Stiffness and Structure Restitution) is set for DyMESH 2. A vehicle whose
+model year has an NHTSA full-frontal barrier test gets the front fitted to that
+test's dynamic crush and rebound; any other vehicle gets the fleet's front
+scaled from its own A, B, mass and size. Each is recorded as *Estimated* with
+the value it replaced, and the front's record names the test or the formula.
+The 2-D crush coefficients A and B are not changed. **Copy** puts the shown
 records on the clipboard, tab-separated; **Export CSV...** writes them to a
 file.
 

@@ -109,7 +109,7 @@ The Program Data Report includes the following information:
 
 - **Simulation Controls** — Integration parameters used for the current event (integration method, maximum simulation time, integration timestep, output interval, linear and angular termination velocities)
 - **Calculation Options** — Get Surface Information option, Tire Model Method, Steer Degree of Freedom, Articulation Option, DyMESH Option
-- **DyMESH Options** — When DyMESH is used, the report lists the DyMESH options in effect (e.g., Restitution Model, Search Option, Pushback Option, Inter-vehicle Friction, Crush Height For Stiffness). *HVE Studio:* unless the event's Physics is HVE-reference, the vehicles collide by node contact and the table shows **Vehicle Contact Method: Node Contact** and only the options that method reads (Include Environment, Tow Vehicle/Trailer Contact, the Accident History Basis and the two start times)
+- **DyMESH Options** — When DyMESH is used, the report lists the DyMESH options in effect (e.g., Restitution Model, Search Option, Pushback Option, Inter-vehicle Friction, Crush Height For Stiffness). *HVE Studio:* unless the event's Physics is HVE-reference, the vehicles collide by DyMESH 2 and the table shows **Vehicle Contact Method: DyMESH 2** and only the options that method reads (Include Environment, Tow Vehicle/Trailer Contact, the Accident History Basis and the two start times)
 
 A typical Program Data Report is shown in Figure 3-8.
 

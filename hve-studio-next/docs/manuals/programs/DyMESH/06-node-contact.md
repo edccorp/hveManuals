@@ -1,6 +1,7 @@
-# Node Contact
+# DyMESH 2
 
-*HVE Studio only.* Node contact is how SIMON collides two vehicles' meshes, and
+*HVE Studio only.* DyMESH 2 (called *node contact* until December 6, 2026) is
+how SIMON collides two vehicles' meshes, and
 bears a vehicle's body and wheels on the site, in HVE Studio's own physics. It
 is used whenever **Enable DyMESH (vehicle-to-vehicle)** is on in **Event ›
 DyMESH Options**; there is nothing to choose.
@@ -9,9 +10,9 @@ HVE's own DyMESH contact, which the other pages of this manual describe, is
 what an event runs when its **Physics** is **HVE-reference** (**Event
 Information**). A case can still be solved the way HVE solves it, and the two
 runs compared (**Output › Compare Runs...**). A case imported from HVE runs
-node contact unless its event's Physics is HVE-reference.
+DyMESH 2 unless its event's Physics is HVE-reference.
 
-Before December 5, 2026 node contact was a choice beside DyMESH (**Vehicle
+Before December 5, 2026 it was a choice beside DyMESH (**Vehicle
 Contact Method** in DyMESH Options), DyMESH was the default, and a case
 imported from HVE used DyMESH. A run made then with DyMESH gives a different
 answer now. Set the event's Physics to HVE-reference to get HVE's contact.
@@ -58,7 +59,7 @@ Relaxation Length is not used for that face. (Until December 5, 2026 such a
 face used a Structure Restitution of 0.8.)
 
 Stating a **Structure Restitution** switches the face to the unloading in the
-table above. The node contact listing on the run's Messages report says which
+table above. The DyMESH 2 listing on the run's Messages report says which
 one each face in contact used.
 
 The front and back still get a bumper sized for b0 = 5 mph with Bumper
@@ -74,10 +75,10 @@ materials**) apply as they do in DyMESH. A part's friction multiplier scales
 the friction of every contact that part's surface is in, against another
 vehicle or against the site: with x0.5 on a part, that part slides at half the
 pair's friction. Where two named parts touch, their multipliers multiply, up
-to **Max combined friction x**. (Before December 5, 2026 the node contact
+to **Max combined friction x**. (Before December 5, 2026 the DyMESH 2
 method did not read the friction multiplier.) If the Linear slope
 is higher than 0.95 of the Unloading Stiffness, the run uses 0.95 instead and
-says so in the node contact listing (a face unloading as HVE does has no such
+says so in the DyMESH 2 listing (a face unloading as HVE does has no such
 limit).
 
 ## The other DyMESH Options
@@ -95,13 +96,13 @@ It does not read **Search Option**, **Box Size**, the smoothing version,
 **Restitution Model**, **DyMESH Version** or **Force contact forces into the
 XY plane**. Those settings are shown only when the event's Physics is
 HVE-reference, whose DyMESH reads them; they keep their values either way.
-Changing any of them changes nothing in a node contact run, and the run is
+Changing any of them changes nothing in a DyMESH 2 run, and the run is
 never refused for one: an imported case that states *Search all vertices*, or
 smoothing Version 1 with DyMESH wheels, is refused by DyMESH and runs under
-node contact.
+DyMESH 2.
 
 The **Program Data** report's DyMESH table shows **Vehicle Contact Method:
-Node Contact** and the settings the method reads (environment, tow
+DyMESH 2** and the settings the method reads (environment, tow
 vehicle/trailer contact, the accident history option and the start times). It
 leaves out the rows above.
 
@@ -297,7 +298,7 @@ contact run too.
 
 ## At impact
 
-A node contact is an impact to SIMON, as a DyMESH contact is:
+A DyMESH 2 contact is an impact to SIMON, as a DyMESH contact is:
 
 - The Accident History reports it (impact duration, peak force, energy loss,
   delta-V from the accelerations).
@@ -309,14 +310,14 @@ A node contact is an impact to SIMON, as a DyMESH contact is:
   own trailer** is checked, and no vehicles contact before the
   **Vehicle-to-vehicle** start time.
 
-Before December 4, 2026 a node contact run did none of these: a wheel set to
+Before December 4, 2026 a DyMESH 2 run did none of these: a wheel set to
 start at first contact never locked, and the Accident History's impact rows
 read zero.
 
 With **Accident history basis** set to **Impact Force**, the impact ends
 when the contact does: the collision pulse's end time and the separation row
 are the first output time at which no node bears force. Before December 5,
-2026 a node contact impact on that basis never ended: the pulse ran to the end
+2026 a DyMESH 2 impact on that basis never ended: the pulse ran to the end
 of the run and no separation was reported. The **Acceleration** basis was
 not affected.
 
@@ -347,7 +348,7 @@ where it was.
 
 ## The Damage Data report
 
-A node contact run fills the Damage Data report as a DyMESH run does:
+A DyMESH 2 run fills the Damage Data report as a DyMESH run does:
 
 - **CDC**, **Damage Width**, **Width Offset**, **Damage Height**, **Height
   Offset** and **Max Crush** for each impact, and the **Crush Depth Tables**.
@@ -362,7 +363,7 @@ A node contact run fills the Damage Data report as a DyMESH run does:
   node of the vehicle took more permanent crush. That is near the peak of the
   impact. In a DyMESH run the last record is from the rebound.
 
-Before December 5, 2026 a node contact run printed a CDC of `*******`, a
+Before December 5, 2026 a DyMESH 2 run printed a CDC of `*******`, a
 crush table of zeros and 0 damaged nodes, and carried no node forces.
 
 ## A vehicle with a collision pulse
@@ -380,9 +381,9 @@ it too.
   vehicle's own (a frontal crash pulse is negative forward).
 - A table whose values are all zero states no pulse.
 
-SIMON reads an Acceleration table only with the node contact method. Under
+SIMON reads an Acceleration table only with DyMESH 2. Under
 DyMESH it is not applied, as in HVE, and the run status says so. On a SIMON
-event that uses the node contact method the Collision Pulse dialog offers
+event that uses DyMESH 2 the Collision Pulse dialog offers
 **Impulse** and **Acceleration** in its **Pulse type** list; Position and
 Velocity stay grayed.
 
@@ -425,11 +426,11 @@ As for an Impulse table, SIMON does not read the pulse's **Start time** or its
 
 ## The run status and the Messages report
 
-After the run, the status carries one short node contact clause: the energy
+After the run, the status carries one short DyMESH 2 clause: the energy
 each vehicle took (its wheels' part in parentheses) and the peak contact
 force. For example:
 
-*node contact: energy taken V1 128009 ft-lb (wheels 304) V2 128009 ft-lb
+*DyMESH 2: energy taken V1 128009 ft-lb (wheels 304) V2 128009 ft-lb
 (wheels 304), peak force 109626 lb; faces, wheels and site: on the Messages
 report*
 
@@ -441,7 +442,7 @@ it was pushed back, the tire and rim laws, and every face a contact used with
 the law it was given, including any default. Faces with the same law are named
 together. For example:
 
-*node contact: energy taken V1 128009 ft-lb (wheels 304) V2 128009 ft-lb
+*DyMESH 2: energy taken V1 128009 ft-lb (wheels 304) V2 128009 ft-lb
 (wheels 304), peak force 109626 lb; wheels: V1 axle 1 right pushed back 0.00 in,
 … V2 axle 1 left pushed back 0.00 in; tire 24.9 psi/in over 4.01 in e 0.90 (0.40
 flattened to the rim), rim 11300 lbf/in to 25000 lbf then 5300 lbf/in e_s 0.80

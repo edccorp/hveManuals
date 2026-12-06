@@ -110,7 +110,7 @@ The DyMESH Options dialog (Options menu) as shown in the deck contains:
 
     - **Enable DyMESH (vehicle-to-vehicle)** — *Use DyMESH*.
       With it on, HVE Studio's own physics collides the meshes by
-      [node contact](06-node-contact.md); HVE's DyMESH contact runs when the
+      [DyMESH 2](06-node-contact.md); HVE's DyMESH contact runs when the
       event's **Physics** is **HVE-reference**.
     - **Also collide against the ENVIRONMENT** — *Include Environment*.
     - *Start Times*: **Vehicle-to-vehicle** and **Vehicle-to-environment**, in

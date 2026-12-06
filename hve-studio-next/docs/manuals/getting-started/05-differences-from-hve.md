@@ -98,18 +98,18 @@ and [EDSMAC4](../programs/EDSMAC4/README.md) manuals.
 
 **A stopped vehicle (SIMON).** HVE froze a vehicle it judged stopped by zeroing
 its velocities at every step. HVE Studio does not: the tires hold a vehicle at
-rest on its wheels, and node contact holds one resting on its body. No vehicle is
+rest on its wheels, and DyMESH 2 holds one resting on its body. No vehicle is
 judged stopped in the first 0.1 s of a run, which is what the shipped HVE
 build does (HVE's source uses two time steps).
 
 **Mesh contact (SIMON with DyMESH on).** Two vehicles' meshes collide, and a
-vehicle's body and wheels bear on the site, by node contact: each mesh node
+vehicle's body and wheels bear on the site, by DyMESH 2: each mesh node
 carries its own face's stiffness as an elastic-plastic law. HVE's DyMESH
 contact is not used, so the crush, the delta-V and the rest positions of a
 SIMON collision differ from HVE's. The inputs are the same (the meshes, the
 3-D stiffness, DyMESH Options). To run HVE's DyMESH contact, set the event's
 Physics to HVE-reference. See
-[Node Contact](../programs/DyMESH/06-node-contact.md).
+[DyMESH 2](../programs/DyMESH/06-node-contact.md).
 
 **A vehicle on its side or roof (SIMON with DyMESH on).** Against the site, a
 vehicle's body holds by static friction until it slides. In HVE an overturned
@@ -124,8 +124,8 @@ says when each happens, and gives the highest suspension force.
 **Curbs and DyMESH wheels (SIMON).** A tire's sidewall springs meet any steep
 face, even a curb whose surface is typed as road; HVE tested only surfaces
 typed as curb. A DyMESH wheel's tread stays with the tire model, and its
-sidewall and rim bear on the site by node contact. See
-[Node Contact, The site](../programs/DyMESH/06-node-contact.md#the-site).
+sidewall and rim bear on the site by DyMESH 2. See
+[DyMESH 2, The site](../programs/DyMESH/06-node-contact.md#the-site).
 
 **A blown tire (EDVSM).** Past the blow-out, the tire keeps its intact
 secondary stiffness and loses only the air spring. HVE's expression made the
@@ -166,7 +166,7 @@ running something else:
 | EDSMAC4 Method Options › Hydroplane Model | NASA-TTI, Gallaway *(not supported by EDSMAC4)* | EDSMAC4 implements Off and NASA |
 | Vehicle › Editors › Brakes › ABS / Brake Design › ABS algorithm | Algorithm 3, 5 and 6 *(not implemented)* | The run stops when the ABS first acts. Tire Slip, Bosch Version 1 and Algorithm 4 are implemented |
 | EDCRASH Method Options › Separation Velocity Basis | Iterate on Sideslip | EDCRASH refuses it. Normal, Trajectory Simulation and Sustained Contact work |
-| Event › DyMESH Options › Search Option (shown when the event's Physics is HVE-reference) | Search all vertices *(refuses the run)* | Automatic box size and Set box size work. Node contact does not read the option and runs |
+| Event › DyMESH Options › Search Option (shown when the event's Physics is HVE-reference) | Search all vertices *(refuses the run)* | Automatic box size and Set box size work. DyMESH 2 does not read the option and runs |
 
 !!! warning "Not in HVE Studio"
     GATB's **Use external ATB input file** is shown grayed. HVE Studio passes the
