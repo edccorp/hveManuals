@@ -7,6 +7,13 @@ vehicle dynamics. Version 3 also finalizes the user-defined third-order
 force-deflection stiffness described in the [Collision Model](02-collision-model.md)
 chapter.
 
+!!! note "HVE Studio: which DyMESH this chapter describes"
+    This chapter describes HVE's DyMESH wheels. In HVE Studio they run when the
+    event's **Physics** is **HVE-reference** (**Event Information**). With
+    DyMESH on, a SIMON event in HVE Studio's own physics collides the meshes,
+    wheels included, by [DyMESH 2](06-node-contact.md), which reads the same
+    Wheel Damage inputs (see its *Wheels* section).
+
 ## Problem statement
 
 - DyMESH **Version 2** calculated 3-D collision forces and moments **only for
@@ -198,12 +205,14 @@ wheel force-deflection and moment-deflection parameters:
     event, the tab says the wheel-mesh block is ignored.
 
     **Displacement rate (force)** is editable on every wheel, not only on those
-    that use a DyMESH mesh, because the engine uses it for every wheel contact
-    mesh: in HVE's DyMESH source (and so in HVE Studio) the stiffness of the two
-    outer rings of whichever wheel is in contact is re-read each step from the
-    first wheel mesh built in the event — the first vehicle's front-right
-    wheel. On a DyMESH event the tab states this. HVE's default for the rate is
-    derived from vehicle weight.
+    that use a DyMESH mesh, because HVE's DyMESH uses it for every wheel contact
+    mesh: in HVE's DyMESH source (and so in an HVE-reference event) the
+    stiffness of the two outer rings of whichever wheel is in contact is
+    re-read each step from the first wheel mesh built in the event — the first
+    vehicle's front-right wheel. On a DyMESH event the tab states this. DyMESH 2
+    does not: its tire and rim have their own laws, and a wheel's rate sets only
+    how that wheel is pushed back. HVE's default for the rate is derived from
+    vehicle weight.
 
 See also the wheel-data / wheel-displacement inputs documented in the
 [Wheel Data dialog reference](../../05-tires-wheels/WheelsDlg1.md).

@@ -4,6 +4,13 @@ Practical guidance, caveats, and limitations for users of DyMESH, drawn from the
 EDC *DyMESH — Important Notes* presentation (2026 HVE Forum). These are the
 things to keep in mind before, during, and after a DyMESH run.
 
+!!! note "HVE Studio: which DyMESH this chapter describes"
+    These notes were written for HVE's DyMESH, which in HVE Studio runs when the
+    event's **Physics** is **HVE-reference** (**Event Information**). With
+    DyMESH on, a SIMON event in HVE Studio's own physics collides the meshes by
+    [DyMESH 2](06-node-contact.md). Most of the advice applies to both; DyMESH 2
+    does model some induced damage (see its *Node ties and induced damage*).
+
 ## 1. You are doing 3-D collision simulation
 
 When using DyMESH, you're doing three-dimensional collision simulation. This is
@@ -53,10 +60,11 @@ only after it has penetrated a primary surface and been restored.)*
 
 !!! note "HVE Studio: how crush is shared in a side impact"
     Each face of a vehicle (front, sides, back, top, undercarriage) has one stiffness over its whole height and
-    length. A real side is not like that: the sill and the base of the B-pillar are far stiffer than the door between
-    them. Measured against 162 NHTSA FMVSS 214 side tests, with each struck side's stiffness fitted to its test, the
-    closing between the two vehicles, both delta-Vs, the struck car's yaw and the shape of its crush profile come out
-    right, but **the crush is shared wrongly**: the struck car keeps about 6 in more crush than the test, and the
+    length, in HVE's DyMESH and in DyMESH 2. A real side is not like that: the sill and the base of the B-pillar are
+    far stiffer than the door between them. Measured against 162 NHTSA FMVSS 214 side tests with HVE Studio's DyMESH
+    before 1.0.0-alpha.12 (not yet repeated with DyMESH 2), with each struck side's stiffness fitted to its test, the
+    closing between the two vehicles, both delta-Vs, the struck car's yaw and the shape of its crush profile came out
+    right, but **the crush was shared wrongly**: the struck car kept about 6 in more crush than the test, and the
     barrier about 5 in less. The barrier's stiff lower bumper element meets the real car's sill and crushes; here it
     meets the soft side and the car crushes instead.
 

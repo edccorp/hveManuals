@@ -198,13 +198,16 @@ typed in.
     315 mm) and in its Tread Width and Max Width. SIMON's tire model reads the
     stored widths. HVE's DyMESH built its contact wheel from the size string
     instead, so a tire whose Tread Width was set apart from its size collided
-    at one width and was drawn at another. HVE Studio builds the DyMESH wheel
-    from the stored widths too. When the size string's width differs from the
-    stored Max Width by more than 5%, the run status says so: for example
-    *V3 tire P315/80R17 is 315 mm wide by its size; its stored width, 245 mm,
-    is used*. To make the two agree, use **Build from Tire Size** or edit the
-    Tread Width. Running with the environment variable
-    `HVE_DYMESH_WHEEL_WIDTH_FROM_SIZE=1` restores HVE's DyMESH wheel width.
+    at one width and was drawn at another. HVE Studio's own physics builds the
+    wheel that [DyMESH 2](../programs/DyMESH/06-node-contact.md) collides from
+    the stored widths too; an event whose Physics is HVE-reference builds it
+    from the size string, as HVE does. When the size string's width differs
+    from the stored Max Width by more than 5%, the run status says so: for
+    example *V3 tire P315/80R17 is 315 mm wide by its size; its stored width,
+    245 mm, is used*. To make the two agree, use **Build from Tire Size** or
+    edit the Tread Width. Running with the environment variable
+    `HVE_DYMESH_WHEEL_WIDTH_FROM_SIZE=1` builds the DyMESH 2 wheel from the
+    size string instead.
 
 ## Tread Depth
 

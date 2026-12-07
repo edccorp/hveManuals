@@ -14,7 +14,7 @@
 | [Provenance](#provenance) | **Tools › Automatic Tools › Provenance...** | Nothing in the physics: it lists, and can remove, the records the other tools keep |
 | [Aboard](#aboard-occupants-and-cargo-on-the-vehicle) | **Inertia / Mass** dialog, *Aboard* section | The occupants and cargo a vehicle carries into every event |
 | [Crush Stiffness from Crash Tests](#crush-stiffness-from-crash-tests) | **Tools › Automatic Tools › Crush Stiffness from Crash Tests...**, or **Vehicle › Editors › Crush Stiffness...**, button **From crash tests...** | One side's A and B, and the A and B of the vehicle's EDCRASH events |
-| [Crush Stiffness from a Barrier Test](#crush-stiffness-from-a-barrier-test) | **Tools › Automatic Tools › Crush Stiffness from a Barrier Test...**, or **Vehicle › Editors › Crush Stiffness...**, button **From a barrier test (law 2)...** | One face's DyMESH law 2 values (Constant, Linear, Quadratic, Cubic, Elastic Stiffness, Structure Restitution, Bumper Restitution) |
+| [Crush Stiffness from a Barrier Test](#crush-stiffness-from-a-barrier-test) | **Tools › Automatic Tools › Crush Stiffness from a Barrier Test...**, or **Vehicle › Editors › Crush Stiffness...**, button **From a barrier test (DyMESH 2)...** | One face's DyMESH 2 values (Constant, Linear, Quadratic, Cubic, Elastic Stiffness, Structure Restitution, Bumper Restitution) |
 | [EDR Import](#edr-import) | **Tools › Automatic Tools › EDR Import...** | An event vehicle's initial speed and its throttle, brake and steering tables |
 
 These tools are in the workstation product. The viewer product (which opens a
@@ -764,8 +764,8 @@ tests and the b0 it came from.
 
 ## Crush Stiffness from a Barrier Test
 
-**Tools › Automatic Tools › Crush Stiffness from a Barrier Test...**, or the **From a barrier test (law 2)...** button
-under the Crush Stiffness table. It fits DyMESH law 2's values for the **Front** or the **Rear** of the selected vehicle
+**Tools › Automatic Tools › Crush Stiffness from a Barrier Test...**, or the **From a barrier test (DyMESH 2)...** button
+under the Crush Stiffness table. It fits DyMESH 2's values for the **Front** or the **Rear** of the selected vehicle
 from one crash test into a flat **rigid** barrier, and puts them on that face.
 
 It works from the test's own record of the vehicle's acceleration, not from the crush measured afterwards: force is

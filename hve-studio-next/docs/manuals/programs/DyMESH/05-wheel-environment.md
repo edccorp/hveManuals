@@ -16,6 +16,14 @@ which is the heart of this chapter.
 
 The description below reflects the behavior of the current version of HVE.
 
+!!! note "HVE Studio: which DyMESH this chapter describes"
+    This chapter describes HVE's DyMESH. In HVE Studio it runs when the event's
+    **Physics** is **HVE-reference** (**Event Information**). With DyMESH on, a
+    SIMON event in HVE Studio's own physics collides the meshes by
+    [DyMESH 2](06-node-contact.md), whose *The site* section says how a body
+    and a wheel bear on the environment there. DyMESH 2 uses HVE Studio's wheel
+    mesh and the tread-spring handoff the notes below describe.
+
 ## Enabling the model
 
 Wheel vs. environment contact runs for a given wheel only when **all** of the
@@ -85,15 +93,15 @@ During initialization one mesh is built per selected wheel:
 !!! note "HVE Studio: the rim's own stiffness"
     In HVE the rim's stiffness is the wheel's *Displacement Rate* over its disc area, so the rate at which a
     damaged wheel moves back also sets how hard its rim is. Those are two different things, and with a realistic
-    (soft) displacement rate the rim came out softer than its own tire. With the redesigned node law (law 2), HVE
-    Studio gives the rim its own stiffness: **11,300 lb/in over the whole wheel face**, measured by crushing the
-    front rim of a finite-element 2015 Toyota Camry (George Mason University's CCSA model) against a flat rigid
-    plate. The *Displacement Rate* then sets only how the wheel moves back once its suspension gives way. The tread
-    still takes the tire's own ride rate, and HVE's original contact keeps HVE's rim.
+    (soft) displacement rate the rim came out softer than its own tire. DyMESH 2 gives the rim its own stiffness:
+    **11,300 lb/in over the whole wheel face**, measured by crushing the front rim of a finite-element 2015 Toyota
+    Camry (George Mason University's CCSA model) against a flat rigid plate (the full rim law is in
+    [DyMESH 2](06-node-contact.md), *Wheels*). The *Displacement Rate* then sets only how the wheel moves back once
+    its suspension gives way. The tread takes the tire's own ride rate, and an HVE-reference event keeps HVE's rim.
 
 !!! note "HVE Studio"
-    HVE Studio builds the wheel as a **tire section** rather than HVE's six-ring
-    cylinder: **120 slices** around (3° apart), and across them a hub ring, a
+    In HVE Studio's own physics (DyMESH 2) the wheel is a **tire section** rather
+    than HVE's six-ring cylinder, which an HVE-reference event keeps: **120 slices** around (3° apart), and across them a hub ring, a
     rim ring, three sidewall rings bulging to 1.15 × the half-width and three
     rounded shoulder rings on each side, and five rings across the tread --
     2306 vertices and 4608 triangles a wheel. Each vertex is marked rim,
@@ -102,7 +110,7 @@ During initialization one mesh is built per selected wheel:
     The tread is at the tire's **unloaded radius**, the size of the tire
     itself. HVE built it at 0.98 × the static loaded radius, a workaround so
     the mesh did not meet the road until the tire was compressed past its static
-    deflection. HVE Studio does not need it: a DyMESH wheel's tread on the
+    deflection. DyMESH 2 does not need it: a DyMESH wheel's tread on the
     ground is carried by the tire's **tread springs** (Tire Contact Model 4), and
     the environment neither pushes on nor moves a mesh node that the tread
     springs carry. So the mesh can be the tire's own size where it meets a curb
@@ -126,14 +134,7 @@ During initialization one mesh is built per selected wheel:
     wheel lying on its side -- by the mesh's tread and sidewall. Between 35°
     and 55° off the wheel's plane the two share the face in proportion, so the
     force does not jump as a wheel tilts. The rim always meets the environment
-    through the mesh. Until 2026-10-22 HVE Studio split the faces by gravity
-    instead: the springs on every face and the mesh's sidewall on every face
-    but a road-like one, so a curb's face was pressed by both at once and, by
-    the same rule, a wheel lying on its side was met by neither but its rim.
-    On a car sliding sideways into a 0.15 m curb the face now settles with the
-    timestep: across steps from 1 to 0.0625 ms the leading wheel's lateral
-    impulse stays within 0.9%, where with both models on the face it rose
-    6.3%, faster at each halving.
+    through the mesh.
 
 Restitution here controls **permanent deformation**: a coefficient of 1.0
 springs the vertex fully back each step (elastic), while 0.05 retains ~95% of
@@ -147,13 +148,13 @@ value is not used for wheels.
 
 !!! note "HVE Studio"
     The table gives the stiffnesses each wheel mesh is built with. While a
-    wheel is in contact, HVE's DyMESH source (and so HVE Studio) re-reads the
+    wheel is in contact, HVE's DyMESH source (and so an HVE-reference event) re-reads the
     near-rim and tread-ring stiffnesses every step from the **first** wheel mesh
     built in the event — the first vehicle's front-right wheel — whichever
     wheel is actually in contact, and halves the tread values. The first
     vehicle's front-right **Displacement rate (force)** therefore affects every
     DyMESH wheel contact in the run; the Wheel Damage tab says so on a DyMESH
-    event.
+    event. DyMESH 2 does not re-read them: its tire and rim laws are its own.
 
 ## The environment as a DyMESH object
 
@@ -185,8 +186,9 @@ value is not used for wheels.
   the part the body has not yet taken. HVE judged that share from the
   environment's own vertex damage, which is always zero. A terrain whose
   material has a linear term but no constant term (HVE's default terrain)
-  therefore read as infinitely soft, and a body dropped on it fell through.
-  In this port the body crushes and comes to rest.
+  therefore read as infinitely soft, and a body dropped on it fell through,
+  as it still does in an HVE-reference event. Under DyMESH 2 the site is rigid
+  and the body's nodes take all the crush.
 
 ## The simulation loop
 
@@ -212,11 +214,7 @@ as the last collision partner of every vehicle, in this order:
      restitution, friction), with two wheel-specific rules:
      - a blown tire's stiffness multiplier is applied to the wheel mesh: the
        sidewall vertices at the multiplier, the tread at half of it, the rim
-       unchanged. In HVE Studio it is the tire's **radial** stiffness factor,
-       ramped over the deflation time as the tire's own radial stiffness is;
-       HVE used its one stiffness factor and applied it in full at the
-       blow-out time. The tread springs that carry a DyMESH wheel's ground
-       load take the same radial factor, so a blown DyMESH tire sinks;
+       unchanged, in full from the blow-out time;
      - **hub, rim, and near-rim vertices produce no vertical force** — their
        earth-fixed z force component is zeroed, so only the tread ring carries
        vertical load. Longitudinal and lateral forces still come from every
@@ -234,17 +232,15 @@ as the last collision partner of every vehicle, in this order:
 
 !!! note "HVE Studio: the wheel stops against its own car"
     In HVE a displaced wheel can only meet the *other* vehicle, so nothing stops it short of the far side of its own
-    car: in a side impact a struck front wheel was driven 15–26 in inward. With the redesigned node law (law 2),
-    HVE Studio stops it where a car's own structure would. Past a gap, a stiff spring (20,000 lb/in) resists any
+    car: in a side impact a struck front wheel was driven 15–26 in inward. DyMESH 2 stops it where a car's own
+    structure would. Past a gap, a stiff spring (20,000 lb/in) resists any
     further travel: **inward** at 0.21 of the wheel's distance from the vehicle's center line (where the frame
     rail is), and **rearward** 1.5 in on the front axle (the lower A-pillar). The gaps were measured in George
     Mason University's CCSA finite-element models of a 2015 Toyota Camry and a 2010 Toyota Yaris. A body-on-frame
     truck's frame sits further in (0.29 on the 2007 Chevrolet Silverado), so on such a truck the wheel is stopped
-    about 3 in early. The stop matters when a side impact strikes the front wheel itself: with a barrier face
-    centered on the wheel it took about 3 in off the struck-side crush and added about 5° of yaw. In the FMVSS 214
-    side test the barrier's face starts behind the front wheel and barely touches it, so there the stop changes
-    nothing; frontal barrier tests change very little. No measured test yet checks the stop's size. HVE's original
-    contact keeps HVE's unbounded wheel.
+    about 3 in early. The stop matters when a side impact strikes the front wheel itself; in the FMVSS 214 side
+    test the barrier's face starts behind the front wheel and barely touches it. No measured test yet checks the
+    stop's size. An HVE-reference event keeps HVE's unbounded wheel.
 4. **Smoothing.** Each wheel's force and moment is averaged with the previous
    step's values (two-point moving average). The smoothed previous vertical
    force is what the tire-model handoff (below) reads.
@@ -386,11 +382,11 @@ tread/rim contact takes over the shear loads through its own friction model.
 
 | Parameter | Value / source | Meaning |
 |---|---|---|
-| Angular slices | 80 (HVE Studio: 120) | Angular increments in the wheel mesh |
-| Wheel mesh size | 482 verts / 960 triangles (HVE Studio: 2306 / 4608) | Per wheel |
-| Tread radius | 0.98 × static loaded radius (HVE Studio: the unloaded radius) | Outer ring radius |
-| Rim radius | Wheel radius from the size designation (HVE Studio: unloaded radius − Maximum Deflection) | Where the tire bottoms |
-| Surface split (HVE Studio) | Tread springs where a face meets the tread, the mesh where it meets the sidewall, shared 35°–55° off the wheel's plane | One model per surface |
+| Angular slices | 80 (DyMESH 2: 120) | Angular increments in the wheel mesh |
+| Wheel mesh size | 482 verts / 960 triangles (DyMESH 2: 2306 / 4608) | Per wheel |
+| Tread radius | 0.98 × static loaded radius (DyMESH 2: the unloaded radius) | Outer ring radius |
+| Rim radius | Wheel radius from the size designation (DyMESH 2: unloaded radius − Maximum Deflection) | Where the tire bottoms |
+| Surface split (DyMESH 2) | Tread springs where a face meets the tread, the mesh where it meets the sidewall, shared 35°–55° off the wheel's plane | One model per surface |
 | Tread restitution vs. environment | 1.0 | Fully elastic (no permanent tire crush) |
 | Rim restitution | 0.05 | Plastic (permanent rim deformation) |
 | Wheel contact friction | 0.75 (tread/near-rim), 0.55 (rim disks) | Fixed values |

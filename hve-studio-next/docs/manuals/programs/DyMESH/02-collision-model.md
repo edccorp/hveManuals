@@ -7,6 +7,14 @@ force–deflection law, the three-dimensional stiffness, the vertex-displacement
 of motion. The description follows the *DyMESH Collision Simulation* deck,
 updated to match the current version of HVE.
 
+!!! note "HVE Studio: which DyMESH this chapter describes"
+    This chapter describes HVE's DyMESH. In HVE Studio it is the contact an
+    event runs when its **Physics** is **HVE-reference** (**Event
+    Information**). With DyMESH on, a SIMON event in HVE Studio's own physics
+    collides the meshes by [DyMESH 2](06-node-contact.md) instead. DyMESH 2
+    reads the same 3-D stiffness and zones, but its contact search, push-back,
+    unloading and friction are its own; its page says how they work.
+
 ## 1. Mesh representation
 
 Each body is represented by the same **triangular surface mesh** used for its
@@ -39,16 +47,16 @@ Size).
     edge and ignores the box size. A box that is large for a finely meshed
     vehicle (or a vertex near a dense DyMESH wheel) can put more than 5000
     polygons within one vertex's box, more than DyMESH's per-vertex neighbor
-    list holds. HVE stops the run there (-6292); HVE Studio widens the list
-    and goes on, and the run status says how wide it grew. The list only
-    decides which polygons are tested, so the contact is the same.
+    list holds. The run stops there (-6292), in HVE and in an HVE-reference
+    event. DyMESH 2 does not read these settings.
 
 !!! warning "Not in HVE Studio"
     HVE lists a third search option, *Search all vertices*. HVE's DyMESH engine
     does not implement it: it rejects the event data and the run stops at
-    setup (stop code −5400). HVE Studio compiles the same engine, so the option is
-    offered in the DyMESH Options dialog only so that an imported case stating
-    it shows what it states, and is marked *(refuses the run)*.
+    setup (stop code −5400). An HVE-reference event runs the same engine, so the
+    option is offered in the DyMESH Options dialog only so that an imported
+    case stating it shows what it states, and is marked *(refuses the run)*.
+    DyMESH 2 does not read the search option, so such a case runs under it.
 
 ## 2. Contact algorithm
 
@@ -119,53 +127,6 @@ selected. Under Version 3 the reduction is not applied.)*
     not deform a single vertex" are read only by a routine that is commented
     out in its entirety in HVE's DyMESH source. An imported case's values for
     them are not kept.
-
-!!! note "HVE Studio: a wheel is pushed back by its true depth"
-    HVE uses one restoration direction for the whole contact pair: the
-    area-weighted average of the contacting surfaces' normals. A node is pushed
-    along it until it reaches the other surface. Where that direction runs
-    *along* the surface a node actually crossed, the push skims the surface
-    and books far more crush than the node penetrated. The clearest case is a
-    wheel sliding sideways into a curb. The curb's wide top makes the direction
-    nearly vertical while the tire crosses the curb's vertical face. A node
-    0.57 in through the face was booked 5.1 in of crush, and the face pushed
-    the wheel *into* the curb and upward.
-
-    HVE Studio pushes a **wheel** node to the nearest point of the surface it
-    is inside, along that surface's normal, whenever the shared direction
-    would book more than its true depth (by more than 0.05 in). The wheel mesh
-    is convex, so that distance is its penetration. Where the two agree
-    nothing changes, and body nodes keep HVE's shared direction, which is
-    what stops two crushed bodies locking together. On the curb the face now
-    pushes the wheel back out. Running with the environment variable
-    `HVE_DYMESH_WHEEL_NEAREST=0` restores HVE's push.
-
-    A wheel contact computed this way depends on the collision timestep: the
-    curb-face impulse at a 1 ms step is about 2.4 times its fine-step value.
-    For a wheel striking a curb face or another vehicle, use a collision
-    timestep in which the wheel closes no more than about 0.05 in per step,
-    roughly 0.3 ms at 4 m/s.
-
-!!! note "HVE Studio: a wheel face is pushed no further than the contact is deep"
-    The other direction of a wheel contact is a **body** node inside the
-    wheel. HVE moves the wheel face that the node's search ray meets, and
-    moves it the whole length of the ray. The ray runs along the body's shared
-    restoration direction. Where that direction points across the wheel, the
-    first face the ray meets is on the wheel's **far** side. On
-    CityBlockAccident an Audi node 0.26 in inside the F150's front wheel met a
-    face 17.66 in away and moved it 14.6 in in one 3 ms step. The wheel ended
-    14.5 in out of shape, scrambled across its own hub.
-
-    HVE Studio checks whether the face the ray met is the wheel's **nearest**
-    face to the node. If it is, the ray met it at an angle, and the push along
-    the ray is what clears the node, so it is kept. If it is farther than the
-    nearest face, the ray crossed the wheel, and the push is cut to the node's
-    real depth (its distance to that nearest face). On the same case the
-    wheel ends 7.3 in out of shape where HVE's push leaves it 10.8 in, and it
-    no longer jumps across its own hub. The run
-    status reports **DyMESH wheel push capped at the contact depth**, with the
-    wheel and the number of pushes cut. Running with the environment variable
-    `HVE_DYMESH_WHEEL_PUSH_UNCAPPED=1` restores HVE's push.
 
 ## 3. Node force–deflection law
 
@@ -261,11 +222,8 @@ third-order curve fit.
     bounding box divide it into Front, Back, Right, Left, Top and Undercarriage. Because a car is long ahead of its CG
     and shallow below it, the line to the front's bottom corner is nearly flat, and the flat underside of a front
     fascia or air dam a few inches behind the front, or a rounded front corner, falls into Undercarriage or a side.
-    Those nodes then take that zone's stiffness and none of the front's bumper, although a wall reaches them while the
-    bumper is still stroking: at 5 mph about 3% of the shipped vehicles kept up to 4 in of crush there. With the
-    redesigned node law (law 2) HVE Studio moves into the Front (or Back) any side, top or undercarriage node that the
-    wall would reach within the bumper's stroke, unless it faces away from that end. HVE's original contact keeps
-    HVE's zones.
+    Those nodes then take that zone's stiffness. DyMESH 2 uses the same zones, so there those nodes also have none of
+    the front's bumper, although a wall reaches them while the bumper is still stroking.
 
 ### Note on occupant response
 
@@ -350,58 +308,6 @@ unloading line (see the $K_u$ line in the force-per-area plot).
 DyMESH Version 2 "greatly improved" the restitution model together with the
 accelerations and the crush-depth (general damage profile) simulation.
 
-!!! note "HVE Studio: reloading is continuous (HVE's unloading law)"
-    With `HVE_DYMESH_UNLOAD=hve`, and before the elastic law above: in HVE a node pushed back in past its sprung-back position $(1-e)\,\delta_\mathrm{max}$
-    takes its full threshold force $A \cdot \mathrm{Area}$ at once, and none just
-    short of it. HVE Studio reloads it on the same short rise that first loading
-    climbs, with damping, so the force is continuous. Two bodies resting against
-    each other -- a car on its roof on the ground, or two vehicles wedged together
-    after a crash -- otherwise switch that force on and off from one step to the
-    next, which adds energy: two cars at rest after a collision could drive each
-    other apart at speed. Because reloading also happens during a crash, this
-    changes crash results slightly compared with HVE: delta-V by up to about 5%
-    on the cases measured, and a contact that HVE's law kept chattering for over a
-    second ends in under 0.1 s. Setting the environment variable
-    `HVE_DYMESH_RELOAD_VEHICLES=0` restores HVE's law between vehicles.
-
-!!! note "HVE Studio: elastic unloading"
-    HVE Studio unloads a vehicle body node **elastically**. From its peak
-    $(\delta_\mathrm{max}, P_\mathrm{max})$ the node unloads down a straight line of slope
-    $K_u$ (pressure per unit crush) to its permanent crush
-    $\delta_\mathrm{set} = \delta_\mathrm{max} - P_\mathrm{max}/K_u$, and reloads up the same
-    line. The force is continuous, and the node returns
-    $\tfrac{1}{2} P_\mathrm{max}^2 / K_u$ per unit area. A node whose peak stays below
-    $P_\mathrm{max}/K_u$ recovers fully.
-
-    $K_u$ is the face's **Elastic Stiffness** (HVE: Unloading Stiffness) in the Crush Stiffness window.
-    Where a face states none, it is derived from the pair's **Relaxation Length**
-    as $K_u = P_\mathrm{max}/(e\,\delta_\mathrm{max})$. That keeps HVE's permanent crush
-    $(1-e)\,\delta_\mathrm{max}$ exactly, but unloads along a line instead of HVE's shifted
-    curve, whose force drops almost to the constant term the moment unloading begins.
-    A Relaxation Length below 0.01, including 0, is raised to 0.01 for this slope:
-    at 0 a crushed node would carry nothing once it left its peak. The run status
-    names each pair this affects.
-
-    Two other things change with it:
-
-    - **Sharing the overlap.** At each evaluation both vehicles' nodes start
-      from their permanent shapes, and the overlap is shared so that the two
-      sides carry **equal pressure**, each on its own loading curve or unloading
-      line. HVE's sharing used a loading estimate even during rebound, which
-      books one vehicle's springback as crush on the other.
-    - **Crush present at the start of the run is the body's shape.** A body
-      placed inside another, or inside the ground, keeps that crush as permanent
-      and stores no energy from it.
-
-    On the cases measured, HVE's own restitution comes mostly from integration
-    error: on the Acura/BMW validation case it falls from 0.07 to about 0 when
-    the collision step is quartered, while the elastic law's restitution
-    converges. Expect two-vehicle results to differ from HVE's: more rebound
-    where a face states a soft Elastic Stiffness, and more crush on the softer
-    of two vehicles. Setting the environment variable `HVE_DYMESH_UNLOAD=hve`
-    restores HVE's unloading law everywhere. The wheel meshes and the
-    environment keep their own laws.
-
 !!! note "HVE Studio"
     The inter-vehicle restitution DyMESH uses is the **Relaxation Length**. In
     **Event › DyMESH Options** it is set per ordered vehicle pair in the
@@ -410,7 +316,8 @@ accelerations and the crush-depth (general damage profile) simulation.
     (fallback)* apply only to a pair that states 0. HVE's own cases fill the
     per-pair values, so on an imported case the fallback values are usually not
     used. HVE's third per-pair value, Restitution Energy, is not offered
-    because no engine reads it; an imported case keeps it.
+    because no engine reads it; an imported case keeps it. DyMESH 2 reads the
+    same Friction and Relaxation Length values.
 
     The **Restitution Model** selector (Unloading slope / Energy / Relaxation
     length) does not reach the contact model in HVE's engine or in HVE Studio: the
@@ -430,20 +337,6 @@ very low relative sliding velocity.
     override* grid of **Event › DyMESH Options**, falling back to the
     event-level **Friction** (default 0.55, HVE's own) for a pair that states 0.
 
-!!! note "HVE Studio: friction always opposes the slide"
-    The friction at a node is $\mu$ times the node's normal force on the surface
-    it touches, directed against the two bodies' relative sliding there. HVE takes
-    that normal force with its sign, which gives the right direction on most
-    contacts and the wrong one where the node force lies on the far side of the
-    touched polygon's normal: a triangle wound inward, or a node crushed along the
-    pair's one damage direction into a polygon steeper than 90° to it. There HVE's
-    friction pushes the slide along instead of resisting it. HVE Studio uses the
-    normal force's size with the contact's own direction, so friction always
-    resists the slide; the results are identical wherever HVE's sign was already
-    right. Measured over HVE's own validation cases, 22 of 27 DyMESH events meet
-    the wrong sign at some node, and it amounts to at most 0.16% of the energy
-    friction removes; most results move by about their own numerical noise.
-
 ## 8. Coupling to the equations of motion
 
 For each interacting pair, DyMESH sums the node forces and moments into a
@@ -457,20 +350,10 @@ time step and the meshes are advanced with the vehicle motion, the collision
 force develops continuously through the contact rather than as a single impulse.
 
 !!! note "HVE Studio"
-    HVE evaluated DyMESH at two of SIMON's four Runge-Kutta stages and held the
-    collision force at the other two. HVE Studio evaluates it at every stage, each
-    trial stage from the deformation the step started with, so the force the
-    integrator sees is the force at that stage's own position. At the stage that
-    commits the step, each vehicle pair is evaluated in both orientations
-    (each vehicle as the primary surface once) from the same start-of-step
-    state, the two force sums are averaged and each vehicle keeps the crush it
-    received as the secondary. The first primary of a pair is the faster vehicle, so
-    the vehicle order in the event does not change the answer. The run status
-    counts DyMESH's own internal checks, which HVE muted, for example
-    `[DyMESH inside test ambiguous (x192)]`: an ambiguous inside-vehicle test,
-    a penetrating vertex with no surface found, or a body node pushed past 4 in.
-    These are counts of what the contact search could not resolve, not errors
-    in the run.
+    HVE evaluates DyMESH at two of SIMON's four Runge-Kutta stages and holds the
+    collision force at the other two, and so does an HVE-reference event.
+    DyMESH 2 evaluates its contact at every stage and keeps crush only at the
+    end of each integration step.
 
 The vehicle orientation used to transform between the vehicle-fixed and
 earth-fixed frames is the standard Euler-angle direction-cosine matrix

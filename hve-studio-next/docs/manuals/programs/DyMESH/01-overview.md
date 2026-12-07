@@ -81,6 +81,11 @@ Version 3 — against the individual **wheels** of a vehicle (see
     for display). The DyMESH Options dialog says so when the active event is
     not SIMON.
 
+    With DyMESH on, a SIMON event in HVE Studio's own physics collides the
+    meshes by [DyMESH 2](06-node-contact.md). HVE's DyMESH, which this manual's
+    first five chapters describe, runs when the event's **Physics** is
+    **HVE-reference** (**Event Information**).
+
     The settings are per event: **Event › DyMESH Options** (or the DyMESH
     section of **Event Information › Method Options** on a SIMON event).
     *Include Environment* is the checkbox **Also collide against the
@@ -122,10 +127,15 @@ further refinement not covered by the slides.)*
 
 !!! note "HVE Studio"
     In HVE Studio the version is the numeric **DyMESH Version** field (1 to 4) in
-    **Event › DyMESH Options**. As in HVE, the engine reads only whether it is
-    4: version 4 turns pushback reduction on, any other value leaves it off. A
+    **Event › DyMESH Options**. As in HVE, an HVE-reference event reads only
+    whether it is 4: version 4 turns pushback reduction on, any other value
+    leaves it off. DyMESH 2 does not read it. A
     `.hve` file saved by an HVE release older than this setting carries no value
     for it and is read as 3 (reduction off), which is what HVE does.
+
+    Before 1.0.0-alpha.12, HVE Studio's own physics ran a modified copy of HVE's
+    DyMESH. A DyMESH run saved by one of those versions differs from what both
+    HVE-reference and DyMESH 2 give today.
 
 ---
 *Source: DyMESH Collision Simulation (2026 HVE Forum). Updated to match the current version of HVE.*
