@@ -223,7 +223,7 @@ Preferences has three tabs: **General**, the settings below, **Mouse**, the butt
 | Date Style | **Date Format** — how dates are shown in the Audit Log, the file browser and the run report |
 | Background Color | **Background Color** — the color of the main window behind the panels |
 | Skidmark Height | Not in HVE Studio |
-| Font Size | **Options › Style Editor**: **UI Size**, and the **Interface Font** (ImGui's built-in font, or a font found on this computer: Segoe UI, Tahoma, Verdana, Arial or Calibri on Windows; Helvetica Neue, Helvetica, Arial or Verdana on macOS; DejaVu Sans, Noto Sans, Liberation Sans, Ubuntu or Cantarell on Linux). The font changes at once and is kept for every session. |
+| Font Size | **Options › Style Editor**: **UI Size**, and the **Interface Font** (ImGui's built-in font, or a font found on this computer: Segoe UI, Tahoma, Verdana, Arial or Calibri on Windows; Helvetica Neue, Helvetica, Arial or Verdana on macOS; DejaVu Sans, Noto Sans, Liberation Sans, Ubuntu or Cantarell on Linux). The font changes at once and is kept for every session. The space inside a button and between two controls grows with the font, so a larger font or UI Size never leaves buttons, tabs and menu items edge to edge, and every button, field and tab has a border (since December 7, 2026). A window that is not docked -- a dialog or a tool window floating over the panels -- has a two-pixel outline in the theme's title color and a soft shadow, so its edge stands out from what is behind it. A larger spacing set on the Style Editor's Sizes page is kept. |
 | *(units)* | **Units** — see [UNITS](#units) |
 
 !!! note "HVE Studio"

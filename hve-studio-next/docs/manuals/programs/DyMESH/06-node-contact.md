@@ -33,7 +33,10 @@ Stiffness) as an elastic-plastic law:
 The front and back also have a **bumper** in front of the structure, sized from
 the face's **b0**: the bumper takes a barrier impact at b0 within its stroke and
 then bottoms out (stroke limit 12 in). Its **Bumper Restitution** defaults to
-0.4.
+0.4. Below b0 the bumper springs back whole; crushed with a structure that keeps
+permanent crush, it keeps a share of its own compression too -- none at the
+structure's first permanent crush, all of it once the structure has kept one
+bumper stroke (since December 7, 2026).
 
 **A vehicle with only HVE's values.** An HVE vehicle states Constant (A),
 Linear (B) and a Saturation Crush, and nothing else. A face that states neither

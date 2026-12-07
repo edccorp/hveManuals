@@ -469,7 +469,12 @@ What the body does in an impact, one editor per tab:
   column — click a column's header, or edit one of its cells, to select it; it
   opens on **Front**. **2-D (per unit width)** plots A + B C and Kv C against
   crush; **3-D (per unit area)** plots the node pressure, flat past the
-  saturation crush. The same editor as **Vehicle › Editors › Crush
+  saturation crush. A fitted curve that turns negative is drawn only to zero, with a mark
+  where HVE's law would go negative: no contact in this engine pulls, so a negative pressure
+  is held at zero (since December 7, 2026 the graph stops there too). **Structure e** and **Bumper e** are restitutions, 0 to 1
+  (0 = the program's default): a negative entry is set to 0.01 and one over 1 to 1 (until
+  December 7, 2026 the field took any number, and the run treated a negative one as unstated). The choice is kept when you leave the stage and come back
+  (Top and Bottom, which have no 2-D values, always show 3-D). The same editor as **Vehicle › Editors › Crush
   Stiffness...**.
 - **Stiffness from Crash Tests** — the Automatic Tools' Crush Stiffness from
   Crash Tests: CRASH3 A, B and G from staged barrier tests, shown beside the

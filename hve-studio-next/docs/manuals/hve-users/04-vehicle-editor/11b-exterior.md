@@ -114,7 +114,8 @@ back or sides of the vehicle.
     the 3-D columns are DyMESH's Front, Back,
     Top, Undercarriage, Left and Right zones. A graph above the table plots the
     selected column (click its header), per unit width (2-D) or per unit area
-    (3-D). It says which engine reads each part: A and B are read by EDSMAC4,
+    (3-D). Hold the pointer over the graph for which engine reads each part
+    (it shows as text under the graph with **View › Show Guidance Text** on): A and B are read by EDSMAC4,
     Kv by EDSMAC (and by EDVSM for the body against the ground), and the 3-D
     node stiffness by SIMON (DyMESH); EDCRASH takes its A and B from the
     event's damage profile (Event Information › Vehicle Impact Setup).

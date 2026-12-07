@@ -47,15 +47,12 @@ opposite. Only one vehicle may have it checked.
 impulse center from the damage profile geometry. Uncheck it to enter
 **Impulse Center X** and **Impulse Center Y** (vehicle-fixed).
 
-## Basis
-
-**EES** / **Damage Profile**, and the **EES** speed when the basis is EES, are
-shown **grayed**, with the stored value.
-
-!!! warning "Not in HVE Studio"
-    EDCRASH always reconstructs from the crush profile: no engine reads the
-    basis or the EES (equivalent barrier speed), in HVE's own EDCRASH either.
-    The values are kept as the case stores them.
+!!! note "HVE Studio: no damage basis"
+    HVE's dialog has a basis choice, EES (equivalent barrier speed) or damage
+    profile, with an EES speed. HVE Studio does not offer them (since
+    December 7, 2026): EDCRASH always reconstructs from the crush profile, and
+    no engine reads the basis or the EES, in HVE's own EDCRASH either. An
+    imported HVE case that states the EES basis says so in its import notes.
 
 ## Measured Crush (Damage Profile)
 

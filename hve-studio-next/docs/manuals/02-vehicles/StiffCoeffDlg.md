@@ -58,6 +58,8 @@ The structure's elastic slope, in the units of **Linear**. HVE calls it **Unload
 
 A softer slope gives a longer spring-back and less permanent crush. The DyMESH collision model's page describes the law; the DyMESH 2 listing on the run's Messages report names the faces that state a slope.
 
+On a library vehicle's **Front** the Elastic Stiffness, with the pressures and Structure Restitution, is fitted so that the vehicle into a rigid barrier springs back as far as its NHTSA frontal test did: the measured permanent crush against the dynamic crush (since December 7, 2026; before that only the dynamic crush and the rebound were fitted). A vehicle with no test gets the fleet's front, its slope scaled by the median of those fits. The provenance line under Tools > Provenance names the test and the values replaced.
+
 !!! note "HVE Studio"
     Named **Unloading Stiffness** here until 2026-11-22. The case stores it as `unload_stiff` as before.
 
@@ -68,19 +70,19 @@ A softer slope gives a longer spring-back and less permanent crush. The DyMESH c
 
 Shown in the table as **No-crush speed**. **Law 2 only.** The barrier speed the vehicle can hit a flat rigid wall at and keep no permanent crush, for the **Front** and **Rear** columns (the side, top and bottom columns show "--"). The default is 5 mph. 0 means no bumper.
 
-Every node of that face gets a soft, springy bumper in front of its structure. The bumper compresses first, bottoms out at 0.9 of the node's yield pressure, and always springs back to its shape, so any permanent crush is the structure's. You don't enter the bumper's stroke: the solver works it out when the vehicle loads. It finds the stroke at which the face, meeting a flat wall in the order its surface reaches it, takes the vehicle's whole kinetic energy at b0. The run's Messages report gives the stroke for each end, and says so if the face could not hold that energy within 12 in.
+Every node of that face gets a soft, springy bumper in front of its structure. The bumper compresses first and bottoms out at 0.9 of the node's yield pressure. Below b0 nothing yields and the bumper springs back to its shape. In a harder impact it is crushed with the structure behind it and keeps part of its stroke: as the structure's own permanent crush grows from nothing to one bumper stroke, the share of the bumper's compression it keeps grows from none to all of it (since December 7, 2026; before that the bumper always sprang back whole). You don't enter the bumper's stroke: the solver works it out when the vehicle loads. It finds the stroke at which the face, meeting a flat wall in the order its surface reaches it, takes the vehicle's whole kinetic energy at b0. The run's Messages report gives the stroke for each end, and says so if the face could not hold that energy within 12 in.
 
 The stroke depends on the vehicle's mass: the same b0 on a heavier vehicle gives a longer stroke. A face with a low yield pressure also needs a long stroke. Only DyMESH law 2 reads b0 (the solver run with `HVE_DYMESH_LAW=2`); otherwise it is not applied, and the run status says so when you have changed it from 5 mph.
 
 ### Bumper Restitution
 
-**Law 2 only.** A number from 0 to 1 for the **Front** and **Rear** columns: how much of the bumper's energy it gives back as it springs back (the share is this number squared). The default is 0.4. A low value suits a foam or crush-can absorber that returns little; a higher one a springier bumper. The bumper always returns to its shape whatever the value: restitution sets how much energy comes back, not how much crush is kept. 0 means use the solver's default. Like b0, only law 2 reads it.
+**Law 2 only.** A number from 0 to 1 for the **Front** and **Rear** columns: how much of the bumper's energy it gives back as it springs back (the share is this number squared). The default is 0.4. A low value suits a foam or crush-can absorber that returns little; a higher one a springier bumper. Restitution sets how much of the energy comes back, not how much crush is kept: below b0 the bumper returns to its shape whatever the value, and above it what it keeps is set by the structure's crush (see **Bumper b0**). 0 means use the solver's default. Like b0, only law 2 reads it.
 
 It is the restitution of a bumper that takes an impact within its stroke, a low-speed impact. Published tests of foam and
 crush-can bumpers put it near 0.4: about 0.4 at 8 km/h, falling to about 0.3 at 16 km/h. In a harder impact the bumper is
-crushed along with the structure behind it and does not spring back like an intact one, so the solver moves the
-bumper's share of returned energy from this value to **Structure Restitution** as the structure's permanent crush grows
-from nothing to one bumper stroke. **Crush Stiffness from a Barrier Test** does not fit it: it sets 0.40, because a
+crushed along with the structure behind it and does not spring back like an intact one, so as the structure's permanent
+crush grows from nothing to one bumper stroke the solver moves the bumper's share of returned energy from this value to
+**Structure Restitution**, and the bumper keeps that same share of its compression as permanent crush. **Crush Stiffness from a Barrier Test** does not fit it: it sets 0.40, because a
 48-56 km/h test puts too little of its energy into the bumper to tell one value from another.
 
 ## The graph

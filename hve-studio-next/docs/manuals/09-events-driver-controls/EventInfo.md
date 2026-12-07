@@ -307,9 +307,6 @@ the damage on **Damage Profiles**.
 - **CDC**, **PDOF (deg)** and **Auto-calculate PDOF (from the other vehicle)**.
   Only one vehicle may auto-calculate; if both do, EDCRASH refuses the event
   (stop code −5443).
-- **Basis** (EES / Damage Profile) shown grayed, with the EES value: EDCRASH
-  always reconstructs from the crush profile, and no engine reads the basis or
-  the EES speed.
 - **A Stiffness**, **B Stiffness**, and **Derive impulse center from damage
   profile** (uncheck to enter **Impulse Center X / Y**). These are EDCRASH's
   own, per event, and they are the pair EDCRASH reads: a case that states A and B
@@ -330,6 +327,7 @@ the damage on **Damage Profiles**.
   **C1**...**Cn**, **Damage width**, **Damage offset**, and per-zone A/B
   stiffness.
 - With no depths stored, the **C1 (CDC)**...**C4 (CDC)**, **Damage width (CDC)** and **Damage offset (CDC)** rows show, greyed, the profile EDCRASH takes from the CDC alone; **Start from the CDC's default** copies them in to edit.
+- Entering a **CDC** fills the profile with the CDC's own (four depths, a width and an offset), copies the vehicle's stiffness for the face it names into **A Stiffness** and **B Stiffness**, and sets the **PDOF** from its clock direction, as HVE does. If the profile there is one you entered, **Replace the damage profile?** asks first: **Replace with the CDC's** or **Keep mine**.
 - **Damage Profile Drawing** — see below.
 - **Result** — **Delta-V Total**, **Delta-V Long.**, **Delta-V Lat.**, **Damage Energy** and **Peak Force** for this vehicle, read from the last run when that run was this event (as HVE's Damage Data dialog shows them beside its inputs); before a run the section says so.
 

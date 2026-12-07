@@ -488,8 +488,11 @@ After entering the CDC, the damage profile may be edited by over-riding the defa
       width and an offset: the extent digit gives the depth, the fourth
       character the width, offset and shape), so you can see it and adjust it.
       It follows later edits of the CDC until you change one of its numbers;
-      after that the numbers are yours. **Start from the CDC's default** puts
-      it back. To enter your own values, type them in **C1** to **Cn**,
+      after that the numbers are yours, and a new CDC asks first: **Replace
+      the damage profile?** offers **Replace with the CDC's** and **Keep mine**,
+      as HVE asks before a new CDC overwrites the damage data (since December
+      7, 2026; before that the entered profile was kept without asking).
+      **Start from the CDC's default** puts it back. To enter your own values, type them in **C1** to **Cn**,
       **Damage width** and **Damage offset** (Ctrl+click a field, or double-click it, to type), or set
       **Damage Profile (zones)** to the zones you measured (one fewer than the depths).
 
@@ -497,9 +500,9 @@ After entering the CDC, the damage profile may be edited by over-riding the defa
     the damage energy and force appear in Key Results and the Damage Data
     report after the run.
 
-    The **Basis** radio buttons (EES or Damage Profile) are shown read-only:
-    EDCRASH always reconstructs from the crush profile and no part of it
-    reads the basis or the EES speed, in HVE either.
+    HVE's basis choice (EES or damage profile) and its EES speed are not
+    offered: EDCRASH always reconstructs from the crush profile and no part of
+    it reads the basis or the EES speed, in HVE either.
 
 ![Damage profile in HVE Studio](images/hvn-edcrash-damage-escort.png)
 
@@ -521,18 +524,25 @@ instead of a tape.
 - **The damaged vehicle's scan**: the file, read like a scanned vehicle body:
   x forward, y to the LEFT, z up, with the vehicle's CG at the origin. The
   placement starts from the case vehicle's own body placement; **Scale
-  Factor**, **Center on CG** (the middle of the scan's length and width put on
-  the CG, as the body's own box does), **CG in the scan** and **Turn about
-  vertical** move it. The line under it gives the scan's size and how far its
-  front is ahead of the CG, to check against the vehicle: a scan whose front
+  Factor**, **Center on CG**, **CG in the scan** and **Turn about
+  vertical** move it. **Center on CG** puts the middle of the scan's box
+  (its length and width) on the CG and the bottom of the box on the ground, a
+  CG height below it: a scanner's own zero can be anywhere, so the scan is
+  placed by its box and not by the file's origin (since December 7, 2026;
+  before that it was centered in plan only and could land far above or below
+  the vehicle). Turning it on or off moves a loaded scan at once. The line
+  under it gives the scan's size and how far its front is ahead of the CG and
+  its bottom below it, to check against the vehicle: a scan whose front
   stands its whole length ahead of the CG is not on the vehicle yet.
 - **Aligning the scan to the vehicle.** Once loaded, the scan is drawn in the
   3-D view over the vehicle (**Show in the 3-D view**), the points in the
   height band in orange and the rest gray, so you can see where it sits
   against the body. **Move forward, right, up** and **Turn roll, pitch, yaw**
   move it in the vehicle's own frame on top of the placement, and
-  **Reset alignment** clears them. In the 3-D view, with the window open, **G** (or
-  **M**) moves the scan and **R** turns it instead of the vehicle: X, Y or Z
+  **Reset alignment** clears them. In the 3-D view, with the window open, you
+  can press on the scan and drag it (releasing keeps the move), or **G** (or
+  **M**) moves the scan and **R** turns it instead of the vehicle -- the line at
+  the top of the view says so while the window has a scan there: X, Y or Z
   locks an axis, a typed number is exact, Ctrl snaps, Enter or a left click
   keeps the move, Esc or a right click puts it back, and the readout under the
   view says what is being moved and by how much. **Fit to the body** finds

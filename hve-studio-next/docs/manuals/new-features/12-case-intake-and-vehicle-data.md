@@ -807,7 +807,10 @@ the rear deck, averaged with its left/right partner where there is one. The line
 **Test mass**, **Impact speed**, and **Barrier**: **a fixed wall**, or **a rigid barrier moving into the stationary
 vehicle** (with its **Barrier mass**), which is how a rear test is usually run. **Barrier type (as the test states
 it)**, **The test states an offset** and **The test states an impact angle** are what the record says about the
-barrier; **Measured crush, maximum** is the crush measured after the test (0 when it was not).
+barrier; **Measured crush, maximum** is the crush measured after the test (0 when it was not). When it is given, the
+fit also holds the face's deepest permanent crush to it, which sets the **Elastic Stiffness**: the bumper keeps its
+stroke in a crash this hard, so how far the face springs back is the structure's elastic slope (since December 7,
+2026). Without it nothing in the record sets that slope, and the permanent crush the fit leaves is not checked against anything.
 
 ### 3. Check and fit
 

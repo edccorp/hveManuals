@@ -135,8 +135,12 @@ opens, drawn in the stage, for the vehicle chosen in its own **Vehicle** picker.
 The vehicles and humans in the active event; its duration and output step (--
 when the event leaves them to the Run stage); the first and second
 vehicles' start speeds; the distance between their CGs at the start; their
-closing speed (positive when the gap shrinks); and when their CGs would meet at
-those speeds.
+closing speed along the line between their CGs (positive when the gap shrinks); and, at
+those speeds and headings, when their CGs are closest and how far apart they are then (0 when
+they meet). A vehicle offset sideways from the other closes along that line at only part of its
+speed: a car at 35 mph whose target is 10 ft ahead and 20 ft to the side closes at 16 mph, and its
+CG passes 20 ft from the target's. (Until December 7, 2026 the last figure was "CGs meet at", the gap
+over the closing speed, which named a time for CGs that never meet.)
 
 ## Guidance
 
@@ -146,6 +150,7 @@ those speeds.
 | Fix | Event | The active event has no vehicle and no human. |
 | Fix | Positions | Two of the event's vehicles start with their CGs closer than 1.5 m, so their bodies overlap at t = 0 (not EDCRASH, which states impact positions). |
 | Consider | Event | SIMON, EDSMAC or EDSMAC4: at their start speeds the first two vehicles touch (CG gap less 5 m for the two bodies) after the run has ended. |
+| Consider | Positions | SIMON, EDSMAC or EDSMAC4: at their start speeds and headings the first two vehicles' CGs pass more than 3 m apart, so they may not meet; check the start positions. |
 | Note | Positions | SIMON, EDSMAC or EDSMAC4: the first two vehicles' gap is not shrinking at the start, so they meet only if a driver input turns one toward the other. |
 | Consider | Event | SIMON, EDSMAC or EDSMAC4 with two vehicles: the output step is over 0.02 s, a few samples through an impact at most. |
 | Note | Driver Controls | SIMON: every vehicle starts at rest with no throttle, so the stopped-vehicle rule ends the run at 0.1 s. |
