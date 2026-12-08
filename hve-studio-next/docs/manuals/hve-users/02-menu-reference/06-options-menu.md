@@ -366,6 +366,19 @@ Below the preset, each gesture has a **Binding** and an **Alternate**: choose a 
 a key held with it (none, Shift, Ctrl or Alt), or **Not used**. Changing any of them makes the preset read **Custom**,
 and an orange **also used above** marks a binding another gesture already has. The mouse wheel always zooms.
 
+**Zoom to mouse position** (on by default): the wheel zooms toward the point under the pointer, which stays under it,
+in a perspective or an orthographic view. Off, the wheel zooms toward the middle of the view. A camera you look
+through with **Points at** set to **Its own direction** always moves along its own view.
+
+**Gizmo line width** (1.0x to 4.0x, default 1.0x): how thick the vehicle gizmo's arrows and rings are drawn, and how
+far from them a press still grabs them -- about 10 pixels from a ring or an arrow and 20 from an arrow's tip at 1.0x,
+three times that at 3.0x. Wider is easier to catch, and takes more of the clicks meant for a vehicle beside the
+selected one.
+
+In a perspective view a pan moves the point you pressed on with the pointer -- the ground, the site, an aerial picture
+or a vehicle under it -- so the view keeps pace however close the camera is. Pressed on empty sky, it moves at the
+rate of the point the view turns about.
+
 Two things do not change. A left press on a vehicle, a gizmo handle or a measurement point still grabs it, so a left-button
 binding moves the view only from empty space. A right click still opens the context menu; a right-button binding applies
 once you drag. The choice belongs to this installation (it is kept with the other preferences, not in a case), and

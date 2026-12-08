@@ -463,7 +463,8 @@ or right-click › **Reset Camera**, to reset the view.
 
 The viewport's toolbar has the same two as buttons: **Frame selected** (the **.**
 key) and **Fit** — **Fit event** in the Event and Playback editors (every vehicle of
-the event), **Fit site** in the Environment editor and **Fit all** elsewhere (the
+the event: where the event starts it, where it is drawn now and, once the event has been run, its whole run to
+rest), **Fit site** in the Environment editor and **Fit all** elsewhere (the
 **Home** key). Both keep the direction you are looking from and leave a margin
 around what they frame, fitting the narrower side of the view.
 

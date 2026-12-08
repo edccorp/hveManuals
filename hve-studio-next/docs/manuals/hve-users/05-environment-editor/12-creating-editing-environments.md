@@ -793,7 +793,8 @@ under the site, and more pictures can be layered above it. Choose
       scaled about its center so the two points are that far apart, its shape
       kept, and the markers move with it. Pressing **Pick two points** turns
       the 3-D view to an orthographic Top view, so a click lands on the mark
-      under the cursor.
+      under the cursor. The points belong to the case they were picked in:
+      **File › New Case** or opening another case clears them.
     - **Point 1 to X, Y** and **Apply move** — HVE's Image Tool > Origin:
       moves the picture, keeping its size and angle, so the FIRST point
       picked above lies at that X, Y. With 0, 0 the point becomes the world

@@ -11,6 +11,11 @@ In HVE Studio the same job is done by the **Cameras** window: **Tools › Camera
 ### Camera
 A drop-down list of the saved cameras; *(selected)* marks the one driving the Viewport and *(modified)* one that has been re-framed in the Viewport without being saved. **Add** creates a new camera from the current view, **Delete** deletes the selected camera, and **Rename** renames it.
 
+**Lock Camera to View**: on, orbiting, panning or zooming while looking through a camera moves that camera, and the
+fields below follow the view (as *Current* until it is saved); off, the view leaves the camera and the camera stays
+where it was. It is the same switch as the padlock under the Viewport's navigation buttons. A camera carried by a
+vehicle is moved the same way: with the lock on, its offsets follow the view.
+
 When the selected camera has been re-framed in the Viewport, the window shows it as *Current -- re-framed from "<name>", not saved*, with **Save as New**, **Overwrite "<name>"** and **Revert** buttons.
 
 ### Position

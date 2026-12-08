@@ -31,7 +31,8 @@ HVE's 3-D Editor shows four viewers (Perspective, X-Y, Y-Z and X-Z). The HVE Stu
   camera was, and the camera stays where it is, so it cannot be moved by
   accident. **On** (closed padlock): the view moves the camera, as a *Current*
   working copy that **Tools › Cameras** saves as a new camera or over the one it
-  came from.
+  came from. The Cameras window's **Saved Cameras** tab has the same switch as a
+  **Lock Camera to View** check box.
 - **Home** (the house) — go to the editor's home camera, or fit the view when it has none; the same as the **Home**
   key and a double-click in the view (see the View menu's viewport toolbar for what home is in each editor).
 - **Set Home** (the house with a plus) — make the view as it is now the home: the event's in the Event editor, the
@@ -55,7 +56,7 @@ The mouse controls follow Blender's conventions:
 | Left-button drag on empty space | Orbit the camera about its target |
 | Left click on empty space | Deselect: the selected vehicle body, lamp, ghost or surface is no longer selected (the vehicle stays the one the editor shows) |
 | Right-button drag | Pan |
-| Mouse wheel | Zoom in and out |
+| Mouse wheel | Zoom in and out, toward the point under the pointer (**Zoom to mouse position**, Options › Preferences › Mouse) |
 | Middle-button drag | Orbit |
 | Shift + middle-button drag | Pan |
 | Ctrl + middle-button drag | Zoom |
@@ -199,7 +200,7 @@ HVE's Group tool combines objects into a group, splits groups, and saves and loa
     - **Sky & Reflections** — **Default Sky**, **Sky Reflections**, **Distance Haze**, **Wet Ground** and **Ground Reflections**. **Anti-Aliasing (FXAA)** is under Rendering.
     - **Vectors** — a table of **Velocity**, **Acceleration**, **Collision force** (drawn only while the vehicles are in contact, its tail on the side the force came from), **Collision moments**, **Tire Fx', Fy'** (red Fx', green Fy'), **Tire Fz'**, **Tire Fz' (nodes)** and **Tire friction circle** (SIMON: how much of each tire's peak grip is in use), each with its own Show and Value switches and scale (the friction circle has a fixed size instead); below it **Collision load at the CG** and **Collision load at impact (line of action)** (two independent switches) and **Draw Vectors Through Bodywork**. Each type of arrow has one fixed scale, so lengths compare between vehicles and between runs.
     - **Scene Ghosts** — how a vehicle is marked at each measured scene position (Initial, Begin Perception, Begin Braking, Impact, Separation, Point On Curve, End of Rotation, Rest): **None**, **Outline**, **Translucent vehicle** or **Both** (HVE's targets).
-    - Paths and markers — **CG Path**, **Accelerometer Path**, **Tire Contact Patch Paths**, **Skidmarks**, **Axes** (the origin's and each vehicle's own, at its CG), **North Arrow**, **Vehicle Extents**, **See-Through Body**, **Occupant Equipment**, **Humans Through Bodywork** and **Path Follower Path** (the active event's path-follower targets and the line between them, shown in the Event Editor without the Path Follower window open; it is also a switch on the viewport bar's Overlays menu).
+    - Paths and markers — **CG Path**, **Accelerometer Path**, **Tire Contact Patch Paths**, **Skidmarks**, **Axes** (the origin's and each vehicle's own, at its CG), **North Arrow**, **Vehicle Extents**, **See-Through Body**, **Occupant Equipment**, **Humans Through Bodywork** and **Path Follower Path** (the active event's path-follower targets and the line between them, shown in the Event Editor without the Path Follower window open; it is also a switch on the viewport bar's Overlays menu). It draws a vehicle's path, and its ghost at the start, only when that vehicle's path follower is on and has a target point; the Path Follower window shows the vehicle it edits either way.
     - **DyMESH overlay** — a table with rows **DyMESH Body** and **DyMESH Wheel** and columns **Mesh** and **Nodes**. The Body row draws the body DyMESH collides as a wireframe deformed by the run, crushed edges in red; Nodes draws its vertices. The Wheel row draws each DyMESH wheel's contact mesh, and Wheel Nodes labels each wheel with its contact model and tire law. **DyMESH overlay through the body**, under the table, shows the body's wireframe and nodes through the drawn body, its far side too; off (the default) the body hides what is behind it. Remembered between sessions.
     - **Vehicles Shown** — a checkbox per vehicle, and **Show all**, to take vehicles out of the Event and Playback view.
 
