@@ -35,7 +35,7 @@ A camera carried by a vehicle is a **vehicle camera**: the Vehicle editor's Outl
 **Points at**
 What the camera looks at (Blender's *Track To* target): **Its own direction**, a vehicle, or **A fixed point**. Position and Aim are independent: the camera can ride one vehicle while aimed at another.
 
-- **Its own direction**: **Heading (deg)** — from the vehicle's nose for a carried camera, in the scene for one placed there — and **Tilt (deg, + up)**. It turns with whatever carries it. With its own direction the eye is fixed, so the mouse wheel dollies along the view axis by editing the Offset rows.
+- **Its own direction**: **Heading (deg)** — from the vehicle's nose for a carried camera, in the scene for one placed there — and **Tilt (deg, + up)**. It turns with whatever carries it. With Lock Camera to View on, an orbit drag turns it where it stands, a pan slides it sideways or up and down without turning it, and the mouse wheel dollies it along the view axis; each edits the Offset (or Eye) rows.
 - A vehicle: **Aim X fwd**, **Aim Y right**, **Aim Z down** — the point looked at, from that vehicle's CG in its own frame, so a point ahead stays ahead through a turn. **Look ahead** and **Aim at the vehicle** set typical values.
 - **A fixed point**: **Center X fwd**, **Center Y right**, **Center Z up** — HVE's *Picture Center*.
 

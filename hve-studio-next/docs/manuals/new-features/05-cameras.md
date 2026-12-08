@@ -93,8 +93,10 @@ allows; a newly chosen vehicle target is aimed at its body.
 **Dragging in the view** while you look through a camera (with Lock Camera to
 View on) edits the same fields: aimed at a vehicle or a point, the view orbits
 about the target and the eye it leaves is the new position, and a pan moves the
-target; with its own direction the eye stays fixed, a drag turns the camera,
-and the mouse wheel dollies along the view axis by editing the Offset.
+target; with its own direction a drag turns the camera where it stands, a pan
+slides it sideways or up and down without turning it, and the mouse wheel
+dollies along the view axis -- each by editing the Offset (or Eye) and the
+Heading and Tilt.
 
 A camera carried by a vehicle is a **vehicle camera**: the Vehicle editor's
 Outliner lists it under the vehicle (**Vehicle Cameras**), and right-clicking
