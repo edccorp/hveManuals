@@ -151,19 +151,34 @@ result of a check you asked for from this menu that finds nothing new ("Checking
 for updates...", then that you have the newest version) is a small note in the
 bottom-right corner, with **OK**.
 
-**A newer version of HVE Studio.** The window names the new version, the version
-you have, its release date and its download size, and the folder the installer
-will be saved in (*Save in*, your Downloads folder unless you chose another).
-**Change...** picks another folder; the choice is remembered, and is also under
-**Options › Preferences... › Updates** (*Save downloaded updates in*). If the
-folder you chose no longer exists, the window says so and the Downloads folder is
-used. **Download** saves the installer for your computer's platform in that
-folder, with a progress bar, and keeps it only if it matches EDC's signed list.
-Nothing is installed for you: when it is saved, **Run Installer** starts it,
-**Show in Folder** opens the folder, and **Close** closes the window. The new
-version installs beside the one you have, which stays installed and opens your
-cases as before. **Release Notes** opens the release's notes in your browser;
-**Later** hides the notice for this session.
+**A newer version of HVE Studio.** The window opens with the HVE Studio icon,
+**New Version** and the version offered, the version you have and the date the new
+one was released. Under *What's new* is that version's release notes, in a box of
+its own that scrolls: what is new, what is fixed and what can change in your
+results. The installer is saved in the folder shown as *Save in* (your Downloads
+folder unless you chose another); **Change...** picks another folder. The choice
+is remembered, and is also under **Options › Preferences... › Updates** (*Save
+downloaded updates in*). If the folder you chose no longer exists, the window says
+so and the Downloads folder is used.
+
+**Download** (with the download's size) saves the installer for your computer's
+platform in that folder. While it downloads, the button reads *Downloading...*,
+and a thin bar under it shows the progress, with the percentage, how much has
+arrived of how much, and the speed (for example *Download progress: 9% (51 MB /
+544 MB, 4.9 MB/s)*). The installer is kept only if it matches EDC's signed list.
+**Later** hides the window for this session; a download in progress carries on.
+**Release notes on the web** opens the same notes in your browser.
+
+When the installer is saved, the window asks to close HVE Studio and install it.
+**Exit and Install** closes HVE Studio, exactly as **File › Exit** does (if the
+case has unsaved changes you are asked about them first, and **Cancel** there
+keeps HVE Studio open and installs nothing), then starts the installer. **Later**
+leaves the installer where it was saved, and **Show in Folder** opens that folder.
+The new version installs beside the one you have, which stays installed and opens
+your cases as before. On Linux the download is an archive rather than an
+installer: the window offers **Show in Folder**, and you unpack it where you keep
+programs.
+
 A test version (an alpha or beta) is offered only to a copy that is itself a test
 version, never to a release.
 

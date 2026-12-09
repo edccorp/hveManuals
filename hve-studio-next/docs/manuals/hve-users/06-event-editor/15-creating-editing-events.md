@@ -142,9 +142,13 @@ vehicles directly:
   body across the ground (X or Y locks the move to that axis; Enter or a click
   keeps it, Esc or a right click puts it back) or drag it, and **R** to turn
   it about the vertical (X or Y turns it about that axis instead; a typed
-  number sets the angle). **Ctrl+click** a body part (or press **Tab**) to
-  pose just that part: **R** then turns it about its joint. While a part is
-  selected, a plain click on another part of the same body selects that part.
+  number sets the angle). An occupant sits behind the car's surface: the
+  first click there selects the car, a **second click on the same spot**
+  selects the occupant. With the body selected, **click a part** of it (or
+  press **Tab**) to pose just that part: **R** then turns it about its joint,
+  and a click on another part selects that one. A label beside the pointer
+  names what a click would select. **Esc** steps back: the part to the whole
+  body, the body to the car.
   The vehicle drop-down on the toolbar
   lists the event's humans after its vehicles; choosing one selects it the
   same way.
@@ -236,7 +240,11 @@ Humans are positioned in the **Humans in Event** section: an occupant by its
 seat position relative to the vehicle's CG (**Occupies** chooses the
 vehicle), a pedestrian by its scene X and Y. **Pose** opens the human's
 pose, and **Restraints (this event)** ticks the **Shoulder Belt**, **Lap Belt**
-and **Airbag** the human wears in this event (occupant methods). A human
+and **Airbag** the human wears in this event (occupant methods, and SIMON with
+its occupants coupled two-way). Before the event is run, such an occupant is drawn wearing them, as after a run:
+each belt as a dark strap from its anchors across the front of the body, and
+the airbag at its full inflated size where it will deploy. Untick one and it
+is no longer drawn. A human
 linked into a vehicle's **Aboard** list (Vehicle editor, **Inertia / Mass**)
 is seated in that vehicle in every event that does not state its own seating,
 and is drawn there.

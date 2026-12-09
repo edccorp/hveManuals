@@ -183,7 +183,7 @@ Body and the DyMESH overlay table are in **Vehicle**.
 
 | Item | Does |
 |---|---|
-| **Occupant Equipment** | Draws the active vehicle's contact surfaces, airbags, belt anchors and webbing, in the Event editor as well as the Vehicle editor, without opening their dialogs (HVE: Show Contacts, Show Belt Anchors) |
+| **Occupant Equipment** | Draws the active vehicle's contact surfaces, airbags, belt anchors and webbing, in the Event editor as well as the Vehicle editor, without opening their dialogs (HVE: Show Contacts, Show Belt Anchors). The equipment is only drawn: a click on it selects the car (or the occupant) behind it. To pick a contact surface in the view, open **Contact Surfaces** (Vehicle editor, or the Event editor with that dialog open), where a click that misses every surface still selects the car |
 | **Occupant Equipment Through Bodywork** | Draws that equipment through the vehicle instead of hidden inside it: in its own color where nothing is in front of it, fainter and grayer where the body is. Turn it off to hide what is behind the body |
 | **Humans Through Bodywork** | Draws the occupant figure over the vehicle, so a seated occupant can be seen from outside. A human that draws nothing with this on has no body yet: generate one in the Human editor |
 | **Vehicle Extents** | A translucent box at the CG-to-front, CG-to-rear, width and height the engine is given, to compare with the drawn body |

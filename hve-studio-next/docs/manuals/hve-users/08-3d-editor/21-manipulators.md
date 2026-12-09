@@ -30,14 +30,16 @@ The fields of **Event › Position / Velocity** and the **Vehicle Initial Condit
 
 ## The Human Gizmo
 
-Click a human in the 3-D view of the Event editor. The whole body is selected, and its gizmo is drawn at the pelvis:
+Click a human in the 3-D view of the Event editor. The whole body is selected, and its gizmo is drawn at the pelvis. An occupant sits behind the car's own surface, so the first click there selects the **car**; click again on the same spot and the occupant is selected. (With **View › Scene Display › Humans Through Bodywork** on, the occupant is drawn over the car and the first click takes it.) While the pointer is over a human, a label beside it says what a click there selects:
 
 - **Red arrow** — drag to slide the body along the scene's X axis (forward).
 - **Green arrow** — drag to slide it along the scene's Y axis (right).
 - **Square** between the arrows — drag to slide it in both at once.
 - **Yellow ring** — drag around it to turn the body about the vertical.
 
-**Tab** steps through the body's parts (Abdomen, Chest, Neck, Head, the legs and the arms; **Shift+Tab** goes back), and back to the pelvis, which stands for the whole body, as in HVE: with the pelvis the body is positioned, with any other part that part is posed. A part's gizmo is **three rings** on it, red, green and blue, about the part's own axes: drag around one to turn the part about its joint, and every part below it follows (turning the upper arm swings the lower arm with it). **Ctrl+click** picks a part directly from the whole body, and while a part is selected a plain **click** on another part of the same body selects that one (a press on a ring still turns the part; the gizmo comes first). A click on another human, a vehicle or empty space selects that as usual. The line at the top of the view names the selected part.
+Once a body is selected, a **click** on it selects the part under the pointer, and a click on another of its parts selects that one; the label beside the pointer names the part a click would take, and the selected part's name is drawn beside it in the view. A click on the pelvis selects the whole body again, which the pelvis stands for, as in HVE: with the pelvis the body is positioned, with any other part that part is posed. **Esc** steps back up: from a part to the whole body, and from the whole body to nothing (the car clicked before it is the selection again). **Tab** also steps through the body's parts (Abdomen, Chest, Neck, Head, the legs and the arms; **Shift+Tab** goes back), and **Ctrl+click** picks a part of a body that is not selected yet. A part's gizmo is **three rings** on it, red, green and blue, about the part's own axes: drag around one to turn the part about its joint, and every part below it follows (turning the upper arm swings the lower arm with it). A press on a ring turns the part; the gizmo comes first. A click on another human, on the car away from the selected body, or on empty space selects that as usual. The line at the top of the view names the selected part too.
+
+Two quick clicks on the same spot that reach an occupant are two selections, not a double-click: the view does not go Home.
 
 A drag on a handle is the same move or turn as **G** and **R** below, with its axis locked: hold **Ctrl** to snap a turn to 5°, press **Esc** or right-click during the drag to put the body back, and the release keeps it, as one undo step. The gizmo is not offered while results are on screen (**Reset** the run to edit the start).
 
