@@ -1174,7 +1174,7 @@ fill duration.
 > the Vehicle Editor.
 
 !!! note "HVE Studio"
-    What an occupant wears in an event — the **Torso Belt**, the **Lap
+    What an occupant wears in an event — the **Shoulder Belt**, the **Lap
     Belt** and the **Airbag**, three independent switches as in HVE — is
     chosen per event with **Restraints (this event)** in the Event
     Information panel's Humans in Event section. The restraint parameters are on **Event › Restraints... ›

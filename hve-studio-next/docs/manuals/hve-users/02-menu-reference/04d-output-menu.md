@@ -10,7 +10,9 @@ and **HVE Reports...** show the results of a run, so they open only in the
 **Event** (F5) and **Playback** (F6) editors; elsewhere they are grayed, and
 their tooltip says where they are. They show the **active event** after it has
 been run (in Playback, the selected sequence where a panel follows one);
-before that they say there is nothing to show.
+before that they say there is nothing to show. Once more than one event has
+been run, each of them can be set to **another event** instead — see
+[More than one event](#more-than-one-event).
 
 ![The Output menu](../images/hvn-02-output-menu.png)
 *The Output menu.*
@@ -18,10 +20,13 @@ before that they say there is nothing to show.
 | Item | What it does | HVE equivalent |
 |---|---|---|
 | **Key Results...** | The Key Results panel — key results, and in its *Variable Output* section the selected variables at each output time | Options › Show Key Results; Key Results windows; Variable Output Table |
+| **New Key Results Window** | Another Key Results window, *Key Results 2* (up to *Key Results 4*), on an event of its own; grayed when all are open | more than one Key Results window |
 | **Output Graph...** | The Output Graph panel — variables plotted against time | Variable Graphing window |
 | **New Output Graph** | Another Output Graph beside the first, with its own variables, X axis and format (up to six); grayed when all six are open | *(new)* |
 | **Variable Selection...** | Select Output Variables, for Key Results | Variable Selection dialog |
 | **HVE Reports...** | The report pages the engine itself builds, among them its ACCIDENT HISTORY page | the engine's report windows, including the Accident History numeric report |
+| **New Report Window** | Another report window, *HVE Reports 2* (up to *HVE Reports 5*), on an event of its own; grayed when all are open | more than one report window |
+| **Compare Event Reports...** | One report page of several events side by side — see [More than one event](#more-than-one-event) | *(new)* |
 | **Compare Runs...** | Runs the active event with two physics (HVE, HVE-reference, or HVE's own saved run) and shows the differences — see [COMPARE RUNS](#compare-runs) | *(new)* |
 | **Playback Options...** | Playback speed, frame step, loop, CG path | Options › Playback |
 | **Run Simulation...** | Opens the Event Designer on its Run stage and runs the active event | the Event Controller's execute button |
@@ -124,6 +129,40 @@ with **Save This Page** (text) or **Save Page as HTML** — see
 [Accident History](../../11-reports-output/AcciHistDlg.md).
 
 See the dialog reference: [Common Reports](../../11-reports-output/CommRepDlg.md).
+
+---
+
+## MORE THAN ONE EVENT
+
+**Menu Option:** Output › New Key Results Window · Output › New Report Window ·
+Output › Compare Event Reports...
+
+**Description:** Every event that has been run keeps its own results, so a
+results window can show an event other than the one on screen — to compare the
+damage, the speeds or the reports of two events. Choosing an event in one of
+these windows does **not** change the active event or the viewport.
+
+- **Key Results** has an **Event** list beside **HVE Reports...** once more
+  than one event has results. **Active event** follows the active event (and, in
+  Playback, the sequence), as before; choosing an event keeps the panel on it.
+  **Output › New Key Results Window** opens *Key Results 2*, *3* or *4*, each
+  with its own **Event** list, its own table and its own cell selection — two
+  windows side by side show two events. Each event keeps its own choice of
+  variables (**Select Variables...**).
+- **Output Graph** has the same **Event** list. The event chosen is drawn solid;
+  **Other Events...** still adds other events dashed over it (the event drawn
+  solid is not offered there). With several graphs, each can show its own event.
+- **Output › New Report Window** opens *HVE Reports 2* (up to *HVE Reports 5*):
+  an **Event** list, the event's pages listed down the left (drag the edge to
+  widen the list), and the page chosen beside them.
+- **Output › Compare Event Reports...** shows **one page for several events**:
+  tick the **Events** to compare (the active event and the next one are ticked
+  to begin with), choose the **Page**, and each ticked event's page appears in a
+  column of its own — or one above the other with **Stacked**. An event whose
+  report has no such page says so in its column.
+
+The windows read each event's results where they are held; nothing is run
+again. An event that has not been run is not offered.
 
 ---
 

@@ -66,7 +66,7 @@ The main entries:
   not in the menu. **Results HUD** sets up boxes of solved numbers drawn over
   the viewport and into recorded videos (see
   [Results HUD](../new-features/11-results-hud.md)).
-- **Tools** — Quick Case (Text), Vehicle Package, Case Intake, Provenance,
+- **Tools** — Quick Case (Text), Vehicle Package, Provenance,
   EDR Import, Motorcycle Analysis, Cameras, Measure, Audit Log.
 - **Options** — Preferences, Keymap, Output Settings (its Limits tab holds the input limits), Style Editor.
 - **Help** — License (this computer's license), Check for Updates (a newer

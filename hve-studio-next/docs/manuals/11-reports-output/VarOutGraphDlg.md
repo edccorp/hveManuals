@@ -18,6 +18,10 @@ corner (**Top left**, **Top right**, **Bottom left**, **Bottom right**) or
 choose **Hide legend**; the **Legend** check box beside **Close** shows it
 again.
 
+- **Event** — shown once more than one event has been run. **Active event**
+  (the default) draws the active event's run; choosing another event draws that
+  event's instead, solid, without changing the active event or the 3-D view.
+  **Other Events...** then offers every other event to draw dashed over it.
 - **Select Variables...** — opens [Select Output Variables](VarSelDlg.md) for the
   graph's traces. The graph keeps its own selection, separate from the Key
   Results table.
@@ -85,8 +89,9 @@ shows the active event, as in the Event editor.
 **New Graph**, or **Output › New Output Graph**, opens another graph: *Output
 Graph 2*, *Output Graph 3* and so on, up to six. Each has its own variables
 (chosen per event, as for the first), X axis, axis ranges, trace colors,
-legend and overlaid events, so a g-g diagram, speed against time and a tire
-force can all be on screen at once. A new graph starts against time with the
+legend, overlaid events and **Event**, so a g-g diagram, speed against time and a tire
+force can all be on screen at once -- or the same variables for two events, one
+graph each. A new graph starts against time with the
 default variables, in the first graph's style (gridlines, colors, line
 width). All graphs follow the same playback: clicking in any of them moves
 every one. Close a graph with its window's close button; which graphs are

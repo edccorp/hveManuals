@@ -540,12 +540,19 @@ instead of a tape.
   against the body. **Move forward, right, up** and **Turn roll, pitch, yaw**
   move it in the vehicle's own frame on top of the placement, and
   **Reset alignment** clears them. In the 3-D view, with the window open, you
-  can press on the scan and drag it (releasing keeps the move), or **G** (or
+  can press on the scan's points and drag it across the ground (releasing
+  keeps the move; hold **Shift** for a fine move, a tenth of the mouse's
+  travel). A drag that starts off the points, even inside the scan's outline,
+  orbits the view as usual. Or **G** (or
   **M**) moves the scan and **R** turns it instead of the vehicle -- the line at
   the top of the view says so while the window has a scan there: X, Y or Z
   locks an axis, a typed number is exact, Ctrl snaps, Enter or a left click
   keeps the move, Esc or a right click puts it back, and the readout under the
-  view says what is being moved and by how much. **Fit to the body** finds
+  view says what is being moved and by how much. Every alignment change --
+  a drag, G or R, a typed field, **Fit to the body**, **Reset alignment** --
+  is one step of **Undo** (Ctrl+Z, the toolbar, Edit › Undo) and Redo while the
+  window is open; Undo takes the newest change first, the scan's or the
+  case's. **Fit to the body** finds
   the last of the placement for you: the scan's undamaged parts are fitted
   to the vehicle's own 3-D body (the reference below), the damaged face left
   out so the dent cannot pull the fit into it, and the note under it says how

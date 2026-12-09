@@ -24,7 +24,7 @@ Blender. It is on the menu bar in every editor.
 | **Export Scene for Blender** › | — | Writes the solved scene as glTF (`.glb` or `.gltf`) for Blender |
 | **Blender Live Link...** | — | Lets Blender read the case directly while HVE Studio runs |
 | **Record Animation...** | — | Records the 3-D playback of a solved event or sequence to a Motion-JPEG `.avi` video (see [VIDEO CREATOR](#video-creator)) |
-| **Render Image (Ray Traced)...** | — | Traces the 3-D view as it is now into a still picture |
+| **Render Image...** | — | Makes a still picture of the 3-D view as it is now, drawn by the viewport (fast) or ray traced |
 | **Play Video...** | — | Plays a Motion-JPEG `.avi` video (see [VIDEO CREATOR](#video-creator)) |
 | **Exit** | — | Closes HVE Studio |
 

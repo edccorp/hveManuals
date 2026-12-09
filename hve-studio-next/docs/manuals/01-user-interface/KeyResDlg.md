@@ -2,6 +2,10 @@
 
 HVE displays a separate Key Results window, titled *Key Results-\<object name\>*, for each human and vehicle in the event. HVE Studio has **one Key Results panel** for the active event, with a column per vehicle. Open it with **View › Key Results** or **Output › Key Results...** in the Event or Playback editor; it is not available in the Human, Vehicle or Environment editors. Like every panel it can be docked or floated. The same panel is the **Key Results** tab of the Event Designer's **Results** stage, beside the Output Graph and the Results HUD. Values are shown in the units set in Preferences. The **HVE Reports...** button at the top of the panel opens the HVE Reports window (the same one as **Output › HVE Reports...**).
 
+## Event
+
+Once more than one event has been run, an **Event** list sits beside **HVE Reports...**. **Active event** (the default) follows the active event, and in Playback the selected sequence. Choosing an event shows that event's results instead, read where they are held: the active event and the 3-D view do not change, and nothing is run again. **Output › New Key Results Window** opens another window, *Key Results 2* (up to *Key Results 4*), on an event of its own, so two events' results can sit side by side; each window has its own table, scroll position and cell selection. The **vs. original HVE** section is shown only for the active event's own run.
+
 The panel has three collapsible sections. Their order can be changed and is remembered.
 
 ## Summary

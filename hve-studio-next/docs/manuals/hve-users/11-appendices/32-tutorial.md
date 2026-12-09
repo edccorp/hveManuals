@@ -41,7 +41,7 @@ The menu bar holds **File**, **Edit**, the menus of the current editor (**Vehicl
 - **Output** — Key Results, Output Graph, Variable Selection, reports, Playback Options and Run Simulation (HVE's Playback Editor).
 - **Playback** — Playback Sequence, Playback Options and Run All Events, in the Playback editor.
 - **View** — the panels (Viewport, Shader Editor, Dope Sheet, Key Results, Output Graph, Outliner) and what the 3-D view draws.
-- **Tools** — Quick Case, Vehicle Package, Case Intake, Provenance, EDR Import, Motorcycle Analysis, Cameras, Measure and Audit Log; **Options** — Preferences, Output Settings (with the input limits) and Style Editor (HVE's Options menu).
+- **Tools** — Quick Case, Vehicle Package, Provenance, EDR Import, Motorcycle Analysis, Cameras, Measure and Audit Log; **Options** — Preferences, Output Settings (with the input limits) and Style Editor (HVE's Options menu).
 - **Help** — License, About.
 
 The title of the current case file is shown at the right end of the menu bar.

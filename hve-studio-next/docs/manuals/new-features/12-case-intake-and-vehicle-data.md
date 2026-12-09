@@ -10,7 +10,7 @@
 | Tool | Where | What it changes in the case |
 | --- | --- | --- |
 | [Vehicle Package](#vehicle-package) | **Tools › Automatic Tools › Vehicle Package...** | Adds one vehicle; seats its occupants and loads its cargo in an event, or puts them aboard the vehicle |
-| [Case Intake](#case-intake) | **Tools › Automatic Tools › Case Intake...** | Adds one event with new vehicles, their starting positions and speeds |
+| [Case Intake](#case-intake) | **Review in Case Intake** in Quick Case (not on a menu for now) | Adds one event with new vehicles, their starting positions and speeds |
 | [Provenance](#provenance) | **Tools › Automatic Tools › Provenance...** | Nothing in the physics: it lists, and can remove, the records the other tools keep |
 | [Aboard](#aboard-occupants-and-cargo-on-the-vehicle) | **Inertia / Mass** dialog, *Aboard* section | The occupants and cargo a vehicle carries into every event |
 | [Crush Stiffness from Crash Tests](#crush-stiffness-from-crash-tests) | **Tools › Automatic Tools › Crush Stiffness from Crash Tests...**, or **Vehicle › Editors › Crush Stiffness...**, button **From crash tests...** | One side's A and B, and the A and B of the vehicle's EDCRASH events |
@@ -412,7 +412,13 @@ to the other axle; EDC's sheet takes the distance to the axle's own end.
 
 ## Case Intake
 
-**Tools › Automatic Tools › Case Intake...** builds one new event from a structured description
+!!! note "Not on a menu for now"
+    Case Intake is being reworked. It opens only as the review step of a
+    [Quick Case](08-analysis-tools.md#quick-case-text) sentence that creates a case
+    (**Review in Case Intake**); the Tools menu and the Event Designer no longer
+    offer it on its own.
+
+Case Intake builds one new event from a structured description
 of the case, typed in from the case documents with where each value is stated
 (see [Case documents stay on your computer](#case-documents-stay-on-your-computer)).
 

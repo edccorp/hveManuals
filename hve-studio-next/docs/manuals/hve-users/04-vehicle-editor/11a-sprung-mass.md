@@ -764,22 +764,21 @@ Buick Skylark driver.*
     the belts it has; it opens on the seat of the human selected in the
     Humans panel). An occupant wears the belts at their seat. What the
     occupant actually wears is stated per event, as three independent
-    switches -- **Torso Belt**, **Lap Belt** and **Airbag** -- under **Worn
-    in the Active Event**, which edits the active event (the same three are
-    beside the human in Event Information). An airbag can be worn without
-    any belt, and a torso belt without a lap belt.
+    switches -- **Shoulder Belt**, **Lap Belt** and **Airbag** -- beside the
+    human in Event Information (*Restraints (this event)*). An airbag can be
+    worn without any belt, and a shoulder belt without a lap belt.
 
 To display or edit the current vehicle's belt properties, perform the
 following steps:
 
 1. Choose **Vehicle › Editors › Belt Restraint**. The Belt Restraint System dialog will
    be displayed, and the belt anchors are drawn in the viewport.
-2. Choose the **Seat**, and under **Worn in the Active Event** tick what the
-   occupant there wears in the active event.
-3. Check **Torso Belt Installed** and/or **Lap Belt Installed** (HVE's
+2. Choose the **Seat**. (What the occupant there wears in an event is set
+   beside the human in Event Information, *Restraints (this event)*.)
+3. Check **Shoulder Belt Installed** and/or **Lap Belt Installed** (HVE's
    Device Installed, per section). A belt ticked as worn where none is
-   installed is left off by the run, and the dialog says so.
-4. Choose the **Section** (Torso (shoulder) or Lap) to edit. Each section
+   installed is left off by the run, and Event Information says so.
+4. Choose the **Section** (Shoulder or Lap) to edit. Each section
    has its own anchors, slack and webbing, and **Attached To** names the
    occupant segment it is attached to (by default the chest for the torso
    section and the pelvis for the lap section).
@@ -789,9 +788,6 @@ following steps:
 The Belt Restraint Properties are described below.
 
 - **Seat** — Whose seat's belt system is edited (HVE: Seat Location).
-- **Worn in the Active Event: Torso Belt, Lap Belt, Airbag** — What each
-  occupant at this seat wears in the active event (HVE's per-event in-use
-  switches, one per belt section and one for the bag).
 - **Belt Section** — The section (torso or lap) of the current belt
   restraint system.
 - **Torso / Lap Belt Installed** — The vehicle has that belt section.
@@ -876,8 +872,8 @@ To display or edit a seat's airbag, perform the following steps:
    selected in the Humans panel.
 2. Choose the **Seat**, check **Device Installed** and edit the bag's
    properties. A pedestrian has no seat and no airbag.
-3. Tick **Airbag** for the occupant in the event (Vehicle › Editors › Belt
-   Restraint, Worn in the Active Event, or Event Information).
+3. Tick **Airbag** for the occupant in the event (Event Information,
+   *Restraints (this event)*).
 
 The Airbag Restraint Properties are described below, under HVE's names.
 

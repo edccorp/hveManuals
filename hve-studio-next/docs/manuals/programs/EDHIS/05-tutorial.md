@@ -313,7 +313,7 @@ In HVE Studio:
 !!! note "HVE Studio"
     The tutorial case carries HVE's own seated position — **Seat X from CG** −16.94 in, **Seat Y from CG** −13.17 in, **Seat Z from CG** −5.04 in (SAE axes: + is down) — and pose. A human can be dragged across the ground in the 3-D view, but its height and pose are typed.
 
-- Untick **Torso Belt**, **Lap Belt** and **Airbag** under **Restraints (this event)**: the tutorial's driver is unbelted.
+- Untick **Shoulder Belt**, **Lap Belt** and **Airbag** under **Restraints (this event)**: the tutorial's driver is unbelted.
 
 The final step in HVE's event set-up is to set up contacts and assign combined material property data for the human ellipsoid to contact surface interactions, using HVE's *Contacts* dialog (Select All objects and targets, then the `TypicalSeat.matl` combined material).
 

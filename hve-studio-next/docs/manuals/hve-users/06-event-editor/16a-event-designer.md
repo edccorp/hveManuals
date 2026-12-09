@@ -32,8 +32,10 @@ What a stage covers is a tooltip on its title band (the colored bar naming it): 
    Positions stage. **Copy this event**, above it, adds a copy of the event
    (vehicles, positions, driver inputs, options) at the end with no results and
    opens it, also while results are on screen. Beside it,
-   **Start from documents** (Case Intake) and **Start from a sentence** (Quick
-   Case) build the event from the case documents or a typed sentence.
+   **Start from a description** (Quick Case) builds the event from a typed
+   description. It is offered only while the event has no vehicles; for an
+   event already started, **Tools › Automatic Tools › Quick Case (Text)...**
+   still opens it.
 2. **Method Options**: the options window of the event's calculation method
    (EDCRASH, EDSMAC and EDSMAC4, EDGEN, EDHIS, SIMON, EDVSM, GATB or the
    single-track model), the one **Method Options...** in Event Information opens.

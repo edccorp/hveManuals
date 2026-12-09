@@ -2,11 +2,11 @@
 
 !!! tip "New in HVE Studio"
     The analysis tools are HVE Studio's own: on the **Tools** menu **Quick
-    Case (Text)**, **Vehicle Package**, **Case Intake**, **Provenance**, **EDR
+    Case (Text)**, **Vehicle Package**, **Provenance**, **EDR
     Import** and **Motorcycle Analysis**, and on the Event Designer's
     **Results** stage the event's **Monte Carlo** analyses. This chapter
     describes Quick Case, Monte Carlo Analysis and Motorcycle Analysis; the
-    other four are in
+    other three, and Case Intake (the review step of a Quick Case that creates a case), are in
     [Case Intake and Vehicle Data](12-case-intake-and-vehicle-data.md). **Audit
     Log** and the input **Limits** (Output Settings) take the place of similar HVE facilities.
 
@@ -101,8 +101,8 @@ and vehicles are kept. Building is disabled while results are on screen.
 
 ## Vehicle Package, Case Intake, Provenance, EDR Import
 
-**Tools › Automatic Tools › Vehicle Package...**, **Tools › Automatic Tools › Case Intake...**, **Tools › Automatic Tools ›
-Provenance...** and **Tools › Automatic Tools › EDR Import...** put what is known about a crash
+**Tools › Automatic Tools › Vehicle Package...**, **Tools › Automatic Tools ›
+Provenance...** and **Tools › Automatic Tools › EDR Import...** (and Case Intake, through Quick Case) put what is known about a crash
 into the case, and record where each value came from. They are described,
 with the vehicle's **Aboard** list and **Crush Stiffness from Crash Tests**, in
 [Case Intake and Vehicle Data](12-case-intake-and-vehicle-data.md).

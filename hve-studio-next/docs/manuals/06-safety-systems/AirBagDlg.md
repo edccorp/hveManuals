@@ -18,11 +18,10 @@ surface.
 
 !!! warning "When the bag is used"
     An airbag reaches EDHIS or GATB only for an occupant who wears the
-    **Airbag** in the event (the **Worn in the Active Event** switches of the
-    [Belt Restraint System](BeltResSysDlg.md) window, or Event Information),
-    with or without belts. Such an occupant at a seat with no bag installed is
-    refused at run time. For the active event the window says when nobody sits
-    at the seat, when the occupant there does not wear the airbag, and when the
+    **Airbag** in the event (the *Restraints (this event)* switches beside the
+    human in Event Information), with or without belts. Such an occupant at a
+    seat with no bag installed is refused at run time. For the active event the
+    window says when the occupant there does not wear the airbag, and when the
     run will be refused.
 
 ## Seat
@@ -52,7 +51,8 @@ The vehicle contact surface the bag reacts against. **Primary (deploys from)**
 is HVE's *Backside Contact Surface*. Up to three **Confining panel** 2–4 entries
 name further surfaces that confine the bag (GATB); a confining panel equal to
 the primary is ignored. The lists hold the vehicle's contact surfaces; with
-none, the section warns that GATB will refuse the run.
+none, the section says so, and warns that GATB will refuse the run when the
+active event is a GATB event whose occupant at this seat wears the bag.
 
 ## Offset on the Reaction Panel
 

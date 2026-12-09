@@ -40,7 +40,7 @@ One row per human slot (H1, H2, …):
   seating this event's own.
 - the human's position: **Seat X / Y from CG** for an occupant, or the scene or
   vehicle-relative position for a pedestrian, depending on the method.
-- **Restraints (this event)** — **Torso Belt**, **Lap Belt** and **Airbag**,
+- **Restraints (this event)** — **Shoulder Belt**, **Lap Belt** and **Airbag**,
   three independent switches (see [Belt Restraint System](../06-safety-systems/BeltResSysDlg.md)).
 
 **Add Human** adds a human of the case to the event.

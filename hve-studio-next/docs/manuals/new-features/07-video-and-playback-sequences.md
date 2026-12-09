@@ -167,9 +167,12 @@ can be drawn into every frame.
 1. Run the event (or, for a sequence, press **Run All** in the Playback editor).
 2. Choose **File › Record Animation...**. The **Record Animation** window
    opens.
-3. Set the **Output File**, or choose it with **...**. It starts as
-   `output.avi` in the open case's folder (in `Documents\HVE Studio` when no case is open),
-   never in the program's install folder, which an uninstall removes.
+3. Set the **Output File**, or choose it with **...**. It is a NAME without an
+   extension -- the **Format** below decides the extension, and one typed or
+   picked is taken off. It starts as `output` in the open case's folder (in
+   `Documents\HVE Studio` when no case is open), never in the program's install
+   folder, which an uninstall removes. The line under it says exactly what
+   will be written.
 4. Under **Video Settings**, pick a **Size** from the list (HD, Full HD, QHD,
    4K UHD, square, portrait, 4:3, VGA) or set the frame **Width** and **Height**
    (64 to 4096 pixels, rounded to even numbers; default 1280 × 720; saved with the case) and the **FPS** (1 to
@@ -177,9 +180,13 @@ can be drawn into every frame.
 
    - **AVI (Motion JPEG)** -- one file, each frame a JPEG at the **JPEG Quality** (1 to 100; default 95). An AVI
      holds at most 1 GB.
-   - **PNG images (lossless)** -- every frame a lossless PNG (`frame_00001.png`, ...) in a folder named after the
-     output (`output_frames` for `output.avi`). The best quality and no size limit; any video editor opens the folder
-     as an image sequence, and a cancelled recording keeps the frames already written.
+   - **PNG images (lossless)** -- every frame a lossless PNG in a folder named after the output: `output_frames`,
+     holding `output_00000.png`, `output_00001.png`, ... The number is the FRAME OF THE RUN (at the FPS, or the
+     capture rate in slow motion; frame 0 is the run's start), so a recording that starts at 0.1 s at 30 fps begins
+     at `output_00003.png`, and a second recording of another part of the run fills in beside the first. The best
+     quality and no size limit; any video editor opens the folder as an image sequence, and a cancelled recording
+     keeps the frames already written.
+   - **JPEG images** -- the same, each picture a `.jpg` at the **JPEG Quality**: much smaller files.
    - **MP4 (H.264)** -- a small file that plays everywhere. On Windows it is made by Windows' own H.264 encoder
      (hardware-accelerated where the graphics card offers it), and on macOS by the Mac's own (AVFoundation: the hardware
      encoder where the Mac has one, as every Apple Silicon Mac does, in software otherwise), so there is nothing to install.
@@ -188,7 +195,7 @@ can be drawn into every frame.
      **MP4 (H.264, through FFmpeg)**: offered when an `ffmpeg` is found, on the PATH or at the path given in the
      **FFmpeg** box (kept with your preferences). HVE Studio does not include FFmpeg; install it from ffmpeg.org.
 
-   The output's extension follows the format (**.avi**, **.mp4**).
+   The movie's extension follows the format (**.avi**, **.mp4**).
 
    **Show output frame** (ticked by default) outlines the video's frame in the
    3-D view and dims the view outside it. The video is exactly what is inside:
@@ -246,9 +253,11 @@ can be drawn into every frame.
    the length, the size and the file, and the playback returns to the time it
    was at before.
 
-If the output file already exists, **Record** first asks whether to overwrite
-it (**Overwrite** / **Keep**). Closing the window during a recording cancels
-it.
+If the movie, or any picture of the frames this recording would write,
+already exists, **Record** first asks: **Overwrite** writes over them, **Save
+as** *name* records under the next free name (`output_2`, `output_3`, ...), and
+**Cancel** records nothing. Nothing is ever overwritten without asking.
+Closing the window during a recording cancels it.
 
 !!! warning "Frames faster than the run's output are drawn, not computed"
     The engine saves the vehicles' state once per output interval. When the
@@ -292,9 +301,16 @@ window opens the file just written.
     the same format written by other programs. Other compressions
     (H.264 and so on) are not decoded; open those in a media player.
 
-### A ray-traced picture
+### A still picture
 
-**File › Render Image (Ray Traced)...** traces the 3-D view as it is now: its
+**File › Render Image...** makes a picture of the 3-D view as it is now, at the
+playback instant on screen. Its **Renderer** is **Viewport (fast)** -- the 3-D
+view's own drawing at the size you choose, made in one frame, exactly what
+Record Animation's Viewport renderer writes -- or **Ray traced**, below. The
+choice is remembered. Pick a **Size** (or the **Width** and **Height**), press
+**Render**, and **Save PNG**; **Results HUD** works the same with either.
+
+With **Ray traced**, the dialog traces the 3-D view as it is now: its
 camera, the playback instant, the case's sun and sky, the vehicles' lamps as
 the run switched them, and every site light that is on (Environment panel ›
 Lights). You get soft shadows from a sun disc of real size,

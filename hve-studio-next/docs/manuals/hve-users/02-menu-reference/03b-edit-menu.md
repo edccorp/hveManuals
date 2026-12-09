@@ -16,6 +16,7 @@ redone.*
 | **Undo (*n*)** | Ctrl+Z | Takes back the last change to the case |
 | **Redo (*n*)** | Ctrl+Y or Ctrl+Shift+Z | Re-applies a change that was undone |
 | **Undo Camera View** / **Redo Camera View** | Ctrl+Z / Ctrl+Y | In place of Undo and Redo while the last change is a move of the view through a camera, with Lock Camera to View on |
+| **Undo Hide** / **Redo Hide** | Ctrl+Z / Ctrl+Y | In place of Undo and Redo while the last change is a vehicle hidden or shown in the 3-D view |
 | **Undo History...** | — | Opens the Undo History panel |
 
 ---
@@ -41,6 +42,12 @@ reads **Undo Camera View** while one is the last change: it puts the view back.
 Unsaved changes dropped by **Revert**, **Home** or looking through another camera
 come back the same way. A change to the case made after the move is undone first.
 These steps are not listed in the Undo History panel.
+
+Hiding a vehicle in the 3-D view (**H**, **Shift+H**, **Alt+H**, or a **Shown** box or
+eye) does not change the case either, but it is a step the same way: the menu reads
+**Undo Hide** while one is the last change, and it shows (or hides) the vehicles as they
+were. Dragging across several eyes in one stroke is one step. Hiding a site surface is a
+change to the case and is undone like any other.
 
 While results are on screen, Undo and Redo step only over changes that no
 program reads -- the sun and sky, the location and cameras, which

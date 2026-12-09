@@ -208,7 +208,7 @@ slot (H1, H2, ...):
   a vehicle's CG is a vehicle dimension (in, or m in metric); a **Scene**
   position is a site length (ft, or m), the same unit as the vehicle positions
   and the EDGEN path rows. Z is SAE (+ down).
-- **Restraints (this event)** — **Torso Belt**, **Lap Belt** and **Airbag**,
+- **Restraints (this event)** — **Shoulder Belt**, **Lap Belt** and **Airbag**,
   three independent switches, as in HVE: an airbag can be worn without belts
   and a torso belt without a lap belt. Shown for occupants in EDHIS and GATB
   events.

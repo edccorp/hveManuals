@@ -235,7 +235,7 @@ relative to the tow vehicle; its X and Y follow from the hitch.
 Humans are positioned in the **Humans in Event** section: an occupant by its
 seat position relative to the vehicle's CG (**Occupies** chooses the
 vehicle), a pedestrian by its scene X and Y. **Pose** opens the human's
-pose, and **Restraints (this event)** ticks the **Torso Belt**, **Lap Belt**
+pose, and **Restraints (this event)** ticks the **Shoulder Belt**, **Lap Belt**
 and **Airbag** the human wears in this event (occupant methods). A human
 linked into a vehicle's **Aboard** list (Vehicle editor, **Inertia / Mass**)
 is seated in that vehicle in every event that does not state its own seating,

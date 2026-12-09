@@ -62,6 +62,24 @@ stays up.
 The window opens on the page it last showed. The engine's Accident History
 is its **ACCIDENT HISTORY** page — see [Accident History](AcciHistDlg.md).
 
+## Another event's report
+
+HVE Reports shows the active event's pages. Every event that has been run keeps
+its own, and two more windows show them without changing the active event:
+
+- **Output › New Report Window** opens *HVE Reports 2* (up to *HVE Reports 5*).
+  Choose the **Event**; its pages are listed down the left (drag the list's edge
+  to widen it) and the page clicked shows beside them. Open two of them to read
+  two events' reports next to each other.
+- **Output › Compare Event Reports...** shows **one page for several events**.
+  Tick the **Events** (the active event and the next one are ticked when it
+  first opens), choose the **Page**, and each event's page appears in a column
+  of its own; **Stacked** puts them one above the other instead. An event whose
+  report has no such page says so in its column.
+
+Only events that have been run are offered. These windows show the pages; to
+save one, make its event active and use the buttons below.
+
 ## This page
 
 With more than one page on screen, **This page** says which page **Save This

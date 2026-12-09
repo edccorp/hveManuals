@@ -43,7 +43,7 @@ appear only here; in the Vehicle editor the Vehicle menu takes their place.*
     The viewer product (the playback-only build that opens a published bundle)
     has only the File, View, Tools, Options and Help menus: no Edit, Vehicle,
     Environment, Event, Output or Human menu, and no Quick Case, Vehicle
-    Package, Case Intake, Provenance, EDR Import, Monte Carlo or Motorcycle
+    Package, Provenance, EDR Import, Monte Carlo or Motorcycle
     Analysis on the Tools menu. This section describes the full
     workstation build.
 
@@ -59,7 +59,7 @@ appear only here; in the Vehicle editor the Vehicle menu takes their place.*
 | [4D](04d-output-menu.md) | Output — reports, graphs, tables, Compare Runs, playback, Run Simulation, Damage Studio, Export Variables | *(new; HVE's Playback Editor)* |
 | [5](05-view-menu.md) | View — panels, paths, vectors, rendering, Outliner, Scene Ghosts | View Menu |
 | [6](06-options-menu.md) | Options — Preferences, Output Settings (and its Limits tab), Style Editor, and where the rest of HVE's Options menu went | Options Menu |
-| [6B](06b-tools-menu.md) | Tools — Quick Case, Vehicle Package, Case Intake, Provenance, EDR Import, Monte Carlo, Motorcycle Analysis, Preferences, Style Editor, Cameras, Audit Log, Limits (Output Settings) | *(new)* |
+| [6B](06b-tools-menu.md) | Tools — Quick Case, Vehicle Package, Provenance, EDR Import, Monte Carlo, Motorcycle Analysis, Preferences, Style Editor, Cameras, Audit Log, Limits (Output Settings) | *(new)* |
 | [7](07-help-menu.md) | Help — License, Check for Updates, About HVE Studio | Help Menu |
 
 For a first look at the window, panels and viewport, see the

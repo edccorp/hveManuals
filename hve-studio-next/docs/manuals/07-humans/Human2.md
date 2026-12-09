@@ -43,8 +43,8 @@ knee-fixed i-axis (peak axial femur loading). HVE's *Max Knee Force*.
 
 ## Belt Loads
 
-**Left Lap Belt Max**, **Left Torso Belt Max**, **Right Lap Belt Max**, **Right
-Torso Belt Max** — Tolerances for lap and torso belt tension on each side, above
+**Left Lap Belt Max**, **Left Shoulder Belt Max**, **Right Lap Belt Max**, **Right
+Shoulder Belt Max** — Tolerances for lap and torso belt tension on each side, above
 which injury is expected to occur. HVE's *Belt Injury Tolerance* group.
 
 !!! note "HVE Studio"

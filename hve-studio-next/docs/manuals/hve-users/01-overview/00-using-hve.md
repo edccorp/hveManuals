@@ -216,7 +216,8 @@ In the viewport:
 
 Elsewhere, hovering over a control shows its tooltip. A numeric field can be
 dragged left or right to change its value; click it (without dragging) to type a
-value.
+value. Hold **Shift** while dragging for a fine change -- a tenth of the usual
+step, as in Blender -- and **Alt** for a hundredth.
 
 ### Keyboard
 

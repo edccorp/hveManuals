@@ -19,12 +19,11 @@ The Tools menu is on the menu bar in every editor.
 
 **Automatic Tools** holds the tools that fill a case from a source, together
 with the record of where each value came from. The submenu groups them under
-**Case** (Case Intake, Quick Case) and **Vehicle** (the rest), with Provenance
+**Case** (Quick Case) and **Vehicle** (the rest), with Provenance
 last:
 
 | Item | What it does |
 |---|---|
-| **Case Intake...** | Builds an event from the case documents, typed in with where each value is stated |
 | **Quick Case (Text)...** | Builds or edits a case from a typed sentence (map coordinates, +Y north) |
 | **Vehicle Package...** | Builds a case vehicle from its VIN or year, make and model, its stated specifications, and who and what it carried |
 | **Crush Stiffness from Crash Tests...** | CRASH3 A, B and G for the active vehicle from staged barrier tests, typed in, read from an NHTSA test file, or found with **Search NHTSA (online)** or fetched by test number from NHTSA's database; shows the side's stiffness now beside the tests' before you apply it. Also opened by **From crash tests...** in Crush Stiffness |
@@ -69,7 +68,8 @@ is listed with where it came from. See
 
 ## CASE INTAKE
 
-**Menu Option:** Tools › Automatic Tools › Case Intake...
+**Menu Option:** none for now -- Case Intake is being reworked and opens only
+from Quick Case's **Review in Case Intake**.
 
 **Description:** Type in what the case documents state (the engine, the
 road, each vehicle), with where each value is stated; choose each vehicle's
@@ -238,6 +238,20 @@ is marked changed once, when you let go. A plain click on a point still places a
 new one when **Measure** is armed (the drag starts only once the mouse moves), and
 a half-taken measurement ignores the drag, since its clicks are its next point.
 
+**Moving, turning or scaling a whole measurement.** Rest the cursor on a measurement's
+line (not on a point) and the line gets a white edge and a hand cursor; click to select
+the measurement, which also selects its row in the list. The hint line at the top of the
+view then names it. **G** (or **M**) moves it, **R** turns it about the vertical through
+its center and **S** scales it about its center, the way they act on a vehicle: move the
+mouse, or press **X**, **Y** or **Z** to lock an axis (a move or a scale) and type a
+number — a distance in the display length unit, an angle in degrees (positive turns it
+right, clockwise seen from above) or a scale factor. **Ctrl** snaps (half a foot or a tenth
+of a meter, 5 deg, 0.1). **Enter** or a click keeps it as one undo step; **Esc** or a right
+click puts it back. While a measurement is selected these keys move it and not the
+vehicle; **Esc**, or a click anywhere else in the view, lets it go. Every point of a
+measurement moved this way is labeled *moved* in **Taken on**, because it is no longer on
+what it was taken on.
+
 **More labels in the view.** Three tick boxes beside **Show in view** add labels,
 all in the display units and drawn for every measurement, not saved with the case:
 **Segment lengths** puts each segment's own length at its middle, on a path and on
@@ -248,7 +262,9 @@ case's own axes.
 
 **The selected measurement's positions.** Click a row in the list and a panel under it
 shows its points: x, y and z of each, in the display units and the case's own axes
-(x forward, y right, z down). Type a new number and press **Enter** to move the point.
+(x forward, y right, z down). Drag a field left or right to move the point (a whole inch
+or centimeter a step, **Shift** a tenth), or double-click it, type a number and press
+**Enter**; each drag or entry is one undo step.
 For a **Distance** the points are **From** and **To**, and the panel gives, as HVE's
 Distance Tool does, the difference in each axis, the **Total**, the **Azimuth** (the
 direction in the plan view, in degrees from the x axis, positive toward +y) and the
@@ -274,13 +290,14 @@ the point under the cursor will be.
 | **Name** | Edit it in place (M1, M2, ... by default) |
 | **Kind** | Distance, Path, Angle or Area |
 | **Value** | The length, the angle (deg) or the area (sq ft or m^2) |
-| **Details** | A distance's plan distance, rise (the last point's height above the first) and grade; a path's plan length, rise and point count; an angle seen from above; an area's perimeter, its area on the surface and its point count |
+| **Details** | A distance's plan distance, rise (the last point's height above the first), grade, azimuth and elevation; a path's plan length, rise and point count; an angle seen from above; an area's perimeter, its area on the surface and its point count |
 | **Taken on** | What the points were taken on: *site*, *V2 ... body*, *point cloud* or *ground*, with *corner* when one snapped. Hover it for each point, and for the run time when one was on a vehicle |
 
 **Delete** removes one measurement and **Delete All...** every one, after a
-confirmation. **Copy** puts the whole list on the clipboard as tab-separated
+confirmation. **Copy All** puts the whole list on the clipboard as tab-separated
 text, with each measurement's points (x forward, y right, z down), for a
-spreadsheet or a report. Measuring is a display tool: no
+spreadsheet or a report. The list's text wraps, so a long **Details** or **Taken on**
+makes its row taller rather than being cut off. Measuring is a display tool: no
 calculation reads a measurement, so it is available while results are on
 screen, and Edit › Undo takes back an added, renamed or deleted one.
 

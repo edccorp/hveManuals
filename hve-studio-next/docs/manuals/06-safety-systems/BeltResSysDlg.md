@@ -27,24 +27,23 @@ point on the vehicle.
 
 HVE's *Belt Restraints For* / *Seat Position*. The list names the vehicle's
 nine seats, each with the occupants seated there in the active event and the
-belts it has (torso + lap, torso only, lap only, no belts). The window opens on
+belts it has (shoulder + lap, shoulder only, lap only, no belts). The window opens on
 the seat of the human selected in the Humans panel; choosing a seat with one
 occupant selects them in the Humans panel.
 
-## Worn in the Active Event
+## What is worn is set per event
 
-What each occupant at this seat wears **in the active event**, as three
-independent switches, as in HVE: **Torso Belt**, **Lap Belt** and **Airbag**.
-These place the belts and the airbag in use for the run: each belt is used only
-if it is installed below (a belt ticked where none is installed is left off,
-and the window says so); the airbag deploys with or without belts, and needs a
+This window holds what the **vehicle** has installed at each seat. What each
+occupant **wears** in an event -- **Shoulder Belt**, **Lap Belt** and **Airbag**,
+three independent switches as in HVE -- is set beside the human in **Event
+Information** (*Restraints (this event)*). Each belt is used only if it is
+installed here (a belt ticked there where none is installed is left off, and
+Event Information says so); the airbag deploys with or without belts, and needs a
 bag installed at the seat (**Vehicle › Editors › Airbags...**), or the run is
-refused. The same three switches are beside the human in Event Information. If
-nobody sits at the seat in the active event a note says so; seat the occupant in
-Event Information first.
+refused.
 
 !!! note "HVE Studio"
-    These are HVE's per-belt **Device In Use** check boxes and its airbag's
+    Those are HVE's per-belt **Device In Use** check boxes and its airbag's
     in-use switch. Before v3.0.211 HVE Studio offered one combo instead (None,
     Lap Belt, 3-Point Belt, Airbag + Belt), which could not state an airbag
     without belts or a torso belt alone; an older case's choice is read as the
@@ -52,12 +51,12 @@ Event Information first.
 
 ## Configuration
 
-**Torso Belt Installed** / **Lap Belt Installed** — whether each belt section is
+**Shoulder Belt Installed** / **Lap Belt Installed** — whether each belt section is
 fitted at this seat.
 
 ## Belt Section
 
-Choose **Torso (shoulder)** or **Lap**; the anchor, slack and webbing fields
+Choose **Shoulder** or **Lap**; the anchor, slack and webbing fields
 below then apply to that section. HVE's *Belt Segment* list.
 
 ## Attached To

@@ -90,7 +90,7 @@ Under the tabs:
 | **Remove box** | Deletes the box |
 | **Shown in** | **Event and Playback**, **Event** or **Playback**: the view the box is drawn in |
 | **Show in the 3-D view** | Draws the box over the viewport (on for a new box) |
-| **Burn into movies and renders** | Draws the box into every frame recorded with **File › Record Animation...** and over a picture made with **File › Render Image (Ray Traced)...** (its **Results HUD** box, on by default) -- on for a new box. A box is burned in only while **Show in the 3-D view** is also on, and only in its own view. |
+| **Burn into movies and renders** | Draws the box into every frame recorded with **File › Record Animation...** and over a picture made with **File › Render Image...** (its **Results HUD** box, on by default) -- on for a new box. A box is burned in only while **Show in the 3-D view** is also on, and only in its own view. |
 
 ### Rows
 

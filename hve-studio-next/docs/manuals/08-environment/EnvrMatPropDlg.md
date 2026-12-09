@@ -127,7 +127,7 @@ A surface imported from an HVE case or `.h3d` arrives with its own **Texture Dep
 ## Rendering
 
 !!! tip "New in HVE Studio"
-    **In Renders** decides whether **File › Render Image (Ray Traced)** (and a
+    **In Renders** decides whether **File › Render Image** (ray traced) (and a
     ray-traced video) draws this surface. The 3-D view always draws it, and it
     reaches no physics program.
 
