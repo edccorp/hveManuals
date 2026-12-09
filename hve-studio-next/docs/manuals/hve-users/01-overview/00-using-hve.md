@@ -212,7 +212,7 @@ In the viewport:
 | Right click (without moving) | The viewport menu: **Camera Properties...**, **Reset Camera** |
 | Wheel | Zoom |
 | Middle drag; Shift+middle drag; Ctrl+middle drag | Orbit; pan; zoom (Blender's bindings — the middle button never moves an object) |
-| Double-click | Reset the view |
+| Double-click | Go Home (the editor's home camera, or a fit of the scene) |
 
 Elsewhere, hovering over a control shows its tooltip. A numeric field can be
 dragged left or right to change its value; click it (without dragging) to type a

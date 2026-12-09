@@ -32,7 +32,8 @@ HVE's 3-D Editor shows four viewers (Perspective, X-Y, Y-Z and X-Z). The HVE Stu
   accident. **On** (closed padlock): the view moves the camera, as a *Current*
   working copy that **Tools › Cameras** saves as a new camera or over the one it
   came from. The Cameras window's **Saved Cameras** tab has the same switch as a
-  **Lock Camera to View** check box.
+  **Lock Camera to View** check box. **Edit › Undo** (Ctrl+Z) takes back the
+  last move of the camera's view, and **Redo** (Ctrl+Y) moves it again.
 - **Home** (the house) — go to the editor's home camera, or fit the view when it has none; the same as the **Home**
   key and a double-click in the view (see the View menu's viewport toolbar for what home is in each editor).
 - **Set Home** (the house with a plus) — make the view as it is now the home: the event's in the Event editor, the
@@ -60,7 +61,7 @@ The mouse controls follow Blender's conventions:
 | Middle-button drag | Orbit |
 | Shift + middle-button drag | Pan |
 | Ctrl + middle-button drag | Zoom |
-| Left double-click | Reset the camera to the default perspective view |
+| Left double-click | Go to the editor's home camera (**Home**). It acts when the second click is released without dragging, so clicking again quickly to carry on orbiting does not reset the view |
 | Right click (without dragging) | Menu: **Camera Properties…** and **Reset Camera** |
 | **Camera** button (under the view cube) | Looks through the scene camera, or back to the free view; right-click for **Camera Properties** |
 

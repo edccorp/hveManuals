@@ -15,6 +15,7 @@ redone.*
 |---|---|---|
 | **Undo (*n*)** | Ctrl+Z | Takes back the last change to the case |
 | **Redo (*n*)** | Ctrl+Y or Ctrl+Shift+Z | Re-applies a change that was undone |
+| **Undo Camera View** / **Redo Camera View** | Ctrl+Z / Ctrl+Y | In place of Undo and Redo while the last change is a move of the view through a camera, with Lock Camera to View on |
 | **Undo History...** | — | Opens the Undo History panel |
 
 ---
@@ -32,6 +33,14 @@ undoing discards the steps that could have been redone.
 
 While the cursor is in a text field, Ctrl+Z and Ctrl+Y act on that field's text
 instead of on the case.
+
+While you look through a saved camera with **Lock Camera to View** on, moving the
+view changes the camera's unsaved *Current* view, which is not yet part of the
+case. Each drag (or burst of the mouse wheel) is a step of its own, and the menu
+reads **Undo Camera View** while one is the last change: it puts the view back.
+Unsaved changes dropped by **Revert**, **Home** or looking through another camera
+come back the same way. A change to the case made after the move is undone first.
+These steps are not listed in the Undo History panel.
 
 While results are on screen, Undo and Redo step only over changes that no
 program reads -- the sun and sky, the location and cameras, which

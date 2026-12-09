@@ -96,7 +96,9 @@ about the target and the eye it leaves is the new position, and a pan moves the
 target; with its own direction a drag turns the camera where it stands, a pan
 slides it sideways or up and down without turning it, and the mouse wheel
 dollies along the view axis -- each by editing the Offset (or Eye) and the
-Heading and Tilt.
+Heading and Tilt. The pan moves at the rate of the hand button under the view
+cube, not at the rate of the ground under the pointer, so a camera looking along
+the road does not slide away. **Edit › Undo** (Ctrl+Z) takes back the last drag.
 
 A camera carried by a vehicle is a **vehicle camera**: the Vehicle editor's
 Outliner lists it under the vehicle (**Vehicle Cameras**), and right-clicking

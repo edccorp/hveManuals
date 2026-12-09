@@ -14,7 +14,10 @@ A drop-down list of the saved cameras; *(selected)* marks the one driving the Vi
 **Lock Camera to View**: on, orbiting, panning or zooming while looking through a camera moves that camera, and the
 fields below follow the view (as *Current* until it is saved); off, the view leaves the camera and the camera stays
 where it was. It is the same switch as the padlock under the Viewport's navigation buttons. A camera carried by a
-vehicle is moved the same way: with the lock on, its offsets follow the view.
+vehicle is moved the same way: with the lock on, its offsets follow the view. **Edit › Undo** (Ctrl+Z) takes back the
+last move of the view, one drag or one burst of the wheel at a time, and brings back unsaved changes that **Revert**,
+**Home** or looking through another camera dropped; **Redo** (Ctrl+Y) moves it again. A change to the case made after
+the move is undone first.
 
 When the selected camera has been re-framed in the Viewport, the window shows it as *Current -- re-framed from "<name>", not saved*, with **Save as New**, **Overwrite "<name>"** and **Revert** buttons.
 

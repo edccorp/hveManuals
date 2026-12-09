@@ -60,7 +60,7 @@ database files reside in the `supportFiles\db` directory (see
 
     With the pointer over the Outliner: **H** hides the selection, **Alt+H** shows everything.
 
-    Mouse in the 3-D view: left-drag orbits, right-drag pans, the wheel zooms; middle-drag orbits, Shift+middle pans, Ctrl+middle zooms; a left double-click resets the camera. See [Chapter 19](../08-3d-editor/19-using-3d-editor.md#navigating-the-3-d-view) and [Chapter 21](../08-3d-editor/21-manipulators.md).
+    Mouse in the 3-D view: left-drag orbits, right-drag pans, the wheel zooms; middle-drag orbits, Shift+middle pans, Ctrl+middle zooms; a left double-click goes Home. See [Chapter 19](../08-3d-editor/19-using-3d-editor.md#navigating-the-3-d-view) and [Chapter 21](../08-3d-editor/21-manipulators.md).
 
 <!-- NAV -->
 
