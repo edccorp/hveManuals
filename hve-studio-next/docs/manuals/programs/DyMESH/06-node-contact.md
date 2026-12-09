@@ -30,13 +30,65 @@ Stiffness) as an elastic-plastic law:
 | **Saturation Crush** | the crush past which the pressure stops rising | no limit |
 | **Structure Restitution** | how much of the stored energy the structure gives back | the face unloads as HVE does (below) |
 
-The front and back also have a **bumper** in front of the structure, sized from
-the face's **b0**: the bumper takes a barrier impact at b0 within its stroke and
-then bottoms out (stroke limit 12 in). Its **Bumper Restitution** defaults to
-0.4. Below b0 the bumper springs back whole; crushed with a structure that keeps
+The front and back also have a **bumper** in front of the structure, set by
+the face's **b0** and **Bumper Depth** (since December 9, 2026). The bumper is
+every node of the end within the depth (5 in if none is stated) of its
+furthest point, and every bumper's stroke runs back to one plane that deep: a
+node at the front has the whole depth to give, a node set back near the edge of
+the bumper only what is left to the plane. A barrier square to the end bottoms
+them all together as it reaches the plane, so the edge of the bumper does not
+spring back proud of its middle. The bumper is a constant-force absorber, like
+a bumper's foam or crush cans (since December 9, 2026): it rises to its
+pressure over the first tenth of its stroke, holds it to the plane, then goes
+solid. That pressure is solved so that the bumpers take the vehicle's kinetic
+energy at b0 just as the wall reaches the plane. The bumper and the structure
+behind it carry the same pressure, so the weaker of the two gives first. A
+bumper stronger than its structure could not compress, so where the pressure
+would be above the face's yield, the face's yield is raised to it and its
+hardening lowered so the face absorbs the same energy to 28 in of crush (at
+most a raise of 3 times; past that the listing says the speed the bumper does
+hold). The run listing gives each end's depth, the bumper's pressure as a
+multiple of the stated yield, and any raise. Its **Bumper Restitution**
+defaults to 0.4; on the way back the bumper returns its restitution squared of
+the energy it absorbed.
+Below b0 the bumper springs back whole; crushed with a structure that keeps
 permanent crush, it keeps a share of its own compression too -- none at the
-structure's first permanent crush, all of it once the structure has kept one
-bumper stroke (since December 7, 2026).
+structure's first permanent crush, all of it once the structure has kept the
+node's stroke (since December 7, 2026).
+
+The bumper takes load **along the car's length**. A contact on a front or back
+node gets the whole stroke when it pushes within 30 degrees of the end's axis,
+none past 60 degrees, and a share in between, set when the contact starts and
+kept until it ends. A fender landing on the road upside down, or a corner met
+from the side, has no bumper to stroke; a barrier square to the face is within
+30 degrees, so a barrier test runs as before. The run listing says "along its
+axis" after each bumper (since December 8, 2026).
+
+**Node ties carry the structure's crush, not the bumper's.** A tie drags a
+neighbor in by how far a node has crushed past its own bumper stroke, so a
+bumper compressing on its crush cans does not drag the structure around it.
+
+Before December 9, 2026 every bumper node had the same stroke, sized from b0.
+A node set back near the edge of the bumper then kept a long stroke, sprang
+back after a 35 mph barrier test and stood inches proud of the middle, and a
+fascia node level with the bumper but outside it kept crush at half of b0. The
+library's fronts were refit to their NHTSA tests under the back plane.
+
+**Which nodes are the front and the back.** HVE gives each node of the body
+the face whose wedge it lies in, a wedge from the CG to the corners of the
+body's box. A car is long ahead of its CG and shallow below it, so the
+underside of a fascia or an air dam a few inches behind the front, and a
+rounded corner, fall in the undercarriage or a side wedge, and a barrier
+reaches them while the bumper is still taking the impact. DyMESH 2 moves such
+a node to the front (or the back) when it lies within that end's **reach** of
+the frontmost (rearmost) point of the body and does not face the other way.
+The reach is how far the face travels in a barrier impact at its b0: the
+bumper's depth and the structure's elastic travel behind it, at most 12 in.
+A face with b0 = 0 has no reach and keeps HVE's wedge. This is the default
+since December 8, 2026; before then only the fleet fits ran it, and an
+ordinary run used HVE's wedge alone. The Tahoe of NHTSA test 2311 kept 66 mm
+of crush from a 5 mph barrier impact under the wedge alone and keeps none by
+reach; at the test's 35 mph its crush moves by less than 3%.
 
 **A vehicle with only HVE's values.** An HVE vehicle states Constant (A),
 Linear (B) and a Saturation Crush, and nothing else. A face that states neither
@@ -65,8 +117,9 @@ Stating a **Structure Restitution** switches the face to the unloading in the
 table above. The DyMESH 2 listing on the run's Messages report says which
 one each face in contact used.
 
-The front and back still get a bumper sized for b0 = 5 mph with Bumper
-Restitution 0.4, because that is what a new vehicle's b0 is set to. Set b0 to 0
+The front and back still get a bumper for b0 = 5 mph over the default 5 in
+depth with Bumper Restitution 0.4, because that is what a new vehicle's b0 is
+set to. Set b0 to 0
 on a face for no bumper there.
 
 Ten such database vehicles run into NHTSA's 35 mph rigid barrier rebound at
@@ -451,7 +504,8 @@ together. For example:
 flattened to the rim), rim 11300 lbf/in to 25000 lbf then 5300 lbf/in e_s 0.80
 (0.10 behind a flattened tire); V1 front, V2 front yield 51.9 psi,
 plastic 0.899 psi/in, elastic 9017 psi/in, e_s 0.36, quad -0.0157 cubic
-0.000769, saturation 60.0 in, bumper 4.57 in at 46.7 psi e 0.40; V1 right, V1
+0.000769, saturation 60.0 in, bumper 5.00 in deep (default) stroking at 27.4 psi (0.53 x the stated yield) e 0.40
+along its axis; V1 right, V1
 left, V2 right, V2 left yield 3.2 psi over 0.5 in, plastic 2.59 psi/in, HVE
 unloading (relaxation 0.05), saturation 60.0 in; …*
 

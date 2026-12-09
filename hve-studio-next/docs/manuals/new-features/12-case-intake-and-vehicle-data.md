@@ -774,7 +774,7 @@ crush, loading and unloading, and the energy the vehicle took back on rebound. T
 body, the one DyMESH crushes in a run: every node on the face's half of the body, how far it sits behind the face, and
 the area it carries. The fit then finds the values that make a flat wall pushing into those nodes reproduce the test:
 **Elastic Stiffness**, **Constant** (the yield pressure), **Linear**, **Quadratic** and **Cubic**, and **Structure
-Restitution**. The bumper's stroke is not fitted: it comes from the face's **No-crush speed**, as the solver sizes it.
+Restitution**. The bumper is not fitted: it comes from the face's **No-crush speed** and **Bumper depth**, as the solver sets it.
 **Bumper Restitution** is not fitted either; Apply sets it to 0.40. A test at 48-56 km/h puts little of its energy
 into the bumper, so it cannot tell one bumper restitution from another, and 0.40 gives the rebound published low-speed
 tests of modern bumpers show: about 0.4 at 8 km/h, falling to about 0.3 at 16 km/h. The plastic slope is held at no less than 0.3 of the yield pressure per 0.5 m of

@@ -18,7 +18,7 @@ One table with a column per face: **Front**, **Rear**, **Top**, **Bottom**, **Le
 | 2-D: **A** and **B** | EDSMAC4 |
 | 2-D: **Kv** | EDSMAC; EDVSM, for the body against the ground |
 | 3-D: **Constant**, **Linear**, **Quadratic**, **Cubic**, **Saturation Crush** | SIMON (DyMESH) only |
-| 3-D: **Elastic Stiffness**, **Structure Restitution**, **Bumper b0**, **Bumper Restitution** (the bumper rows Front and Rear only) | SIMON, [DyMESH 2](../programs/DyMESH/06-node-contact.md) only: an event whose Physics is HVE-reference does not read them |
+| 3-D: **Elastic Stiffness**, **Structure Restitution**, **Bumper b0**, **Bumper Depth**, **Bumper Restitution** (the bumper rows Front and Rear only) | SIMON, [DyMESH 2](../programs/DyMESH/06-node-contact.md) only: an event whose Physics is HVE-reference does not read them |
 
 
 SIMON does not read A, B or Kv; EDCRASH reads none of this window (it takes A and B from the event's damage profile).
@@ -71,9 +71,17 @@ On a library vehicle's **Front** the Elastic Stiffness, with the pressures and S
 
 Shown in the table as **No-crush speed**. **DyMESH 2 only.** The barrier speed the vehicle can hit a flat rigid wall at and keep no permanent crush, for the **Front** and **Rear** columns (the side, top and bottom columns show "--"). The default is 5 mph. 0 means no bumper.
 
-Every node of that face gets a soft, springy bumper in front of its structure. The bumper compresses first and bottoms out at 0.9 of the node's yield pressure. Below b0 nothing yields and the bumper springs back to its shape. In a harder impact it is crushed with the structure behind it and keeps part of its stroke: as the structure's own permanent crush grows from nothing to one bumper stroke, the share of the bumper's compression it keeps grows from none to all of it (since December 7, 2026; before that the bumper always sprang back whole). You don't enter the bumper's stroke: the solver works it out when the vehicle loads. It finds the stroke at which the face, meeting a flat wall in the order its surface reaches it, takes the vehicle's whole kinetic energy at b0. The run's Messages report gives the stroke for each end, and says so if the face could not hold that energy within 12 in.
+The bumper is every node of that end within the **Bumper Depth** of its furthest point. Each of those nodes gets a bumper in front of its structure, and every bumper's stroke runs back to the same plane, the Bumper Depth behind the furthest point. A node at the very front has the whole depth to compress; a node set back near the edge of the bumper has only what is left to that plane. A flat wall therefore bottoms all of them at the same moment, and none is left standing proud of its neighbors when it springs back.
 
-The stroke depends on the vehicle's mass: the same b0 on a heavier vehicle gives a longer stroke. A face with a low yield pressure also needs a long stroke. An event whose Physics is HVE-reference does not read b0.
+The bumper behaves like a bumper's energy absorber (foam, honeycomb or crush cans): it holds a nearly constant pressure while it compresses (since December 9, 2026). It rises to that pressure over the first tenth of its stroke, holds it to the plane, then goes solid. You don't enter the pressure: the solver works out, when the vehicle loads, the pressure that takes the vehicle's whole kinetic energy at b0 just as the wall reaches the plane. Below b0 nothing yields and the bumper springs back to its shape.
+
+A bumper stronger than the structure behind it could not compress: the structure would give first. So where that pressure would be above the face's yield pressure (the **Constant**), the solver raises the face's yield to the bumper's pressure for the run, and lowers its hardening (**Linear**, **Quadratic**, **Cubic**) so the face absorbs the same energy over the first 28 in of crush as stated. The 35 mph crush therefore stays about where it was. The yield is raised at most 3 times; beyond that, the run's Messages report says the speed the bumper does hold. The report gives each end's depth, the bumper's pressure as a multiple of the stated yield, and any raise.
+
+In a harder impact the bumper is crushed with the structure behind it and keeps part of its compression: as the structure's own permanent crush grows from nothing to the node's stroke, the share of the bumper's compression it keeps grows from none to all of it (since December 7, 2026; before that the bumper always sprang back whole). An event whose Physics is HVE-reference does not read b0.
+
+### Bumper Depth
+
+Shown in the table as **Bumper depth**. **DyMESH 2 only.** How far behind the furthest point of the **Front** or **Rear** the bumper reaches (the side, top and bottom columns show "--"). The nodes within it are the bumper, and it is how far the bumper compresses before it bottoms in a barrier impact at b0. 0 means the solver's default, 5 in. A shorter depth makes the bumper stiffer for the same b0; a longer one softer. An event whose Physics is HVE-reference does not read it.
 
 ### Bumper Restitution
 
@@ -92,7 +100,7 @@ Above the table is a graph of the **selected** column. Click a column header, or
 
 - **2-D (per unit width)** — force per unit width against crush: *A + B C* (blue) and *Kv C* (red).
 - **3-D (per unit area)** — the pressure *Const + Linear C + Quad C² + Cubic C³* against crush, flat beyond **Saturation Crush** (marked on the graph).
-  On a face that states an **Elastic Stiffness**, the graph draws DyMESH 2's elastic-plastic law, the one the face runs when it also states a **Structure Restitution** (with none stated, the graph takes 0.8): its pressure while loading (red) -- elastic to yield, then the polynomial -- and its unloading from a peak at 60 percent of the graph's span back to the permanent set (orange), with **yield** and **permanent set** marked. The polynomial alone is drawn faint for comparison. A note under the graph gives the numbers the scale hides: the crush at yield, the peak, how far the face springs back from it and how much it keeps. The bumper (Front, Rear) is not drawn: its stroke is sized when a run starts, from **Bumper b0**, the mesh and the mass, and the run's Messages report gives it.
+  On a face that states an **Elastic Stiffness**, the graph draws DyMESH 2's elastic-plastic law, the one the face runs when it also states a **Structure Restitution** (with none stated, the graph takes 0.8): its pressure while loading (red) -- elastic to yield, then the polynomial -- and its unloading from a peak at 60 percent of the graph's span back to the permanent set (orange), with **yield** and **permanent set** marked. The polynomial alone is drawn faint for comparison. A note under the graph gives the numbers the scale hides: the crush at yield, the peak, how far the face springs back from it and how much it keeps. The bumper (Front, Rear) is not drawn: its pressure is worked out when a run starts, from **Bumper b0**, **Bumper Depth**, the mesh and the mass, and the run's Messages report gives it.
 
 The **Top** and **Bottom** columns have only the 3-D graph.
 
