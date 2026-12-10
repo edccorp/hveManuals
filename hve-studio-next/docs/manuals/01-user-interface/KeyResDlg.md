@@ -4,7 +4,7 @@ HVE displays a separate Key Results window, titled *Key Results-\<object name\>*
 
 ## Event
 
-Once more than one event has been run, an **Event** list sits beside **HVE Reports...**. **Active event** (the default) follows the active event, and in Playback the selected sequence. Choosing an event shows that event's results instead, read where they are held: the active event and the 3-D view do not change, and nothing is run again. **Output › New Key Results Window** opens another window, *Key Results 2* (up to *Key Results 4*), on an event of its own, so two events' results can sit side by side; each window has its own table, scroll position and cell selection. The **vs. original HVE** section is shown only for the active event's own run.
+Once more than one event has been run, an **Event** list sits beside **HVE Reports...**. **Active event** (the default) follows the active event, and in Playback the selected sequence; the list names it, for example *Active event: 2 Barrier*. Choosing an event shows that event's results instead, read where they are held: the active event and the 3-D view do not change, and nothing is run again. In the Event editor the panel goes back to the Event editor's event whenever you move to another event there. **Output › New Key Results Window** opens another window, *Key Results 2* (up to *Key Results 4*), on an event of its own, so two events' results can sit side by side; each window has its own table, scroll position and cell selection. The **vs. original HVE** section is shown only for the active event's own run.
 
 The panel has three collapsible sections. Their order can be changed and is remembered.
 

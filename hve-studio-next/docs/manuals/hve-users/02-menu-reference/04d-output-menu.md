@@ -99,18 +99,16 @@ Environment Data, Messages, Program Data, References and Results. These are
 HVE's pages, not HVE Studio's reconstruction of them, laid out as tables in the
 units set in Preferences.
 
-- **Each page is its own window**, docked in HVE Reports as a row of tabs.
-  Drag a page's tab to the side of another page to show the two side by side,
-  to its top or bottom edge to stack them, or out of the window to float it.
-  A floated page has a close box (x), which puts it back in the window.
-  **Reset Layout** puts every page back as one row of tabs. HVE Reports is not
+- **The pages are listed down the left**, in print order, and the page clicked
+  shows beside the list -- as in the other report windows (**Output › New Report
+  Window**), which is how two pages are read side by side. HVE Reports is not
   reopened when HVE Studio starts: its pages are a run's, and a new session
   has none until a run.
 - **Print Order...** sets the order in which **Save All Pages** and **Save All
   Pages as HTML** write the pages, and which pages they leave out. The order is
   kept for each engine, in the preferences.
 - **Save This Page** (text) and **Save Page as HTML** write *this page* — the
-  page last clicked, which the window names. **Save All Pages** and **Save All
+  page chosen in the list, which the window names. **Save All Pages** and **Save All
   Pages as HTML** write every page in print order (the HTML with a list of
   contents); a browser prints the HTML or saves it as PDF. **Export Run Report
   (HTML)** writes `run_report.html`, HVE Studio's own printable summary of the
@@ -144,14 +142,21 @@ these windows does **not** change the active event or the viewport.
 
 - **Key Results** has an **Event** list beside **HVE Reports...** once more
   than one event has results. **Active event** follows the active event (and, in
-  Playback, the sequence), as before; choosing an event keeps the panel on it.
+  Playback, the sequence), as before, and names it -- *Active event: 2 Barrier*.
+  Choosing an event keeps the panel on it until you choose again or, in the
+  Event editor, move to another event: then the panel goes back to following the
+  Event editor's event.
   **Output › New Key Results Window** opens *Key Results 2*, *3* or *4*, each
   with its own **Event** list, its own table and its own cell selection — two
   windows side by side show two events. Each event keeps its own choice of
   variables (**Select Variables...**).
-- **Output Graph** has the same **Event** list. The event chosen is drawn solid;
+- **Output Graph** has the same **Event** list, and the same return to the
+  Event editor's event. The event chosen is drawn solid;
   **Other Events...** still adds other events dashed over it (the event drawn
-  solid is not offered there). With several graphs, each can show its own event.
+  solid is not offered there). With several graphs, each can show its own event;
+  graphs 2 and up, and Key Results 2 and up, keep the event chosen in them even
+  when the Event editor moves. A graph's value and time axes (**Format...**,
+  Auto or Manual) are kept for each event it shows.
 - **Output › New Report Window** opens *HVE Reports 2* (up to *HVE Reports 5*):
   an **Event** list, the event's pages listed down the left (drag the edge to
   widen the list), and the page chosen beside them.

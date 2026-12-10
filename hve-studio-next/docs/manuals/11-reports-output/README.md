@@ -16,7 +16,7 @@ the [HVE Manual](../README.md).
     | Key Results... | the **Key Results** panel: summary results and a time table of selected variables ([Key Results](../01-user-interface/KeyResDlg.md)) |
     | Output Graph... | the **Output Graph** panel ([Variable Output: Graph](VarOutGraphDlg.md)) |
     | Variable Selection... | **Select Output Variables** ([Selecting Variables](VarSelDlg.md)) |
-    | HVE Reports... | the report pages built by the engine itself — among them its own [Accident History](AcciHistDlg.md) — as tabs that can be placed side by side, stacked or floated, and saved as text or HTML in an order you set ([Common Reports](CommRepDlg.md)) |
+    | HVE Reports... | the report pages built by the engine itself — among them its own [Accident History](AcciHistDlg.md) — listed down the side, and saved as text or HTML in an order you set ([Common Reports](CommRepDlg.md)) |
     | Playback Options... | playback settings (multi-event playback is the Playback (F6) editor) |
     | Run Simulation... | runs the active event (the Event Designer's Run stage) |
     | Damage Studio Options..., Damage Studio Report... | crush and damage display and report |

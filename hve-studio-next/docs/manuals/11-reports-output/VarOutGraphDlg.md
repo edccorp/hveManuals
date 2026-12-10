@@ -19,8 +19,11 @@ choose **Hide legend**; the **Legend** check box beside **Close** shows it
 again.
 
 - **Event** — shown once more than one event has been run. **Active event**
-  (the default) draws the active event's run; choosing another event draws that
-  event's instead, solid, without changing the active event or the 3-D view.
+  (the default) draws the active event's run, and the list names it; choosing
+  another event draws that event's instead, solid, without changing the active
+  event or the 3-D view. In the Event editor, Output Graph goes back to the
+  Event editor's event whenever you move to another event there (graphs 2 and
+  up keep theirs).
   **Other Events...** then offers every other event to draw dashed over it.
 - **Select Variables...** — opens [Select Output Variables](VarSelDlg.md) for the
   graph's traces. The graph keeps its own selection, separate from the Key
@@ -46,7 +49,10 @@ again.
 - **Format...** — the graph's formatting:
   - **Traces** — each trace's color (with **Reset**), and **Vehicle name in the
     legend**. A trace color is remembered for the session only.
-  - **Value axis** — automatic or a fixed range, with **Fit**.
+  - **Value axis** — automatic or a fixed range, with **Fit**. With a fixed
+    range, a trace that goes past it is cut at the edge of the graph and
+    picks up again where it comes back. Both axes' settings are kept for each
+    event: an event the graph has not shown before starts on Auto.
   - **Time axis** — the whole run or a chosen range, with **Whole run**.
   - **Gridlines and color**, and **Reset formatting**.
 - **Close** closes the panel.

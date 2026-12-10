@@ -20,11 +20,14 @@ US or SI units set in Preferences, as HVE prints them in its own unit setting.
   results, a **Report for event** list under that line picks which; choosing one
   makes it the active event.
 - A sub-heading row inside a table (*Start of Simulation*, *At Final Rest*)
-  runs across the whole table.
-- **Each page is its own window.** When the window first opens, the pages are
-  docked inside it as one row of **tabs**, in print order (below). A tab is
-  named from the page, for example *VEHICLE DATA*; if the engine sends the same
-  page twice, the second is marked *(2)*. Click a tab to show its page.
+  runs across the whole table, and a heading over several columns (*Collision
+  Pulse*, *Crush Depths (Excl. Free Space)*) is written once, across the columns
+  it covers.
+- **The pages are listed down the left**, in print order (below), and the page
+  clicked in the list shows beside it. Drag the list's right edge to widen it.
+  A page is named in the list from the page, for example *VEHICLE DATA*; if the
+  engine sends the same page twice, the second is marked *(2)*. Pages that
+  **Save All Pages** leaves out are still listed.
 - Each page is laid out for reading: the engine's own tables are drawn as
   tables, with headings, the units in the row labels and the numbers
   right-aligned. Text that is not a table — for example the ATB printout of
@@ -34,30 +37,13 @@ US or SI units set in Preferences, as HVE prints them in its own unit setting.
 
 ![HVE Reports after an EDSMAC4 run](images/hvn-hve-reports-pages.png)
 
-*HVE Reports after an EDSMAC4 run: the pages as tabs, Accident History showing.*
+*HVE Reports after an EDSMAC4 run: Accident History showing.*
 
-## Arranging the pages
+## Two pages at once
 
-The pages can be arranged inside the window, or taken out of it, by dragging
-their tabs:
-
-- **Side by side** — drag a page's tab onto the left or right side of another
-  page. Both pages show at once, next to each other.
-- **Stacked** — drag the tab onto the top or bottom edge of another page. The
-  two show one above the other.
-- **Floating** — drag the tab out of the HVE Reports window. The page becomes a
-  window of its own that can be moved anywhere, for example to a second
-  monitor.
-- **Reset Layout** puts every page back as one row of tabs in the window, in
-  print order. Its tooltip repeats how to drag a page.
-
-Report pages dock only with each other, inside HVE Reports; they cannot be
-docked into the main window's panels, and other panels cannot be docked among
-them. The arrangement is kept from one session to the next, and a page keeps
-its place from one run to the next, by its name. Closing HVE Reports closes
-every page, floating ones included, and reopening it brings the arrangement
-back. Collapsing the window hides the pages docked in it; a floating page
-stays up.
+To read two pages next to each other, open a second report window with
+**Output › New Report Window** (below) and choose the other page there. To see
+one page for several events, use **Output › Compare Event Reports...**.
 
 The window opens on the page it last showed. The engine's Accident History
 is its **ACCIDENT HISTORY** page — see [Accident History](AcciHistDlg.md).
@@ -82,10 +68,9 @@ save one, make its event active and use the buttons below.
 
 ## This page
 
-With more than one page on screen, **This page** says which page **Save This
-Page** and **Save Page as HTML** will write: the page last clicked (or
-brought forward). The line reads, for example, *This page: VEHICLE DATA -- the
-page last clicked.* Click inside a page to make it this page.
+**This page** says which page **Save This Page** and **Save Page as HTML** will
+write: the page chosen in the list (or brought forward). The line reads, for
+example, *This page: VEHICLE DATA -- the page chosen in the list.*
 
 ## Print Order
 
