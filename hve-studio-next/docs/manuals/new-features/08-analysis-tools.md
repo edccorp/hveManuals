@@ -155,18 +155,22 @@ remove a row:
 
 | Input | Is applied to |
 | --- | --- |
-| Vehicle 1 impact speed, Vehicle 2 impact speed (m/s) | The speed of the event's first and second vehicles |
+| Vehicle 1 impact speed, Vehicle 2 impact speed | The speed of the event's first and second vehicles |
 | Surface friction (mu) | Every tire's friction, scaled by the sampled value over the case's own |
-| Vehicle 1 mass, Vehicle 2 mass (kg) | The mass of the event's first and second vehicles |
+| Vehicle 1 weight, Vehicle 2 weight | The weight of the event's first and second vehicles |
 
 Each row has a **Distribution** — Normal (mean, std), Uniform (min, max),
-Triangular (min, mode, max) or Lognormal (mu, sigma) — and its parameters.
+Triangular (min, mode, max) or Lognormal (mu, sigma) — and its parameters,
+in the units set in Preferences (the input's name shows the unit; a lognormal's
+mu is of the logarithm of the value in that unit).
 The first setup offers impact speed (Normal, centered on the case's own value)
 and friction (Uniform, ±0.1 around the case's own value).
 
-**Output** — **Primary result (QoI)**: the result to summarize: delta-V of
-vehicle 1 or 2 (km/h), final speed of vehicle 1 or 2 (km/h), rest X or Y of
-vehicle 1 (m), or heading change of vehicle 1 (degrees).
+**Output** — **Primary result**: the result to summarize: delta-V of
+vehicle 1 or 2, final speed of vehicle 1 or 2, rest X or Y of vehicle 1, or
+heading change of vehicle 1 (degrees). Speeds and distances are shown in the
+units set in Preferences; the exported CSV and HTML report keep the solver's own
+names and units (`delta_v_v1_kmh`, `rest_x_v1_m`, ...).
 
 Press **Run as a new analysis**. The batch runs in the background with a
 progress bar; **Cancel** stops it and keeps the runs completed so far (marked
