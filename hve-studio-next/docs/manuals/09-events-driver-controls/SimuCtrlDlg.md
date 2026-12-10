@@ -107,6 +107,12 @@ collision-force pulse: from the force's peak outward while it stays at or above
 5% of the peak, so contact that goes on after the impact (one vehicle pushing
 the other) is not counted as delta-V. A dip shorter than 10 ms does not end it.
 
+The run status wraps to the width of the panel. A run with a long list of
+notes can still fill it; the status then ends in *...* and a note under it,
+*Part of this did not fit*, says where the rest is: under **Messages** on the
+Run stage, and on the **MESSAGES** page of **Output › HVE Reports...**, both in
+full.
+
 <!-- NAV -->
 
 ---

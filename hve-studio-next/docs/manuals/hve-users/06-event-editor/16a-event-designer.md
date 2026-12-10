@@ -111,7 +111,10 @@ What a stage covers is a tooltip on its title band (the colored bar naming it): 
    NOTES*, after the engine's own messages. The list is kept with the event's
    results and saved with the case. Under the Last Result, **Messages** lists
    that page in full -- every message the engine raised and every run note --
-   so a second warning is on this stage too, not only on the report.
+   so a second warning is on this stage too, not only on the report. Where a
+   part of the status did not fit (it ends in *...*), a note under the status
+   says so: *Part of this did not fit*. The part that was cut is under
+   **Messages**, in full, and on the **MESSAGES** report.
 8. **Results**: what the run gave, in four tabs -- **Key Results**, the
    **Output Graph**, the **Results HUD** (the boxes drawn over the event's
    run; see [Results HUD](../../new-features/11-results-hud.md)) and **Monte

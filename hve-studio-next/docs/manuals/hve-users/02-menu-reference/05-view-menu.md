@@ -194,7 +194,7 @@ The DyMESH overlay table:
 
 | Row | Mesh | Nodes |
 |---|---|---|
-| **DyMESH Body** | The body DyMESH collides, drawn as a wireframe over the vehicle. After a run it is deformed by the run's crush at the playback time; an edge with a crushed node is red | The body's nodes (its mesh vertices, where the contact forces act); a node the run crushed is red |
+| **DyMESH Body** | The body DyMESH collides, drawn as a wireframe over the vehicle. After a run it is deformed by the run's crush at the playback time; an edge with a crushed node is red. A motorcycle's fork, bars and front wheel are drawn turned by the run's steer, as they collide | The body's nodes (its mesh vertices, where the contact forces act); a node the run crushed is red |
 | **DyMESH Wheel** | The DyMESH contact body for each wheel: before a run every wheel's, undeformed; after one, each wheel whose DyMESH contact is on, drawn deformed by the run; a displaced vertex is red | Every vertex of that wheel mesh as a small cross, red where the run displaced it, and a label naming the wheel's contact model and the event's tire law |
 
 ---

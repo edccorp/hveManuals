@@ -39,6 +39,15 @@ steering axis. A part of the frame very close to the steering head may turn with
 them. A wheel drawn by the program, on a motorcycle whose mesh has no wheels of
 its own, still turns about a vertical line through its hub.
 
+**In a SIMON collision the turned front end collides turned.** With DyMESH on,
+the fork, bars and front wheel of a motorcycle mesh are a part of their own in
+the contact: at every step they sit turned by the run's steer about the same
+steering axis, and their load goes to the machine. The run status names how
+many of the mesh's collision faces turn with the steer, and the DyMESH summary
+gives the energy the fork and bars took. The **DyMESH Body** overlay draws them
+turned the same way. A generated body has no separate front end and collides
+as one piece.
+
 **Drawn as one wheel per axle.** HVE's engines model every axle with two
 wheels. For a motorcycle HVE Studio sets the two wheels of an axle side by side
 across the tire's own width, so they act as one centerline contact patch, and
