@@ -19,23 +19,22 @@ prints it.
 
 ## Saving the Accident History
 
-At the bottom of the HVE Reports window, with **ACCIDENT HISTORY** as *this
-page* (click its tab or inside the page; the window then reads
-*This page: ACCIDENT HISTORY*):
+In the HVE Reports window, click **ACCIDENT HISTORY** in the page list, then
+open the **Save** menu at the top:
 
-- **Save This Page** writes it as plain text to the file named in the first
-  field (default `hve_report.txt`), laid out in spaces as the engine prints it.
-- **Save Page as HTML** writes it to the file named in the second field
-  (default `hve_report.html`), laid out as tables. Open it in a browser to
-  print it, or print it to PDF.
-- **Save All Pages** and **Save All Pages as HTML** write every page of the
+- **This Page as Text...** writes it as plain text, laid out in spaces as the
+  engine prints it.
+- **This Page as HTML...** writes it laid out as tables. Open it in a browser
+  to print it, or print it to PDF.
+- **All Pages as Text...** and **All Pages as HTML...** write every page of the
   run instead, in the order and with the pages set in **Print Order...**.
-- **Export Run Report (HTML)** writes `run_report.html`, HVE Studio's own printable
-  summary of the run — its inputs, key results and a plan view of the
-  trajectories. It is not an accident history.
 
-A file name without a folder is saved beside the case file, and the window
-shows the full path of the file written.
+**Export Run Report...** writes HVE Studio's own printable summary of the run —
+its inputs, key results and a plan view of the trajectories. It is not an
+accident history.
+
+Each asks where to save, in a file browser that starts beside the case file,
+and the window then shows the full path of the file written.
 
 !!! note "HVE Studio"
     Earlier versions of HVE Studio had a separate accident history

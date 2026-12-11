@@ -283,7 +283,7 @@ We're also going to illustrate how several events are combined into a single, co
 
 ### Report Windows
 
-The alpha-numeric reports of the active event are in one window: choose **Output › HVE Reports...**. It has a tab for each page EDGEN built — Accident History, Messages and Program Data — and shows the pages for the most recent run of the active event.
+The alpha-numeric reports of the active event are in one window: choose **Output › HVE Reports...**. It lists each page EDGEN built — Accident History, Messages and Program Data — and shows the pages for the most recent run of the active event.
 
 The pages are in HVE's units (feet, mph and so on) whatever the Preferences are set to.
 
@@ -291,7 +291,7 @@ The pages are in HVE's units (feet, mph and so on) whatever the Preferences are 
 
 EDGEN produces several messages, depending on the outcome of the run. For a complete list and explanation of these messages, refer to [Chapter 6](06-messages.md).
 
-To view the Messages report produced by the *EDGEN, Taurus* event: make *EDGEN, Taurus* the active event, run it, choose **Output › HVE Reports...** and click the **MESSAGES** tab.
+To view the Messages report produced by the *EDGEN, Taurus* event: make *EDGEN, Taurus* the active event, run it, choose **Output › HVE Reports...** and click **MESSAGES** in the page list.
 
 ![Figure 5-5](images/hvn-edgen-report-messages.png)
 
@@ -396,7 +396,7 @@ which **File › Play Video...** (or any media player) plays back.
 
 ### Printing
 
-HVE Studio does not print. To keep a report page, click its tab in the HVE Reports window and click **Save This Page** (or **Save All Pages**), which writes plain text to the file named beside the buttons.
+HVE Studio does not print. To keep a report page, click it in the HVE Reports window's page list, click **Save** and choose **This Page as Text...** (or **All Pages as Text...**), then where to save it.
 
 <!-- NAV -->
 

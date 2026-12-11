@@ -249,7 +249,7 @@ The alpha-numeric reports are EDSMAC's own report pages. To view them:
 2. Click the tab of the report you want.
 
 !!! note "HVE Studio"
-    HVE Studio lays these pages out as tables; the figures of HVE-2D's report windows are not reproduced. **Save This Page** and **Save All Pages** write them to a text file.
+    HVE Studio lays these pages out as tables; the figures of HVE-2D's report windows are not reproduced. **Save › This Page as Text...** and **All Pages as Text...** write them to a text file.
 
 ### Accident History
 
@@ -339,7 +339,7 @@ The Vehicle Data report (**VEHICLE DATA** tab) displays the vehicle data, tire d
 
 HVE Studio does not print reports directly. To keep a copy:
 
-1. In **Output › HVE Reports**, click **Save All Pages** (or **Save This Page**). The pages are written to the text file named in the box beside the buttons.
+1. In **Output › HVE Reports**, click **Save** and choose **All Pages as Text...** (or **This Page as Text...**), then where to save the file.
 2. For the time histories, click **Export CSV...** in the Key Results panel; it writes the selected variables.
 
 You can then print or include these files in your own report.

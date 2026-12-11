@@ -398,10 +398,9 @@ running.
     HVE Studio does not print. Reports and tables are saved to files and printed
     from another program: **Output › Export Variables...** writes the
     selected variables to a file, HVE Reports (which holds the Accident
-    History) has **Save This Page** and
-    **Save All Pages** for text, **Save Page as HTML** and **Save All Pages as
-    HTML** for a page a browser can print or save as PDF, and **Export Run
-    Report (HTML)** for HVE Studio's own printable run summary, and Key
+    History) has a **Save** menu that writes this page or all pages as text,
+    or as HTML a browser can print or save as PDF, and **Export Run
+    Report...** for HVE Studio's own printable run summary, and Key
     Results exports CSV. See
     [Chapter 4D](04d-output-menu.md). The Damage Studio Report has **Save...**
     (text). The **Print...** button in the Audit Log does nothing in HVE Studio

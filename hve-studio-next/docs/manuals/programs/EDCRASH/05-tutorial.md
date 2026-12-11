@@ -343,7 +343,7 @@ EDCRASH produces the following reports:
 
 The alpha-numeric reports are in one window:
 
-1. Choose **Output › HVE Reports...**. The **HVE Reports** window shows a tab for each report EDCRASH built for the *Visibility Study* event: Accident History, Damage Data, Event Data, Messages, Program Data, References and Vehicle Data.
+1. Choose **Output › HVE Reports...**. The **HVE Reports** window lists each report EDCRASH built for the *Visibility Study* event: Accident History, Damage Data, Event Data, Messages, Program Data, References and Vehicle Data.
 2. Click a tab to display that report.
 
 The reports are in HVE's units (mph, inches, and so on) whatever the Preferences are set to; Key Results follows the Preferences. The reports produced for the *Visibility Study* event are described below.
@@ -414,8 +414,8 @@ The Vehicle Data report provides the physical data used by EDCRASH, including di
 
 HVE Studio does not print. To keep a report:
 
-1. In the HVE Reports window, click the report's tab.
-2. Enter a file name in the field at the bottom (default `hve_report.txt`) and click **Save This Page**, or click **Save All Pages** to write every page to that one file. It is saved beside the case file unless the name includes a folder; the line under the buttons shows where.
+1. In the HVE Reports window, click the report in the page list.
+2. Click **Save** and choose **This Page as Text...**, or **All Pages as Text...** to write every page to one file. A file browser asks where, starting beside the case file; the last line of the window then shows the full path of the file written.
 
 The file is plain text and can be printed from any text editor. The table in the **Variable Output** section of the Key Results panel can be exported with **Export CSV...** or copied to paste into Excel with **Copy table** (or select cells and press **Ctrl+C**).
 

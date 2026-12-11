@@ -21,13 +21,13 @@ EDHIS produces four types of output reports:
     | Variable output | **Output › Key Results** and **Output › Output Graph**, for the vehicle's and the occupant's variables (chosen in **Output › Variable Selection**) — see [Variable Output Table](#variable-output-table) |
     | Trajectory simulation | the 3-D viewport, with the playback bar |
 
-    There is no printing from HVE Studio. **Save This Page** and **Save All Pages** in the HVE Reports window write the report text to a file you can print or attach.
+    There is no printing from HVE Studio. **Save › This Page as Text...** and **All Pages as Text...** (the **Save** menu of the HVE Reports window) write the report text to a file you can print or attach.
 
 To view the EDHIS reports in HVE Studio:
 
 1. Run the EDHIS event (see [Chapter 2, Executing An Event](02-program-input.md#executing-an-event)).
-2. Choose **Output › HVE Reports**. The *HVE Reports* window shows the pages EDHIS built during the run, one tab per report, headed by the engine, the event and the number of pages.
-3. Click a tab to read that report. To keep it, enter a file name and click **Save This Page**, or **Save All Pages** for every page in one file.
+2. Choose **Output › HVE Reports**. The *HVE Reports* window shows the pages EDHIS built during the run, listed down the left.
+3. Click a page in the list to read it. To keep it, click **Save** and choose **This Page as Text...**, or **All Pages as Text...** for every page in one file.
 
 The pages are built by the engine itself from its own report text, so they read as EDHIS's reports read in HVE. If the run was refused or aborted, the window says that no pages were built.
 

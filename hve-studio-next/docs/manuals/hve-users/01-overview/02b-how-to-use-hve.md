@@ -267,11 +267,11 @@ that folder is added to the list (see
 
     - **Key Results**: **Export CSV...** (or **Copy table**, which pastes straight into Excel)
     - **Selected variables**: **Output › Export Variables...**
-    - **HVE Reports** (including the Accident History): **Save This Page**,
-      **Save All Pages** (text), **Save Page as HTML**, **Save All Pages as
-      HTML** (the "all pages" files in the order set with **Print Order...**),
-      and **Export Run Report (HTML)** for HVE Studio's own printable run
-      summary; open an HTML file in a browser to print it or save it as PDF
+    - **HVE Reports** (including the Accident History): its **Save** menu
+      writes this page or all pages as text or HTML (all pages in the order
+      set with **Print Order...**), and **Export Run Report...** writes HVE
+      Studio's own printable run summary; open an HTML file in a browser to
+      print it or save it as PDF
 
     For a picture of the scene, export it to Blender (File › Export Scene for
     Blender) and render it there.

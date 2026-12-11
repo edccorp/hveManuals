@@ -273,10 +273,10 @@ The trajectory plays back in the Event editor's viewport. To visualize the motio
 
 HVE Studio does not print directly. To print a report, save it to a file and print the file:
 
-1. In the HVE Reports window, type a file name in the box at the bottom and click **Save This Page** (or **Save All Pages** for every page).
+1. In the HVE Reports window, click **Save** and choose **This Page as Text...** (or **All Pages as Text...** for every page), then where to save it.
 2. For the Variable Output, use **Export CSV…** in Key Results, or **Output › Export Variables**.
 
-> NOTE: A page saved as TEXT is laid out in spaces for a fixed-width font. Open it in a text editor with a monospaced font before printing it, or use **Save Page as HTML**, which lays the page out as tables. For several reports it may be best to print in landscape rather than portrait mode.
+> NOTE: A page saved as TEXT is laid out in spaces for a fixed-width font. Open it in a text editor with a monospaced font before printing it, or use **Save › This Page as HTML...**, which lays the page out as tables. For several reports it may be best to print in landscape rather than portrait mode.
 
 ---
 

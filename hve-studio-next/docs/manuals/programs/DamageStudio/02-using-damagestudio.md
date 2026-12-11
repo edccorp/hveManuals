@@ -20,7 +20,7 @@
    force on each vehicle while it is in contact. The arrow follows the engine's
    force at each output step, so it shows the force direction turning through
    the impact rather than one average.
-4. Open **Output › HVE Reports** and choose the *DAMAGE DATA* tab: for each
+4. Open **Output › HVE Reports** and choose the *DAMAGE DATA* page: for each
    vehicle and each impulse, the collision kinetics (start, end and duration,
    peak acceleration and force, delta-V, PDOF), the damage profile (CDC,
    damage width and offset, damage height and offset, maximum crush) and the

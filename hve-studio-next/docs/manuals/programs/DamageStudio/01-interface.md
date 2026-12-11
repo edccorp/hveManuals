@@ -244,8 +244,8 @@ The above data are then used to produce the Damage Data output report. The Damag
 
 !!! note "HVE Studio"
     The engine builds this report in HVE Studio exactly as in HVE. It is the
-    *DAMAGE DATA* tab of **Output › HVE Reports** (one tab per page the engine
-    built for the event's last run), with the three sections *Vehicle Collision
+    *DAMAGE DATA* page of **Output › HVE Reports** (its list holds each page
+    the engine built for the event's last run), with the three sections *Vehicle Collision
     Kinetics*, *Vehicle Damage Profiles* and *Vehicle Crush Depth Tables*.
     HVE's Figure 32-2 is not reproduced here.
 

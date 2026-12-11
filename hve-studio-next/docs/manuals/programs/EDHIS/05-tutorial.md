@@ -461,7 +461,7 @@ To visualize the motion, use the playback controls in the toolbar:
 
 HVE Studio does not print. To keep a report:
 
-- In the *HVE Reports* window, enter a file name and click **Save This Page**, or **Save All Pages** to write every page to one text file. Print that file, or attach it to your report.
+- In the *HVE Reports* window, click **Save** and choose **This Page as Text...**, or **All Pages as Text...** to write every page to one text file. Print that file, or attach it to your report.
 - Use **File › Record Animation** to record the trajectory simulation as a movie.
 
 ---

@@ -12,26 +12,25 @@ EDCRASH produces two types of output reports:
 To view the alpha-numeric reports in HVE Studio:
 
 1. Run the event (Chapter 2, Executing an Event).
-2. Choose **Output › HVE Reports...**. The **HVE Reports** window shows the pages EDCRASH built during the run, one tab per report: **ACCIDENT HISTORY**, **DAMAGE DATA**, **EVENT DATA**, **MESSAGES**, **PROGRAM DATA**, **REFERENCES** and **VEHICLE DATA**.
+2. Choose **Output › HVE Reports...**. The **HVE Reports** window shows the pages EDCRASH built during the run, listed down the left: **ACCIDENT HISTORY**, **DAMAGE DATA**, **EVENT DATA**, **MESSAGES**, **PROGRAM DATA**, **REFERENCES** and **VEHICLE DATA**.
 3. Click a tab to show that report.
 
 The pages are EDCRASH's own, built from its resource strings in HVE's layout and in HVE's units. They describe the most recent run of the active event.
 
 !!! note "HVE Studio"
-    - **Printing.** HVE Studio does not print. **Save This Page** writes the
-      page shown to the text file named in the field beside it, which fills
-      in with the case's name and the page's (`EDCRASH Case_accident_history.txt`)
-      as you click from page to page; a name you type is kept. **Save All
-      Pages** writes every page to the file named in its own field (default
-      `<case>_report.txt`), or, with **One file per page** ticked, one file
-      per page named `<case>_<page>.txt`. The HTML buttons work the same way,
-      and **Save All Pages as HTML** includes the **Damage Profiles** and
-      **Momentum Diagram** pages as pictures. **Overwrite existing files**
-      (on by default) replaces a file of the same name; off, a save is written
-      as `name (2).ext`, `name (3).ext` and so on and the earlier file stays.
-      A name without a folder is saved beside the case file (in the folder
-      the program was started from for a case never saved), and the line
-      under the buttons shows the full path.
+    - **Printing.** HVE Studio does not print. **Save › This Page as
+      Text...** writes the page shown; the file browser suggests the case's
+      name and the page's (`EDCRASH Case_accident_history.txt`). **Save › All
+      Pages as Text...** writes every page to one file (suggested
+      `<case>_report.txt`), or, with **One File per Page** checked in the same
+      menu, one file per page named `<case>_<page>.txt`. The HTML items work
+      the same way, and **All Pages as HTML...** includes the **Damage
+      Profiles** and **Momentum Diagram** pages as pictures. **Overwrite
+      Existing Files** (on by default) replaces a file of the same name; off,
+      a save is written as `name (2).ext`, `name (3).ext` and so on and the
+      earlier file stays. The browser starts beside the case file (in the
+      folder the program was started from for a case never saved), and the
+      last line of the window shows the full path of the file written.
     - **Key Results.** The **Key Results** panel (View › Key Results, docked
       under the viewport by default) lists the principal results for both
       vehicles in the units set in Options › Preferences: impact speed,
@@ -39,9 +38,9 @@ The pages are EDCRASH's own, built from its resource strings in HVE's layout and
       energy, separation speed and angular velocity, brake deceleration and
       impact sideslip. **Select Variables...**, **Export CSV...** and
       **Copy table** are in its **Variable Output** section.
-    - **Output › HVE Reports...** (its **ACCIDENT HISTORY** tab) shows the
-      EDCRASH page described below. Save it with
-      **Save This Page** or **Save Page as HTML**.
+    - **Output › HVE Reports...** (its **ACCIDENT HISTORY** page) shows the
+      EDCRASH page described below. Save it with **Save › This Page as
+      Text...** or **This Page as HTML...**.
     - If the run is refused, the HVE Reports window says so, and the reason
       (with the EDCRASH stop code) is in the run status on the Event Designer's
       **Run** stage.

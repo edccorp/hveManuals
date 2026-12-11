@@ -14,7 +14,7 @@ In HVE Studio, after the event has been run (Chapter 2, *Executing An Event*):
 
 | HVE output | Where it is in HVE Studio |
 |---|---|
-| Accident History, Damage Data, Driver Data, Environment Data, Event Data, Human Data, Messages, Program Data, Vehicle Data | **Output › HVE Reports...** — the pages SIMON itself builds, one tab per page, with **Save This Page** and **Save All Pages** (plain text), **Save Page as HTML** and **Save All Pages as HTML**, and **Export Run Report (HTML)** (HVE Studio's own printable run summary). The Accident History is its ACCIDENT HISTORY tab. |
+| Accident History, Damage Data, Driver Data, Environment Data, Event Data, Human Data, Messages, Program Data, Vehicle Data | **Output › HVE Reports...** — the pages SIMON itself builds, listed down the left, with a **Save** menu (this page or all pages, as plain text or HTML) and **Export Run Report...** (HVE Studio's own printable run summary). The Accident History is its ACCIDENT HISTORY page. |
 | Variable Output table | **Output › Key Results...** (a summary, plus the selected variables at every output step, with the row at the current playback time highlighted); variables are chosen with **Select Variables...** in Key Results and Output Graph, or **Output › Variable Selection...** |
 | Variable Output graph | **Output › Output Graph...** |
 | Trajectory Simulation | The 3-D **Viewport** of the Event editor, with the playback bar under it |

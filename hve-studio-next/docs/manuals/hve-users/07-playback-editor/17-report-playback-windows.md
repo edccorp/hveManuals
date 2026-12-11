@@ -43,7 +43,7 @@ In Event mode (the **Event (F5)** tab), the following components take the place 
 HVE displays the results of each event in Report Windows of several kinds. In HVE Studio they are:
 
 - **Numeric output** — the program's own report pages:
-    - **Output › HVE Reports...** shows the report pages the program built for the last run (HVE's Messages, Program Data, Event Data, Vehicle Data, Environment Data and the other pages the program produces). The pages are listed down the left of the window and the page clicked shows beside them; **Output › New Report Window** opens another window to read a second page beside it. **Save This Page** and **Save All Pages** write them to text files, **Save Page as HTML** and **Save All Pages as HTML** to an HTML file a browser can print, in the order and with the pages set in **Print Order...**; **Export Run Report (HTML)** writes HVE Studio's own printable summary of the run (inputs, key results, plan view of the trajectories). If the event has not been run, or the program refused it, the window says so. See [Common Reports](../../11-reports-output/CommRepDlg.md).
+    - **Output › HVE Reports...** shows the report pages the program built for the last run (HVE's Messages, Program Data, Event Data, Vehicle Data, Environment Data and the other pages the program produces). The pages are listed down the left of the window and the page clicked shows beside them; **Output › New Report Window** opens another window to read a second page beside it. Its **Save** menu writes this page or all pages to text files or to an HTML file a browser can print, all pages in the order and with the pages set in **Print Order...**; **Export Run Report...** writes HVE Studio's own printable summary of the run (inputs, key results, plan view of the trajectories). If the event has not been run, or the program refused it, the window says so. See [Common Reports](../../11-reports-output/CommRepDlg.md).
     - The **ACCIDENT HISTORY** page of HVE Reports is the engine's own table of important positions and velocities during the event (see [Accident History](../../11-reports-output/AcciHistDlg.md)).
     - **Output › Key Results...** shows the important results for each vehicle — for example impact and separation speeds, delta-V, PDOF, energy, and the final position, heading change and peak accelerations.
     - **View › Results HUD** draws chosen numbers — time, and each vehicle's speed or any output channel — in boxes over the Viewport itself as the event plays, and into recorded videos (see [Results HUD](../../new-features/11-results-hud.md)).
@@ -159,8 +159,8 @@ To play back the current event, perform the following steps:
 
 !!! warning "Not in HVE Studio"
     HVE Studio does not print. Save the output to a file and print that
-    instead: **Save This Page** / **Save All Pages** (or **Save Page as
-    HTML** / **Save All Pages as HTML**) in HVE Reports, which holds the
+    instead: the **Save** menu of HVE Reports (this page or all pages, as
+    text or HTML), which holds the
     Accident History, **Export CSV...** in Key Results and the Timestep
     Data table, and **Output › Export Variables...**.
 

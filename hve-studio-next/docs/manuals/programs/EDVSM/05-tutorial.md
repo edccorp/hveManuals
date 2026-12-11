@@ -394,7 +394,7 @@ EDVSM produces the following reports:
 
 The six alpha-numeric reports are pages of a single window. To view them:
 
-- Choose **Output › HVE Reports**. The HVE Reports window is displayed with one tab per page: *ACCIDENT HISTORY*, *DRIVER DATA*, *ENVIRON DATA*, *MESSAGES*, *PROGRAM DATA* and *VEHICLE DATA*.
+- Choose **Output › HVE Reports**. The HVE Reports window is displayed with its pages listed down the left: *ACCIDENT HISTORY*, *DRIVER DATA*, *ENVIRON DATA*, *MESSAGES*, *PROGRAM DATA* and *VEHICLE DATA*.
 - Click a tab to display that page.
 
 The following pages illustrate the reports produced for the *Curb-tripped Rollover* event.
@@ -479,10 +479,10 @@ The trajectory plays back in the Event editor's viewport (see Figure 5-16). To v
 
 HVE Studio does not print directly. To print a report, save it to a file and print the file:
 
-- In the HVE Reports window, type a file name in the box at the bottom and click **Save This Page** (or **Save All Pages** for every page).
+- In the HVE Reports window, click **Save** and choose **This Page as Text...** (or **All Pages as Text...** for every page), then where to save it.
 - For the Variable Output, use **Export CSV…** in Key Results, or **Output › Export Variables**.
 
-> **NOTE:** A page saved as TEXT is laid out in spaces for a fixed-width font. Open it in a text editor with a monospaced font before printing it, or use **Save Page as HTML**, which lays the page out as tables.
+> **NOTE:** A page saved as TEXT is laid out in spaces for a fixed-width font. Open it in a text editor with a monospaced font before printing it, or use **Save › This Page as HTML...**, which lays the page out as tables.
 
 <!-- NAV -->
 

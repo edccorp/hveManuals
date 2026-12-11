@@ -19,8 +19,8 @@ In HVE Studio, after running the event:
 | Trajectory simulation | The viewport itself, driven by the playback bar |
 
 !!! note "HVE Studio"
-    HVE Studio does not print. In HVE Reports, **Save This Page** and **Save
-    All Pages** write the pages to a text file; Key Results exports CSV
+    HVE Studio does not print. In HVE Reports, **Save › This Page as Text...**
+    and **All Pages as Text...** write the pages to a text file; Key Results exports CSV
     (**Export CSV...**). The report pages
     are in HVE's units; the other outputs follow Options › Preferences.
 

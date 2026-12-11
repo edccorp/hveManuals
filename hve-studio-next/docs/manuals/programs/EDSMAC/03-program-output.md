@@ -17,7 +17,7 @@ To view the alpha-numeric reports in HVE Studio:
 3. Click a tab to display that page.
 
 !!! note "HVE Studio"
-    These pages are EDSMAC's own: the engine builds them from its own resource strings at the end of the run, as in HVE, and HVE Studio displays them as tables built from the engine's own report records. **Save This Page** and **Save All Pages** at the bottom of the window write them to a text file, and **Save Page as HTML** / **Save All Pages as HTML** to an HTML file a browser can print; the window has no Print button. The figures of HVE-2D's report windows that this chapter used to carry are not reproduced. The Accident History is its ACCIDENT HISTORY tab. HVE Studio also has views of its own built from its results — **Output › Key Results...** and **Output › Output Graph...**.
+    These pages are EDSMAC's own: the engine builds them from its own resource strings at the end of the run, as in HVE, and HVE Studio displays them as tables built from the engine's own report records. The **Save** menu at the top of the window writes them to a text file (**This Page as Text...**, **All Pages as Text...**) or to an HTML file a browser can print (**This Page as HTML...**, **All Pages as HTML...**); the window has no Print button. The figures of HVE-2D's report windows that this chapter used to carry are not reproduced. The Accident History is its ACCIDENT HISTORY page. HVE Studio also has views of its own built from its results — **Output › Key Results...** and **Output › Output Graph...**.
 
 ## Alpha-Numeric Reports
 

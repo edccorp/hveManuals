@@ -174,7 +174,7 @@ SIMON produces the following reports:
 
 ### Report Windows
 
-The engine's report pages are shown in **Output › HVE Reports...** (Figure 5-9), one tab per page, named as the engine names it: ACCIDENT HISTORY, DRIVER DATA, EVENT DATA, ENVIRON DATA, HUMAN DATA, MESSAGES, PROGRAM DATA, REFERENCES and VEHICLE DATA for this event (a long name is shortened on its tab). Each page is the text SIMON itself builds, in the units set in Preferences. **Save This Page** and **Save All Pages** write them to a text file.
+The engine's report pages are shown in **Output › HVE Reports...** (Figure 5-9), listed down the left, named as the engine names it: ACCIDENT HISTORY, DRIVER DATA, EVENT DATA, ENVIRON DATA, HUMAN DATA, MESSAGES, PROGRAM DATA, REFERENCES and VEHICLE DATA for this event. Each page is the text SIMON itself builds, in the units set in Preferences. **Save › This Page as Text...** and **All Pages as Text...** write them to a text file.
 
 ![Figure 5-9](images/hvn-tut-hve-reports.png)
 *Figure 5-9: HVE Reports for SIMON, ISO Lane-Change, w/ABS, with the Key Results panel docked under the viewport.*
@@ -239,7 +239,7 @@ Use the view cube in the viewport's top-right corner (click a face for that view
 
 ### Printing
 
-HVE Studio does not print. Save a report page from **HVE Reports**, the Accident History included, as text (**Save This Page** / **Save All Pages**) or HTML (**Save Page as HTML** / **Save All Pages as HTML**; **Export Run Report (HTML)** adds HVE Studio's own printable run summary), or export the variables (**Export CSV...**, **Output › Export Variables...**), and print the file from another program or a browser. To capture the viewport, use **File › Record Animation...**.
+HVE Studio does not print. Save a report page from **HVE Reports**, the Accident History included, as text or HTML with its **Save** menu (**This Page as Text...**, **All Pages as HTML...** and so on; **Export Run Report...** adds HVE Studio's own printable run summary), or export the variables (**Export CSV...**, **Output › Export Variables...**), and print the file from another program or a browser. To capture the viewport, use **File › Record Animation...**.
 
 <!-- NAV -->
 

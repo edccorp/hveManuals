@@ -17,7 +17,7 @@ To view the alpha-numeric reports in HVE Studio:
 3. Click a tab to display that page.
 
 !!! note "HVE Studio"
-    These pages are EDSMAC4's own: the engine builds them from its own resource strings at the end of the run, as in HVE, and HVE Studio displays them. **Save This Page** and **Save All Pages** at the bottom of the window write them to a text file, and **Save Page as HTML** / **Save All Pages as HTML** to an HTML file a browser can print; the window has no Print button. The Accident History is its ACCIDENT HISTORY tab. HVE Studio also has views of its own built from its results — **Output › Key Results...** and **Output › Output Graph...** — which present the same run in HVE Studio's units and layout.
+    These pages are EDSMAC4's own: the engine builds them from its own resource strings at the end of the run, as in HVE, and HVE Studio displays them. The **Save** menu at the top of the window writes them to a text file (**This Page as Text...**, **All Pages as Text...**) or to an HTML file a browser can print (**This Page as HTML...**, **All Pages as HTML...**); the window has no Print button. The Accident History is its ACCIDENT HISTORY page. HVE Studio also has views of its own built from its results — **Output › Key Results...** and **Output › Output Graph...** — which present the same run in HVE Studio's units and layout.
 
 !!! note "HVE Studio"
     The figures of HVE's report windows that this chapter used to carry are not reproduced; HVE Studio shows the same pages in the HVE Reports window, laid out as tables from the engine's own report records.

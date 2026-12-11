@@ -104,26 +104,33 @@ units set in Preferences.
   Window**), which is how two pages are read side by side. HVE Reports is not
   reopened when HVE Studio starts: its pages are a run's, and a new session
   has none until a run.
-- **Print Order...** sets the order in which **Save All Pages** and **Save All
-  Pages as HTML** write the pages, and which pages they leave out. The order is
-  kept for each engine, in the preferences.
-- **Save This Page** (text) and **Save Page as HTML** write *this page* — the
-  page chosen in the list, which the window names. **Save All Pages** and **Save All
-  Pages as HTML** write every page in print order (the HTML with a list of
-  contents); a browser prints the HTML or saves it as PDF. **Export Run Report
-  (HTML)** writes `run_report.html`, HVE Studio's own printable summary of the
-  run (inputs, key results, plan view of the trajectories), in the units set in
-  Options › Preferences, with an EDR delta-V section for each EDR record kept for
-  a vehicle of the event.
-- A file name without a folder is saved beside the case file, and the window
-  shows the full path of every file written.
+- **Event** (when more than one event has results) shows another event's
+  pages without changing the active event; *Active event* follows the run on
+  screen.
+- **Save** opens a menu: **This Page as Text...** and **This Page as HTML...**
+  write *this page*, the page chosen in the list; **All Pages as Text...** and
+  **All Pages as HTML...** write every page in print order (the HTML with a
+  list of contents); a browser prints the HTML or saves it as PDF. **One File
+  per Page** writes each page to a file of its own, and **Overwrite Existing
+  Files** lets a save replace a file of the same name. Each item asks where to
+  save, starting beside the case file, and the window then gives the full path
+  of the file written.
+- **Print Order...** sets the order in which the **All Pages** items write the
+  pages, and which pages they leave out. The order is kept for each engine, in
+  the preferences.
+- **Export Run Report...** writes HVE Studio's own printable summary of the run
+  (inputs, key results, plan view of the trajectories) as HTML, in the units set
+  in Options › Preferences, with an EDR delta-V section for each EDR record kept
+  for a vehicle of the event.
+- **Right-click a table** and choose **Copy Table** to paste it into a
+  spreadsheet, a number to a cell.
 
 Before a run, or when a run built no pages, the dialog says so; the motorcycle
 (SINGLETRACK) model is not one of HVE's engines and builds none.
 
 The **ACCIDENT HISTORY** page is the accident history of the active event as
 the engine itself builds it. There is one accident history in HVE Studio; save it
-with **Save This Page** (text) or **Save Page as HTML** — see
+with **Save › This Page as Text...** or **This Page as HTML...** — see
 [Accident History](../../11-reports-output/AcciHistDlg.md).
 
 See the dialog reference: [Common Reports](../../11-reports-output/CommRepDlg.md).

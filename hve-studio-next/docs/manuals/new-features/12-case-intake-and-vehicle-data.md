@@ -1137,7 +1137,7 @@ run ends before the record does, the comparison stops there and says so.
     comparison needs them. To apply a different start time or brake level
     after a run, reset the run, apply, and run again.
 
-**Export Run Report (HTML)** in the HVE Reports window adds an **EDR Delta-V**
+**Export Run Report...** in the HVE Reports window adds an **EDR Delta-V**
 section for each record kept for a vehicle of the event. It holds the record's
 source, how its time zero and signs were set, the peaks and RMS difference, the
 plot and the values, in your display units.

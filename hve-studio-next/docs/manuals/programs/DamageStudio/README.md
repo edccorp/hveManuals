@@ -56,7 +56,7 @@ To review collision damage in HVE Studio:
    vehicle bodies deform as the collision proceeds.
 3. Turn on **View › Scene Display › Vectors › Collision force** to see the collision
    force on each vehicle while it is in contact.
-4. Open **Output › HVE Reports** and select the *DAMAGE DATA* tab for each
+4. Open **Output › HVE Reports** and select the *DAMAGE DATA* page for each
    vehicle's impulses, CDCs, damage profiles and crush depth tables.
 5. If wanted, give the vehicle a material in the Shader Editor that maps the
    *HVE Simulation* node's **Crush** output to color, to see the crush depth
