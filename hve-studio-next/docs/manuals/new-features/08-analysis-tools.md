@@ -150,21 +150,50 @@ from the analysis selected in the list.
 | **Method** | **Random** sampling, or **Latin Hypercube** (default), which covers each input's range more evenly for the same N |
 | **Parallel workers** | How many solves run at the same time (1–64; default 1) |
 
-**Uncertain inputs** — one row per input, with **+ Add input** and **X** to
-remove a row:
+**Uncertain inputs** — any number the active event reads can be an input: a
+speed, a position, a weight, a tire's friction, a spring rate, a crush
+coefficient, a driver-control table row. The table has one row per input:
 
-| Input | Is applied to |
+| Column | Meaning |
 | --- | --- |
-| Vehicle 1 impact speed, Vehicle 2 impact speed | The speed of the event's first and second vehicles |
-| Surface friction (mu) | Every tire's friction, scaled by the sampled value over the case's own |
-| Vehicle 1 weight, Vehicle 2 weight | The weight of the event's first and second vehicles |
+| **Input** | What is varied, named by its vehicle (by its slot in the event), axle and side, and its unit |
+| **Distribution** | Normal (mean, std), Uniform (min, max), Triangular (min, mode, max) or Lognormal (mu, sigma) |
+| **p1**, **p2**, **p3** | Its parameters, in the units set in Preferences (a lognormal's mu is of the logarithm of the value in that unit) |
+| **Check** | Solve the event at this input's low and high ends and show how far the result moves (below) |
+| **X** | Remove the input |
 
-Each row has a **Distribution** — Normal (mean, std), Uniform (min, max),
-Triangular (min, mode, max) or Lognormal (mu, sigma) — and its parameters,
-in the units set in Preferences (the input's name shows the unit; a lognormal's
-mu is of the logarithm of the value in that unit).
-The first setup offers impact speed (Normal, centered on the case's own value)
-and friction (Uniform, ±0.1 around the case's own value).
+There are three ways to add one:
+
+- **Right-click a number** in any dialog — a vehicle's tire, the event's
+  positions and velocities, the environment's friction — and choose **Vary in Monte Carlo**. Where the same field is on every wheel or axle of that vehicle,
+  **Vary all N scaled together** adds one input that multiplies every copy (so
+  their differences are kept), and **Vary all N as one value** writes one
+  sampled value into every copy. A number the event does not read (a display
+  setting, another engine's field, a vehicle not in the event) is told so
+  instead.
+- **Add Input...** lists every number the event reads, by group (each
+  vehicle's mass and inertia, tires, brakes, suspension and steering, crush
+  stiffness, positions and velocities, ...; the event's settings; the
+  environment), with a **Search** box. Each field has **Add**, and a field with
+  several copies has **Scaled together** and **As one value**. **Surface
+  friction (every tire, scaled)** adds the friction input below.
+- The first setup offers impact speed (Normal, centered on the case's own
+  value) and **Surface friction (mu)** (Uniform, ±0.1 around the case's own
+  value), which scales every tire's friction and friction-table rows by the
+  sampled value over the case's own.
+
+A new input starts as a Normal centered on the case's value, with a standard
+deviation of 5% of it (or a fixed step for a number that can be zero: 0.1 m of
+position, 1°, 1 mph, 0.05 s). A number HVE Studio does not know the unit of is
+shown as the case stores it, and its row says *as stored*.
+
+**Check** solves the event twice, with the input at its low and high ends (a
+Normal's ±2 standard deviations, a range's ends), and shows how far the first
+result moved at each end; hover it for every result. **no effect** means
+nothing the event reports changed at either end: the engine does not read that
+number in this case (for example, a tire's single friction value when its tire
+has a friction table, which the engine reads instead). **!** means a run ended
+differently from the event as it stands.
 
 **Output** — **Primary result**: the result to summarize: delta-V of
 vehicle 1 or 2, final speed of vehicle 1 or 2, rest X or Y of vehicle 1, or
@@ -181,6 +210,35 @@ nothing already in the list is changed or replaced.
     Every run solves the event with the real engine, in its own solver process.
     Thousands of runs of a slow event take a long time; start with a few hundred
     and watch the **Convergence** section to see whether more are needed.
+
+### Sensitivity screen
+
+**Sensitivity screen** answers "which inputs does this result depend on?"
+before an analysis is set up. **Screen this event** solves the event with each
+group of inputs at a low and a high value and ranks the groups by how far the
+result moved:
+
+| Control | Meaning |
+| --- | --- |
+| **Step, % of the value** | The low and high are the value less and plus this (default 10%) |
+| **x fixed steps** | For a number that can be zero, a fixed step instead (0.1 m, 1°, 1 mph, 0.05 s); this multiplies them |
+| **Solver settings too** | Also move the integration steps, durations and tolerances (off by default) |
+| **Ranked by** | The result to rank by: the largest rest-position shift, each vehicle's rest shift, heading change, delta-V and PDOF (impact speeds for EDCRASH) |
+
+The screen starts with groups (a vehicle's tires, its brakes, its positions and
+velocities, ...), so a large case takes a few dozen solves rather than
+thousands. Each row shows the change at the low and high ends and a bar for
+each; **Break down** screens a group's fields one at a time, and a field's
+copies one wheel at a time. Numbers that can be zero and mean "off", and
+display settings, are left out.
+
+The **noise** beside **Ranked by** is how far the result moved when every input
+was nudged by a millionth: a change no larger than that is the event's own
+numerics, and its row is grayed and marked *(noise)*. **ends differently** marks
+a row where a run stopped at another point than the event as it stands.
+**Add the top inputs to the next analysis** adds the top N inputs above the
+noise to **Uncertain inputs**, each with the screen's step as two standard
+deviations.
 
 ### Reading the results
 

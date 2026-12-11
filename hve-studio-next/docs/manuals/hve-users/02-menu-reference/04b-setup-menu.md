@@ -398,7 +398,10 @@ sampled inputs.
 **Results** stage: the event's list of analyses, saved with the case, each with
 its own Show switch and colors in the 3-D view, and the setup of the next one.
 **Run as a new analysis** adds to the list and never replaces an analysis already
-there; **X** deletes one, and **Edit › Undo** brings it back. See
+there; **X** deletes one, and **Edit › Undo** brings it back. Any number the
+event reads can be an input: right-click it in any dialog and choose **Vary in Monte Carlo**, or pick it from **Add Input...**; **Check** solves the event at an
+input's low and high ends, and the **Sensitivity screen** ranks every group of
+inputs by how far the result moves. See
 [Analysis Tools](../../new-features/08-analysis-tools.md#monte-carlo-analysis).
 
 !!! tip "New in HVE Studio"
