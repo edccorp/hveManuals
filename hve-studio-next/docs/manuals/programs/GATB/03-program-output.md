@@ -86,7 +86,7 @@ The Program Data Report includes the following information:
 The report also lists the GATB program version, unit system, gravity vector, integration parameters (NDINT, NSTEPS, DT, H0, HMAX, HMIN), the NPRT print-control array, the working file names (gatb.ain input file, gatb.aou standard output, .sal structured output for VIEW, and tape 8 output), and a table of elapsed CPU time by subroutine.
 
 !!! note "HVE Studio"
-    In HVE Studio ATB's input is assembled in memory, so no `gatb.ain` is read; the report's file names are those ATB would use. ATB's work files are written to a temporary folder and removed after the run.
+    In HVE Studio ATB's input is assembled in memory, so no `gatb.ain` is read; the report's file names are those ATB would use. Since December 11, 2026 ATB's listings are kept in memory too and the files nothing reads are not written, so a run creates no folder (before, the files were written to a temporary folder and removed after the run, and a long temporary-folder path could exceed ATB's 63-character limit for it).
 
 ### Results
 

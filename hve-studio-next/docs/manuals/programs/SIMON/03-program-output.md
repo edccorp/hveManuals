@@ -41,6 +41,8 @@ SIMON produces the following alpha-numeric reports:
 - **Program Data** — A table containing program control information for the current run
 - **Vehicle Data** — A series of tables containing the vehicle data used by SIMON
 
+When the event's occupants are coupled two-way (*Couple the occupants two-way*, or a rider thrown as a body), GATB solves them and its own pages follow SIMON's, each named for GATB: **GATB PROGRAM DATA**, **GATB MESSAGES**, **GATB ACCIDENT HISTORY**, **GATB INJURY DATA** and the others of the GATB manual's *Program Output*. They are on GATB's clock, which starts 0.5 s before the event's when the occupants settle first. The coupling's own messages are on SIMON's **MESSAGES** page. Before December 11, 2026 a coupled event had SIMON's pages only.
+
 An example of each of these numeric output reports from SIMON is shown on the following pages. The figures are HVE's report windows; HVE Studio shows the same pages, built by the same engine code, in **Output › HVE Reports...** (Figure 3-1), laid out as tables from the engine's own report records.
 
 ### Accident History
