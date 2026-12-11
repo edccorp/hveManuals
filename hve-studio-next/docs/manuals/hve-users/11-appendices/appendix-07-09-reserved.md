@@ -45,7 +45,7 @@ database files reside in the `supportFiles\db` directory (see
     | Ctrl+Z; Ctrl+Y or Ctrl+Shift+Z | Undo; redo (inside a text field, the field's own; over an input of a run whose results are on screen, it asks to clear those results first) |
     | C / Shift+C | Look through the next / previous saved camera |
     | I | Insert a key on the camera being looked through |
-    | Delete or X | Delete the selected path-follower waypoint in the 3-D view |
+    | Delete | Delete the selected path-follower waypoint in the 3-D view |
 
     With the pointer over the 3-D view:
 

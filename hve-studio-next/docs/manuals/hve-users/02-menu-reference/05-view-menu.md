@@ -385,6 +385,14 @@ all. In the Environment editor, click a row to select the light; in the 3-D view
 **Lamps** (the lamps' light) and **Lamp gizmos**, which draws each site light's
 mark there too.
 
+The Outliner also has a **Point clouds** group when the case has a survey point
+cloud (in the Environment editor always, with *none* when it has not). The
+heading shows the cloud's points and its eye shows or hides the whole cloud. Each
+file of the cloud is a row under it, with the points read from that file;
+right-click a row for **Delete This File** (**Delete Point Cloud** when the
+cloud has one file). In the Environment editor, click the heading or a row to
+select the cloud; in the 3-D view **G** moves it and **R** turns it.
+
 In the Vehicle editor it also lists the selected vehicle's **Vehicle Lights** and
 **Vehicle Cameras** (cameras mounted on it); right-click Vehicle Cameras for
 **Add Driver's-Eye Camera**.

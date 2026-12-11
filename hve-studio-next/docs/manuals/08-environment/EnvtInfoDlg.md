@@ -122,16 +122,17 @@ Choosing a result shows it on the map; **Use this place** (or a double-click on
 the result) sets the case's Latitude and Longitude to it and looks up its time
 zone. Beside it, **Set UTC offset from location** looks up the time zone of the
 coordinate the case holds now (typed, pasted or picked) and sets the UTC offset
-and daylight saving for the case's date; the line under the buttons says what it
-found. If the lookup fails (a server error such as HTTP 502 is usually brief), the
-line says so: set the UTC offset by hand or click **Set UTC offset from location**
-again. Until the offset is right, a sun placed from the location and time can be
+and daylight saving for the case's date; a short line beside the button says what it
+found (hover it for more). If the lookup fails (a server error such as HTTP 502 is usually
+brief, and is asked again by itself), the line says so and its tooltip says what to do: set
+the UTC offset by hand or click **Set UTC offset from location** again. Until the offset is right, a sun placed from the location and time can be
 below the horizon and the 3-D views drawn dark; **View › Shader Editor › Reset sun
 to default** puts the sun back. **Clear results** empties the list. On the map, drag (or middle-drag) to pan, use the
 wheel to zoom, and double-click anywhere to put the case's location there.
 
-On the Import stage's download tabs, under the map, choose the tile source and the area every download takes (below);
-the tab's download button comes after them.
+Every button is above the map, so none needs a scroll: **Use the map's center as the location**, then, on the
+Import stage's download tabs, the tile source, the area every download takes (below) and the tab's download controls.
+On **Aerial image**, **Your own picture** and **Pictures on the ground** are under the map.
 The downloads are three tabs: **Aerial image**, **Terrain (3DEP)**
 (*Geographic terrain*, under *Terrain*) and **LiDAR** (the lidar point cloud, below it). On **Aerial image**, with an aerial source
 chosen, press **Download aerial image**: the yellow rectangle on
@@ -144,7 +145,7 @@ flat surface covers the picture, with the photograph in its own material, and
 the site's surfaces are left as they are; over a site it is display only, at the
 site's mean height) or **Both**. The same choice is in **Place a picture on the
 ground**. Opacity is set in the surface's material, in the Shader Editor. **Your own picture**, under the
-button, places a picture of your own the same way. It is placed
+map, places a picture of your own the same way. It is placed
 assuming the case origin is at this location and +X points along its North
 angle. The button needs the case's location to be set first. With **Also download the 3DEP terrain** on (the
 default; the Terrain tab's **Also download the aerial image** is the same setting), the button downloads the
@@ -485,10 +486,15 @@ the case is saved, otherwise in the program's cache) and makes it the case's
 survey point cloud, replacing any there. The window stays usable while it
 downloads, and a bar shows how far along it is: megabytes received of the tile's
 size, the speed and the time left. A tile already on disk at the catalog's size
-is not fetched twice. The
-case's survey point cloud holds one file, so on a site that spans several tiles
-the tile you choose is the one drawn; the others can be fetched and chosen in
-turn. A point cloud is a picture and changes no result: turn it into a drivable
+is not fetched twice. **Add** beside a tile downloads it the same way and adds it
+to the point cloud already there, so a site that spans several tiles can have
+them all: each tile stands beside the others where its coordinates put it, and
+each is a row under **Point clouds** in the Outliner. **Add** is available once
+the case has a point cloud. The first tile is placed where its own coordinate system says, so it lines up
+with the aerial image and the terrain, and its heights are made relative to the
+terrain downloaded for the site (download the terrain first for the two to meet).
+An older tile that states no coordinate system is placed approximately from the
+catalog's outline of it, and the summary says to align it by hand. A point cloud is a picture and changes no result: turn it into a drivable
 surface with **Drivable Surface from Scan** in the Environment dialog's **Survey Point Cloud (scan)** section.
 
 **Download and add to the site** — Downloads the terrain and adds it to the

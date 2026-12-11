@@ -48,8 +48,9 @@ does the same.
 
 ## Event (Event Name)
 
-**Name** — the event's name. HVE Studio does not generate a name from the
-selected objects; a new event is named *Event n*.
+**Name** — the event's name, up to 95 characters (HVE's own limit is 30; a
+name imported from an HVE case fits either way). HVE Studio does not generate a
+name from the selected objects; a new event is named *Event n*.
 
 **Start time (s)** — the time shown at the event's start, for example −5 so
 that the impact reads near 0. The results, the graphs, exported output, the

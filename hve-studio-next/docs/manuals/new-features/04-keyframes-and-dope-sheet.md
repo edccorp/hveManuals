@@ -145,7 +145,7 @@ are drawn as faint diamonds (they cannot be picked).
 | Select | Click; Shift+click adds or removes; drag on empty space to box-select |
 | Select every key of a material at one time | Click its summary diamond |
 | Move | Drag (Ctrl snaps to the ruler) |
-| Delete | **Delete** or **X**, or the **Delete** button |
+| Delete | **Delete**, or the **Delete** button |
 | Change interpolation, easing, extrapolation, cycles | Right-click a key; or use the toolbar |
 | Type a key's time, value, interpolation and easing | Double-click it |
 | Move the playback time to a key | Right-click it and choose **Go to key**, or press **Go to key** in its double-click editor |

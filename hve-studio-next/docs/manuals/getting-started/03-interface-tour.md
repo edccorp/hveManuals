@@ -237,7 +237,7 @@ pointer over the viewport:
 | **Enter** or left-click | Accept |
 | **Esc** or right-click | Cancel and put the object back |
 | Hold **Ctrl** | Snap: positions to 0.5 m (1 ft in imperial units), heading to 15° |
-| **Delete** or **X** (no move in progress) | Delete the selected path waypoint |
+| **Delete** | Delete the selected path waypoint |
 | **Esc** (no move in progress) | Clear the selection |
 | **Tab** (Vehicle editor) | Toggle Edit Mode — click a part of the vehicle to give it a material |
 | **Tab** (Environment editor) | Toggle Edit Mode — click a face of the site to give it a material or move it; **Esc** also leaves |

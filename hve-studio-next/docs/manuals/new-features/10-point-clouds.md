@@ -54,7 +54,23 @@ carries no checksum: a damaged file loads the points before the damage and the
 count read says it stopped short, but points decoded just before the damage can
 be wrong. The format is recognized from the file's content, not its extension.
 
-**Clear** removes the cloud.
+**Clear** removes the cloud, every file of it.
+
+### Several files in one cloud
+
+A site often spans more than one file: two USGS lidar tiles, or the scans of
+two set-ups. **Add file...**, beside **Import...**, reads another file into the
+cloud the case already has. Each file is placed beside the others by its own
+coordinates, so two tiles stand exactly as far apart as their coordinates say,
+and all of them are drawn under the cloud's one placement, scale and style. Each
+added file gets a row under the *Point cloud* row with the points read from it,
+and **Remove** on that row takes it out. **Import...** replaces the whole cloud.
+A LAS or LAZ file in a different coordinate system from the first file is not
+added, and the summary names it; so is a file that cannot be read, while the
+rest still load. **Maximum points** is shared by all the files together.
+
+In the **LiDAR** tab, each tile has **Use**, which makes that tile the cloud,
+and **Add**, which downloads it and adds it to the cloud already there.
 
 ## Placing it
 
@@ -66,12 +82,36 @@ coordinates lie within 20 km of the case's origin is put back at its own
 coordinates; one farther away is centered, and the summary says so. A cloud you
 have already placed is never moved by a re-import.
 
+**A LAS or LAZ file that states its coordinate system is placed on the ground.**
+When the case has a location (Latitude and Longitude on the Environment's
+Location section) and the file names a system this version converts (UTM on
+WGS 84, NAD83, NAD83(2011) or ETRS89), a fresh import puts the cloud where that
+system says, with the same conversion the aerial image and the USGS terrain use,
+so the three line up. Its heights are made relative to the site's downloaded
+terrain, so the cloud and the terrain meet at the case origin; with no terrain,
+the cloud's own ground at the origin becomes z = 0. The placement is exact at the
+case origin (or at the tile's center when the origin is off it) and within a few
+centimeters across a 1 km tile; the summary names the system and the height used.
+A file in a state plane system, in latitude and longitude, or with **Source is
+Y-up** or **Source is Z-down** set is not placed this way, and the summary says
+why. The placement fills the fields below, so you can still adjust it.
+
 | Field | Meaning |
 | --- | --- |
 | **Scale (source -> m)** | Multiplier from the file's units to meters (a `.xyz` file carries no unit — for example 0.3048 for feet). Applies immediately. |
 | **Source is Y-up**, **Source is Z-down** | The file's axis convention. Applies on the next Import. |
 | **Offset X / Y / Z (m)** | Moves the cloud |
 | **Yaw**, **Pitch**, **Roll (deg)** | Turns it. Pitch and roll are there because a scan is often a degree or two off level, which no amount of yaw fixes |
+
+**Moving it in the 3-D view.** In the Environment editor, select the cloud: click
+the **Point clouds** heading or one of its files in the Outliner, or click
+the cloud's points in the view where no surface or other object is under the
+cursor. Then press **G** to move it or **R** to turn it about its own center,
+as with a site light. **X**, **Y** or **Z** locks an axis, a typed number sets
+the distance or angle, a left click or **Enter** keeps the move, and a right
+click or **Esc** puts it back. A kept move is one step of **Undo**. It edits the
+same Offset and Yaw fields as the table above. **S** does not scale a cloud:
+its size is its **Scale**.
 
 ## How many points
 
@@ -117,8 +157,15 @@ a **Hue/Saturation/Value** node between the **Color Attribute** and the
 Principled BSDF's **Base Color** to shift the hue or wash the colors out; a
 **Brightness/Contrast**, **Gamma** or **Invert Color** node works the same way.
 The **Point Info** node gives each point's **Intensity**, its **Elevation**
-across the cloud (0 lowest, 1 highest) and its **Height** in meters, to drive a
-**Color Ramp** of your own.
+across the cloud (0 lowest, 1 highest), its **Height** in meters, its
+**Classification** code and **Class Color**, its **Return Number** and **Number
+of Returns**, and the file's own color (**File Color**), to drive a **Color
+Ramp** or a **Mix** of your own: for example, the file's colors on the ground
+class and the class colors on everything else.
+
+**A material comes with the cloud.** Importing a cloud, from a file or from the
+LiDAR tab, gives it the pass-through point material when it has none, so the
+Shader Editor opens on it ready for a node.
 
 The node tree starts from the color **Color** gives the point, so the two work
 together: choose *Intensity*, then ramp it; or keep the file's colors and lift
@@ -147,7 +194,7 @@ nothing in the case.
 
 ## In the case
 
-The cloud is saved as a file reference, with its placement and display
+The cloud is saved as a file reference (one per file), with its placement and display
 settings, and re-read when the case opens — found the same way as the site
 geometry (the case's own folder, then by name in the mesh library). A published
 bundle names the cloud but does not copy the scan file into the bundle.

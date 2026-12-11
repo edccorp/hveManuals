@@ -228,7 +228,7 @@ step, as in Blender -- and **Alt** for a hundredth.
 | Ctrl+Z; Ctrl+Y or Ctrl+Shift+Z | Undo; redo |
 | G, R, then X / Y / Z, a number, Enter; Ctrl to snap | Move or rotate the selected vehicle (Event editor) |
 | Esc | Clear the selection; cancel a move; cancel a run in progress |
-| Delete or X | Delete the selected path waypoint |
+| Delete | Delete the selected path waypoint |
 | 1, 3, 7 (with Ctrl: the opposite view), 9, 5, 4/6/8/2, . | Front, right, top views; opposite side; perspective/orthographic; orbit in 15° steps; frame the selection |
 | C, Shift+C | Next / previous saved camera |
 | H, Shift+H, Alt+H | Hide the selected vehicle; hide the other vehicles; show all vehicles (Event and Playback editors, view only, not saved) |

@@ -308,7 +308,7 @@ The defaults:
 | Cameras | Next camera (look through it) | Anywhere | **C** |
 | Cameras | Previous camera | Anywhere | **Shift+C** |
 | Cameras | Insert a key on the active camera | Anywhere | **I** |
-| Event | Delete the selected path point or target; in the Environment editor, the selected surfaces (asks first) | Anywhere | **Delete** or **X** |
+| Event | Delete the selected path point or target; in the Environment editor, the selected surfaces (asks first) | Anywhere | **Delete** |
 | 3-D view | Front view | 3-D view | **1** or **Numpad 1** |
 | 3-D view | Rear view | 3-D view | **Ctrl+1** or **Ctrl+Numpad 1** |
 | 3-D view | Right view | 3-D view | **3** or **Numpad 3** |

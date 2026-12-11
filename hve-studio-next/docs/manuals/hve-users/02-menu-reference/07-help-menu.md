@@ -171,8 +171,10 @@ arrived of how much, and the speed (for example *Download progress: 9% (51 MB /
 
 When the installer is saved, the window asks to close HVE Studio and install it.
 **Exit and Install** closes HVE Studio, exactly as **File › Exit** does (if the
-case has unsaved changes you are asked about them first, and **Cancel** there
-keeps HVE Studio open and installs nothing), then starts the installer. **Later**
+case has unsaved changes you are asked about them first: **Save** saves and then
+closes, **Discard** closes without saving, and **Cancel**, or canceling the Save
+As browser of a case not yet saved, keeps HVE Studio open and installs nothing),
+then starts the installer. **Later**
 leaves the installer where it was saved, and **Show in Folder** opens that folder.
 The new version installs beside the one you have, which stays installed and opens
 your cases as before. On Linux the download is an archive rather than an

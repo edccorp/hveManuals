@@ -64,8 +64,8 @@ curve editor, like Blender's Graph Editor: each row is a **key** on the curve.
 - **Drag on empty space** to select the keys inside a box (**Shift** adds to
   the selection).
 - **Double-click** or **Ctrl+click** empty space to add a key there.
-- **Delete** or **X** removes the selected keys (the last row stays); X
-  removes only when no move is under way.
+- **Delete** removes the selected keys (the last row stays). **X** does not
+  delete: during a move it locks the move to time.
 - **Mouse wheel** zooms the time axis about the pointer, **Ctrl+wheel** zooms
   the value axis, a **middle-button drag** pans, and **Home** or **Fit** (above
   the graph, beside Snap) shows every key again. With Num Lock on, the keypad's

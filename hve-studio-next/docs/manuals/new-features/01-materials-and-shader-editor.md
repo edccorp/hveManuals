@@ -175,7 +175,7 @@ listed assignments (the materials themselves stay).
 | Add a node | Right-click the canvas, or **Shift+A**: the Add menu, by category |
 | Link two sockets | Drag from one socket to the other |
 | Detach a link | **Ctrl**+click a link end |
-| Delete the selection | **Delete** or **X** |
+| Delete the selection | **Delete** |
 | Zoom | Mouse wheel (about the cursor, 25%–250%), or **−**, **+**, **1:1** above the canvas |
 | Fit the whole graph | **Frame All**, or **Home** |
 | Pan | Middle-drag |
@@ -211,7 +211,7 @@ reason.
 | --- | --- |
 | Output | Material Output, World Output |
 | Shader | Principled BSDF, Emission, Background (world), Transparent BSDF, Mix Shader, Add Shader |
-| Input | **Object Color** (the object's own look — no Blender equivalent), **Color Attribute** (the color the mesh carries per vertex; a point's own color), **Point Info** (a survey point's color, intensity, elevation and height — below), Texture Coordinate, Geometry, Light Path (world), Value, RGB, Fresnel, Layer Weight |
+| Input | **Object Color** (the object's own look — no Blender equivalent), **Color Attribute** (the color the mesh carries per vertex; a point's own color), **Point Info** (a survey point's color, intensity, elevation, height, classification, returns and file color — below), Texture Coordinate, Geometry, Light Path (world), Value, RGB, Fresnel, Layer Weight |
 | Texture | Image Texture, Environment Texture (world; Equirectangular, `.hdr` supported, or Backdrop -- a flat picture repeated around the horizon), Sky Texture (world), Noise, Voronoi, Checker, Gradient, Wave, Brick |
 | Color | Mix Color (ten blend modes), Color Ramp (2–4 stops, linear or constant), Invert Color, Hue/Saturation/Value, Brightness/Contrast, Gamma |
 | Vector | Mapping, Bump, Normal Map, Vector Math, Separate/Combine XYZ |
@@ -474,8 +474,15 @@ What the nodes start from:
   **Intensity** (the file's return intensity, 0 to 1 of the scan's strongest; 0
   when the file has none), **Elevation** (0 at the lowest drawn point, 1 at the
   highest — feed it into a Color Ramp for a height map in colors of your
-  choosing) and **Height** (that point's height in meters, up). On anything
-  that is not a point, the last three read 0.
+  choosing), **Height** (that point's height in meters, up),
+  **Classification** (the file's class code: 2 ground, 3 to 5 vegetation, 6
+  building, 7 noise, 9 water and so on), **Class Color** (the class drawn in
+  the same colors as the point cloud's *Classification* color setting),
+  **Return Number** and **Number of Returns** (a LAS file's: a last return is
+  usually ground or a roof, the first of several a tree top) and **File Color**
+  (the file's own color, whatever the point cloud's **Color** setting is; gray
+  where the file has none). On anything that is not a point, every output but
+  Color reads 0, and a field the file does not carry reads 0 too.
 - **Texture Coordinate › Object** is the point's position in the case's frame
   (x forward, y right, z up, meters).
 
