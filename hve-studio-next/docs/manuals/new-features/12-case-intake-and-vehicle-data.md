@@ -285,7 +285,7 @@ at 0 when it is not known.
 | **Age (yr)** | The occupant's age |
 | **Weight**, **Height** | As stated |
 | **Seat pos?** | Tick when the seat position is known |
-| **x / y / z** | The seat position from the vehicle CG: x forward, y right, **z down** |
+| **x / y / z** | The seat position from the vehicle's sprung-mass CG: x forward, y right, **z down** (y left and z up when Preferences show conventional coordinates) |
 
 Each occupant is given a GEBOD body. A stated weight, height or age goes to
 GEBOD as given. A weight or height left at 0 is GEBOD's 50th percentile for the
@@ -295,7 +295,7 @@ body for that age. The occupant is named *Driver* in the driver's seat, and
 after the seat otherwise.
 
 **Cargo.** One row per item: **Item** (a name), **Weight**, and **x / y / z**, its
-position from the vehicle CG, x forward, y right, **z up** (the payload's
+position from the vehicle's sprung-mass CG, x forward, y right, **z up** (the payload's
 frame, as in the [Payload dialog](../02-vehicles/PayLoadDlg.md)).
 **Add cargo item** adds a row and **Remove** deletes one. Each item counts as a point mass.
 

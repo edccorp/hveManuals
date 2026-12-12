@@ -99,7 +99,7 @@ exists is shown as *Not used*, and the Downloads folder is used instead.
     - **Store Vehicle Geometries in case file**: not a preference in HVE Studio. **File › Embed vehicle meshes in the case** (off by default) stores each vehicle's own mesh inside the case at the next save; EDC's licensed meshes are never stored. A saved case also carries the site's geometry and photograph inside it (**File › Embed the environment in the case**, on by default), and **File › Publish Bundle...** writes the case, the meshes it names and its results into one folder.
 
 !!! tip "New in HVE Studio"
-    Related settings live elsewhere: **Options › Style Editor...** sets the look of the interface; **View › Show Guidance Text** shows or hides the long explanatory notes in the dialogs (off by default; a message about a problem with the open case is always shown); **View › Panels Outside the Main Window** lets panels float as separate windows.
+    Related settings live elsewhere: **Options › Style Editor...** sets the look of the interface; **View › Show Guidance Text** shows or hides the long explanatory notes in the dialogs (off by default, when each note is a tooltip or a **(?)** beside its control; a message about a problem with the open case is always shown). Most of these notes are in the event's dialogs -- Event Information's later stages, Wheels, Driver Controls and the Environment dialogs -- so an editor's opening page changes by a line or two; the designers' **Guidance** panel is a check of the data and is not affected; **View › Panels Outside the Main Window** lets panels float as separate windows.
 
 <!-- NAV -->
 

@@ -330,7 +330,8 @@ none). The bar wraps when the viewport is narrow. **Phong** (smooth shading, the
 per face, showing the real tessellation), **Wireframe** (every edge, the far side
 included) and **Hidden Line** (the edges behind a surface hidden, as HVE's Hidden
 Line; an edge is hidden only by a surface drawn before it, so the ground's edges
-can show through a vehicle). **Light Sources On** turns the sun's
+can show through a vehicle; seen from below the ground, the default ground plane
+is not drawn, so an undercarriage is not hidden by it). **Light Sources On** turns the sun's
 contribution off and on; with it off, the ambient light is raised so the scene
 stays readable. Wireframe and Hidden Line are not available in the browser build.
 

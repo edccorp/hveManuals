@@ -223,10 +223,11 @@ can be drawn into every frame.
    path tracer (see below) at the **Samples** given (default 64), which takes
    seconds a frame instead of milliseconds; **Denoise** (on by default) lets far
    fewer samples give a clean frame. **Trace on the GPU** (on by default) traces
-   each frame on the graphics card where it can, many times faster; the window
-   pauses for each frame while the card traces it. On the processor (the box
-   cleared, or a graphics card that cannot trace) the app stays usable while
-   frames are traced, and **Cancel** answers at once. Tick **Motion blur** to make each
+   each frame on the graphics card where it can, many times faster. On the card
+   or on the processor (the box cleared, or a graphics card that cannot trace)
+   the app stays usable while frames are traced -- the card traces a frame a
+   band of rows at a time between the window's own updates -- and **Cancel**
+   answers at once. Tick **Motion blur** to make each
    frame the average of several instants (**Steps**, default 8) across the
    **Shutter** (default 0.50 of a frame): 0.5 of a frame is a film camera's
    look, where a spinning wheel blurs and an impact smears.

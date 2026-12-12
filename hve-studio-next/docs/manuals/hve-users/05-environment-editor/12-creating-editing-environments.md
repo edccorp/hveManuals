@@ -324,8 +324,7 @@ Environment panel's Sky section or the Event panel's Lighting section). The
     HVE's **Fog Type** (None, Fog, Haze, Smoke) and **Maximum Visibility**
     are not available. A value imported from an HVE case is kept with the
     case, but there is no control for it, so HVE Studio cannot be used for
-    HVE's visibility studies. The viewport's **Distance Haze** (View › Scene
-    Display › Sky & Reflections) fades far geometry toward the sky's horizon color by
+    HVE's visibility studies. The viewport fades far geometry toward the sky's horizon color by
     the **Haze** of the World material's Sky Texture node; it is a picture,
     not a visibility distance, and draws nothing while Haze is 0 (the
     default sky), with no World material, or with Scene Lighting off. HVE's
@@ -393,6 +392,12 @@ The **Import Scene Geometry** window asks, for the file just chosen:
   importer assumes; both are rotations about the file's x axis, as HVE's
   Flip About X-Axis is (for an `.h3d` file the second reads **Flip About
   X-Axis (file's vertical sense is reversed)**).
+
+The Scale Factor and the two axis check boxes are **remembered**: the next
+import of a drawing (any file but an `.h3d`) opens with the units and axes of
+the last one imported, so an office that draws in feet sets **ft** once. An
+`.h3d` always opens at an Extra Scale of 1, and **Scale / frame...** on
+geometry already in the case shows that geometry's own values.
 
 It starts from the last import's choices.
 

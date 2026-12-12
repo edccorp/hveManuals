@@ -7,7 +7,7 @@ HVE's Render dialog sets various options that affect the visual appearance of al
 - **Phong** — Smooth shading from the mesh's own vertex normals. The default.
 - **Flat** — One normal per face, taken from the surface actually being drawn, so it shows the real tessellation. Useful for judging how coarse an imported mesh is. Unlike HVE's Flat, lighting is still applied.
 - **Wireframe** — Every edge, with nothing filled: you can see through to the far side.
-- **Hidden Line** — Wireframe with the far side hidden: an edge behind a surface is not drawn. Each object is hidden as it is drawn, so an edge is hidden only by a surface drawn before it: the ground and the site are drawn first, and their edges can show through a vehicle in front of them. A vehicle's own far side, its wheels and tires, and an occupant are hidden. (Wireframe and Hidden Line are grayed in the browser build, which cannot draw them.)
+- **Hidden Line** — Wireframe with the far side hidden: an edge behind a surface is not drawn. Each object is hidden as it is drawn, so an edge is hidden only by a surface drawn before it: the ground and the site are drawn first, and their edges can show through a vehicle in front of them. A vehicle's own far side, its wheels and tires, and an occupant are hidden. Looking up from below the ground (at an undercarriage), the default ground plane and its grid are not drawn, so they do not hide the vehicle; an imported site's terrain still is. (Wireframe and Hidden Line are grayed in the browser build, which cannot draw them.)
 
 ## Light Sources On (View › Scene Display › Rendering)
 

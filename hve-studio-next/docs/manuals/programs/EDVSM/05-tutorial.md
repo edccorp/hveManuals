@@ -307,7 +307,7 @@ The vehicle initial conditions are now established. Let's enter the driver contr
 
 Now, let's set up the HVE Tire Blow-out Model.
 
-- Open **Event › Wheels** and choose the **Tire Blowout** tab (Figure 5-9). There is one column per wheel; *A1-R* is the right front.
+- Open **Event › Wheels** and choose the **Tire Blowout** tab (Figure 5-9). There is one column per wheel, the left wheel of each axle first as in HVE; *A1-R*, the right front, is the second column.
 - In the *A1-R* column, check **Blown**.
 - Enter the *Blowout time (s)*, `3.0`.
 - Enter the *Deflation time (s)*, `0.2`.

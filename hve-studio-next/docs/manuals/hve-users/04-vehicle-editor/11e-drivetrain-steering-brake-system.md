@@ -200,7 +200,7 @@ axle, so there is no Current Axle selector:
 - **Column Friction**, **Column Inertia**, **Friction Lag (rad/s)**.
 
 Below the table, **Steer-Axis Mechanics (per wheel)** has a column per wheel
-of a steerable axle: Stub Axle Length, Steer Axis Friction Torque, Stop Angle Right and
+(the left wheel of each axle first, A1-L then A1-R) of a steerable axle: Stub Axle Length, Steer Axis Friction Torque, Stop Angle Right and
 Left and Stop Stiffness (HVE's Stop Damping is not shown: no simulation reads it).
 
 !!! note "HVE Studio"

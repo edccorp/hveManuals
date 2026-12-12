@@ -993,7 +993,9 @@ following steps:
    **Connections…**. The Vehicle Connections dialog will be displayed. It is
    a table with a **Front** and a **Rear** column and the rows **Type**,
    **X**, **Y**, **Z** and **Height above ground**, with the rear
-   connection's properties below it.
+   connection's properties below it. X, Y and Z are measured from the
+   vehicle's **sprung-mass** CG, as the table's corner says (**From sprung
+   CG**).
    While it is open the 3-D view marks the front connection point (cyan) and
    the rear one (orange), each with a line down to the ground, so you can see
    where the coupling is on the body; a point whose type is None is not drawn.

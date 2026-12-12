@@ -223,7 +223,7 @@ three-color gradient, the sun's disc, and haze. It has these inputs:
 
 | Input | Default | Effect |
 | --- | --- | --- |
-| **Haze** | 0 | A milky veil over the whole sky, thickest at the horizon, plus a glow around the sun. 0 leaves the sky clear; 1 is a clear haze; 3 nearly white. There is no upper limit. With **View › Scene Display › Sky & Reflections › Distance Haze** on (the default), the same amount also fades far geometry toward the horizon color; at 0 nothing is faded. Display only. |
+| **Haze** | 0 | A milky veil over the whole sky, thickest at the horizon, plus a glow around the sun. 0 leaves the sky clear; 1 is a clear haze; 3 nearly white. There is no upper limit. The same amount also fades far geometry toward the horizon color; at 0 nothing is faded. Display only. |
 | **Sun Size** | 0.545 | The angular size of the sun's disc, in degrees |
 | **Sun Intensity** | 20 | The sun's brightness |
 | **Ambient** | 1.00 | A field, not a socket: how much light the sky gives the scene, the fill in the shadows and the sky's reflection. 1.00 is the viewport's own; 0 leaves only the sun and the lamps. The drawn sky is unchanged. |

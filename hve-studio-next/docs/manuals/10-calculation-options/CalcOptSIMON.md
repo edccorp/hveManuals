@@ -32,8 +32,11 @@ chooses which single-track model rides the motorcycle (the same setting as in
   motorcycle for the whole run. Nothing is handed over at contact: DyMESH's
   force and moment on the motorcycle's mesh act on the model as a load every
   step. The rider lets go at the first contact, and a machine that goes down
-  slides on its hard points at the machine drag factor (DyMESH's contact with
-  the site is not used for the motorcycle).
+  slides at the machine drag factor on hard points taken from the outline of
+  its own mesh -- or, with the event's DyMESH environment contact on, on its
+  own DyMESH body. The tires and wheels of the motorcycle's mesh take a tire's
+  law in DyMESH (a tread that springs back, over a rim that bends), not the
+  bodywork's crush.
 
 A case saved before the Dynamics model setting existed keeps the Whipple model, as it was solved then; a new event, and a case imported from HVE, uses the nonlinear model.
 
