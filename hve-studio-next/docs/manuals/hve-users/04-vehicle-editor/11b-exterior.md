@@ -123,7 +123,8 @@ back or sides of the vehicle.
     and sets that side's 3-D terms from them. **Calculate 3-D from 2-D** does the
     same for all four sides from the A and B in the table: 3-D Constant = A /
     Conversion Height and Linear = B / Conversion Height (30 in unless a face
-    states another), Quadratic and Cubic zero. Top and Bottom, which have no 2-D
+    states another), Quadratic and Cubic zero, Elastic Stiffness and Structure
+    Restitution 0 (the solver's defaults). Top and Bottom, which have no 2-D
     values, are filled with the mean of Left and Right when they are empty.
 
     There is no stiffness for the top and bottom in the A/B/Kv form, as in

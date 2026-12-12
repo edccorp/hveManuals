@@ -56,6 +56,14 @@ an effect only when DyMESH is on for the event (Event Information › **Method
 Options...**, the SIMON Options window), and the dialog warns when a wheel asks for a mesh while DyMESH is
 off. It enables the force and moment rows below.
 
+!!! note "Library fronts are fit with the wheels out"
+    The front stiffnesses in the vehicle library were fit to NHTSA frontal barrier
+    tests with every wheel out of DyMESH. A wheel turned on here adds its own force
+    on top of a front that already carries the whole crash pulse: over the same
+    tests the median peak deceleration was 39.8 g with the wheels in against 37.3 g
+    with them out. Leave the wheels off for a library vehicle unless the wheel's own
+    contact is what the case is about, and expect a stiffer impact when they are on.
+
 ## ...also contact the environment
 
 Lets the wheel mesh contact the environment as well as other vehicles. Enabled

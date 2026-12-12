@@ -234,9 +234,11 @@ as the last collision partner of every vehicle, in this order:
     In HVE a displaced wheel can only meet the *other* vehicle, so nothing stops it short of the far side of its own
     car: in a side impact a struck front wheel was driven 15–26 in inward. DyMESH 2 stops it where a car's own
     structure would. Past a gap, a stiff spring (20,000 lb/in) resists any
-    further travel: **inward** at 0.21 of the wheel's distance from the vehicle's center line (where the frame
-    rail is), and **rearward** 1.5 in on the front axle (the lower A-pillar). The gaps were measured in George
-    Mason University's CCSA finite-element models of a 2015 Toyota Camry and a 2010 Toyota Yaris. A body-on-frame
+    further **inward** travel at 0.21 of the wheel's distance from the vehicle's center line (where the frame
+    rail is). The gap was measured in George Mason University's CCSA finite-element models of a 2015 Toyota Camry
+    and a 2010 Toyota Yaris. Rearward the wheel is not stopped: it moves back at its *Displacement Rate* however
+    far a frontal crush drives it (until December 11, 2026 a front wheel stopped 1.5 in back, at the lower
+    A-pillar, and could move no further than its rim was crushed, so in a deep crush it stopped the car). A body-on-frame
     truck's frame sits further in (0.29 on the 2007 Chevrolet Silverado), so on such a truck the wheel is stopped
     about 3 in early. The stop matters when a side impact strikes the front wheel itself; in the FMVSS 214 side
     test the barrier's face starts behind the front wheel and barely touches it. No measured test yet checks the

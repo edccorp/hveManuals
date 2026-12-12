@@ -269,7 +269,13 @@ wheel mesh, and nothing new is entered:
   of the tread and meets less force. The rim's forces come from a test that
   crushed a rim 3.76 in; deeper than that they are extrapolated.
 - Past that the whole **wheel is pushed back** on the wheel's own Wheel Damage
-  inputs, as in DyMESH, at most as far as its rim was pushed.
+  inputs: once the force on it passes the *Max No-Damage Force*, it moves back
+  at the *Displacement Rate*, however far that takes it. Before December 11,
+  2026 it moved at most as far as its rim was crushed (as in DyMESH) and a
+  front wheel stopped 1.5 in back. In a deep frontal crush the wheel then
+  stood against the wall and stopped the car: a 1975-79 Honda Civic CVCC
+  reached 778 mm of its test's 960 at 87 g, where now its wheels go back
+  10.5 in and it reaches 861 mm at 50 g with the same front.
 
 The wheel's force reaches its vehicle the way a DyMESH wheel's does: through
 the suspension, the sprung mass and the wheel's spin and steer. A wheel driven
