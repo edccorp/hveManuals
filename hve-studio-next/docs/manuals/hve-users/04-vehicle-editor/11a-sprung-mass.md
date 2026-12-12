@@ -992,10 +992,14 @@ following steps:
 1. In the Vehicles panel, open **Components** and press
    **Connections…**. The Vehicle Connections dialog will be displayed. It is
    a table with a **Front** and a **Rear** column and the rows **Type**,
-   **X**, **Y**, **Z** and **Height above ground**, with the rear
-   connection's properties below it. X, Y and Z are measured from the
-   vehicle's **sprung-mass** CG, as the table's corner says (**From sprung
-   CG**).
+   **X / Y / Z from sprung CG**, **X / Y / Z from total CG** and **Height
+   above ground**, with the rear connection's properties below it. The
+   connection point is stored, and handed to the engines, from the vehicle's
+   **sprung-mass** CG. The **from total CG** rows show the same point measured
+   from the whole vehicle's CG (sprung and unsprung masses together, as the
+   Mass & Inertia page and the 3-D view's **Total CG** marker give it). Either
+   set can be edited: a value typed in a total-CG row is stored as the
+   sprung-CG value it corresponds to.
    While it is open the 3-D view marks the front connection point (cyan) and
    the rear one (orange), each with a line down to the ground, so you can see
    where the coupling is on the body; a point whose type is None is not drawn.
