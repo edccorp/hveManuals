@@ -272,7 +272,26 @@ wheel mesh, and nothing new is entered:
   inputs, as in DyMESH, at most as far as its rim was pushed.
 
 The wheel's force reaches its vehicle the way a DyMESH wheel's does: through
-the suspension, the sprung mass and the wheel's spin and steer.
+the suspension, the sprung mass and the wheel's spin and steer. A wheel driven
+into a wall slows down: at 42 mph a Ford Focus's front wheel turns at a
+quarter of its speed 60 ms after it meets the wall. Before December 12, 2026
+the contact did not reach the wheel's spin, and the wheel kept turning at
+nearly full speed after the car had stopped.
+
+**The damage turns with the wheel.** A rim dented at the front turns down and
+back as the wheel rolls on, and it is drawn where it is, turning with the
+wheel. The tire's own deflection springs back, so the tread at the contact is
+whichever rubber has come round to it. A rolling front therefore gives back
+more than one whose tread stays flattened in place: a Ford Focus into a wall
+at 35 mph rebounds at 1.7 mph, against 0.9 mph before December 12, 2026, when
+the damage stayed where it was made.
+
+**A blown tire** (**Event › Wheels**, **Tire Blowout** tab) loses its air in
+the wheel's contact as well as on the road. The tire's force falls with its
+**Radial stiffness factor**, as the blowout deflates it; the rim is not
+changed. With a factor of 0.1 a blown front tire pressed against a wall
+carries about a tenth of an intact tire's force. Before December 12, 2026 a
+blown tire met a wall, a curb or another vehicle as a full one.
 
 The flattened values (0.4 and 0.1) are fitted, not measured on a tire: with
 them, the rebound of 24 NHTSA frontal barrier tests is matched to 0.014
@@ -281,8 +300,8 @@ not change how deep a vehicle crushes. Before December 4, 2026 the tire gave
 back 0.9 and the rim 0.8 however hard the wheel was hit.
 
 For example, a Ford Focus front into a stationary copy's side at its front
-wheel: at 35 mph the struck wheel is pushed back 1.8 in and the striker's
-front takes 25.9 kJ (14.2 kJ when the struck car's wheels do not take part);
+wheel: at 35 mph the struck wheel is pushed back 2.4 in and the striker's
+front takes 34.9 kJ (30.9 kJ when the struck car's wheels do not take part);
 at 4.5 mph the tire takes the blow and springs back, and the wheel is not
 pushed back.
 
