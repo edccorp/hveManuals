@@ -55,6 +55,14 @@ model year has an NHTSA full-frontal barrier test gets the front fitted to that
 test's dynamic crush and rebound; any other vehicle gets the fleet's front
 scaled from its own A, B, mass and size. Each is recorded as *Estimated* with
 the value it replaced, and the front's record names the test or the formula.
+The DyMESH sides (Node Stiffness, Left and Right) are set for DyMESH 2 the same
+way: a vehicle whose model year has an NHTSA side-impact test (the moving
+barrier of FMVSS 214 and NCAP) gets both sides fitted to that test's crush and
+rebound, and any other vehicle gets a side scaled from its model year, mass,
+length and height. The underside's Unloading Stiffness and Structure
+Restitution follow the sides', since the rocker's lower edge belongs to the
+underside. These have their own records, **Side node stiffness** and
+**Underside node unloading**.
 The 2-D crush coefficients A and B are not changed. **Copy** puts the shown
 records on the clipboard, tab-separated; **Export CSV...** writes them to a
 file.
