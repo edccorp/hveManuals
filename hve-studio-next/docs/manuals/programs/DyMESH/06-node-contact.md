@@ -192,6 +192,15 @@ vehicle, and how far it moved in during that step. Before December 5, 2026 it
 started at the full overlap of the two undamaged shapes, and a door node could
 move several inches in one step (up to 4 in on the side impact sample case).
 
+A node stays in contact for as long as it is pushed. That includes when it has
+gone deeper than the other body is thick: a door wrapped around a narrow pole is
+still pushed out the way it came in. A node is let go only when it is no longer
+behind the surface it entered, or when it slides off the end of the other body.
+Before December 14, 2026 a node was let go once it was deeper than the other
+body is thick. A vehicle could drive through a pole of 0.3 m or less: sliding
+sideways at 32 km/h into a 254 mm pole, a car's side kept exactly the pole's
+width as its deepest crush and left at up to 19 km/h.
+
 A fixed barrier is rigid: the vehicle's nodes take all the crush.
 
 ### Node ties and induced damage
