@@ -95,6 +95,10 @@ EDC's tutorial and validation cases.
 - HVE's ESP switch is not kept: HVE Studio's programs model traction control and
   yaw stability control only, and the import notes name any vehicle that has
   ESP switched on.
+- A vehicle body stored **inside** the case (HVE's option to keep vehicle geometry
+  in the case file) is read past, not used: the vehicle is drawn and run with the
+  mesh of the same name from the vehicle library, and everything else about the
+  vehicle (its wheels, steering, connections and so on) is imported as usual.
 - An event whose method has no program in HVE Studio opens under its own method
   name and is shown, but **Run** refuses it. It is never run as a different
   program. (A Read Data File event runs: it replays the event's data file.)

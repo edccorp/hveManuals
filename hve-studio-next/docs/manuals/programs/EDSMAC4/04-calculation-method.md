@@ -413,6 +413,20 @@ frozen once separation is declared.
 > **NOTE:** The PDOF is derived from the collision force alone. Tire forces do
 > not affect it.
 
+> **NOTE:** The collision force is the vehicle's **total** collision force, from
+> every vehicle it is touching at that instant, not only from the partner named in
+> the **Collision With** column. While two partners are in contact at once, each
+> open pulse accumulates both. For example, a car held against a tractor's side
+> during a PIT maneuver that is also struck by a third vehicle gets a pulse,
+> labeled with the third vehicle, whose PDOF, Delta-V and peak force are mostly
+> the tractor's. If the third vehicle touches nothing else, its own row shows the
+> contact as it really was: peak force and Delta-V from that contact alone. Two of
+> one vehicle's rows sharing the same peak force is the sign that their pulses
+> overlapped. To recover the PDOF of the contact itself, use the partner's: add
+> each vehicle's heading to turn both into directions on the ground, and by
+> Newton's third law the force on the first vehicle points opposite to the force
+> on the partner.
+
 **Delta-V.** The vehicle's acceleration components are integrated through the
 pulse using the trapezoidal rule, accumulating a velocity-change vector in
 vehicle-fixed coordinates. The reported delta-V is the largest magnitude that

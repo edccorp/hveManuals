@@ -257,6 +257,7 @@ These are not EDSMAC4 messages: HVE Studio adds them to the run status when it c
 - **"brake method is Wheel Force but no per-wheel table was entered: fell back to %-friction"** — choose % of Friction, or enter the per-wheel table.
 - **"EDSMAC4 ParseHveInput failed (*code*)"** — EDSMAC4 refused the event while reading its input, before simulating anything. Code −5520 means a Hydroplane Model EDSMAC4 does not implement (NASA-TTI or Gallaway) was selected; choose Off or NASA.
 - **"Delta-V resolved only at the output interval: the impact is shorter than one output step, so this is a LOWER BOUND"** — reduce the event's **Output Timestep** on the Event Designer's Run stage to resolve the collision pulse.
+- **"Delta-V/PDOF: coupled rig, taken from collision force only; none for V*n* (no collision)"** — the event holds a tractor and its trailer (or another hitched pair). Each unit's headline Delta-V and PDOF are taken from its collision force alone, so the rig's braking and the force at the hitch are never counted as an impact. A unit named here touched nothing and has no Delta-V or PDOF. The units that did collide (a rig striking a car, say) are reported as usual.
 - **A refusal naming a vehicle and a limit** (for example "EDSMAC4: fixed barrier ... must have 0 axles", or "... takes 2-3 axles on a tow unit") — the vehicles in the event do not meet EDSMAC4's limits. The same reason is in the tooltip of EDSMAC4 in the Method list, which marks it "N/A for these vehicles".
 
 ---
